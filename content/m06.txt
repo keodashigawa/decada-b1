@@ -1,0 +1,144 @@
+#module 6 | Шаг вперёд | Учёба, общение, язык, карьера | 5
+#words
+@Образование
+degree | диплом о высшем образовании
+apply for | подавать заявку на
+scholarship | стипендия
+attend | посещать
+fail an exam | провалить экзамен
+pass an exam | сдать экзамен
+graduate | окончить университет
+qualification | квалификация
+tutor | репетитор
+@Общение
+body language | язык тела
+misunderstanding | недоразумение
+communicate | общаться
+express | выражать
+gesture | жест
+interrupt | перебивать
+@Язык
+fluent | свободно говорящий
+accent | акцент
+pronunciation | произношение
+mother tongue | родной язык
+translate | переводить
+look up | искать в словаре
+bilingual | двуязычный
+improve | улучшать
+@Карьера
+career | карьера
+skill | навык
+job interview | собеседование
+hire | нанимать
+experience | опыт
+ambitious | целеустремлённый
+profession | профессия
+#rule m6r1 | will и be going to
+S will выбираем для решения в момент речи, обещания, предложения помощи и предсказания-мнения. be going to выбираем для плана, который уже есть, и для предсказания, у которого есть видимая причина. С маркерами I think, probably, I'm sure чаще идёт will.
+F will :: I'll help you · It will probably rain · Will you come?
+F be going to :: I'm going to study law · Look! It's going to fall
+E The phone is ringing. I'll answer it. || Телефон звонит. Я отвечу.
+E We're going to visit three universities next month. || В следующем месяце мы собираемся посетить три университета.
+E Look at those clouds! It's going to rain. || Посмотри на эти тучи! Сейчас пойдёт дождь.
+X I will to call you. → I will call you. || После will глагол без to.
+Q This bag is heavy. — Give it to me, I ___ you. || am going to help | *'ll help | help || Решение принято прямо сейчас.
+Q She has bought the tickets. She ___ to Berlin. || will fly | flies | *is going to fly || План уже есть: билеты куплены.
+#rule m6r2 | Future Perfect Simple
+S Future Perfect говорит о действии, которое завершится к определённому моменту в будущем. Главный маркер — by: by Friday, by then, by the time. Мысленно встань в точку будущего и оглянись назад: к этому времени дело уже сделано.
+F Форма :: will have + V3
+F Вопрос и отрицание :: Will you have finished? · I won't have finished
+E By June I will have finished school. || К июню я окончу школу.
+E They won't have arrived by six. || К шести они ещё не приедут.
+X By Monday I will finish the book already. → By Monday I will have finished the book. || Действие завершится к сроку.
+Q By next year she ___ her degree. || will complete | *will have completed | completes || by next year: Future Perfect.
+Q ___ you have written it by noon? || Do | Have | *Will || Вопрос: Will + you + have + V3.
+#rule m6r3 | Время в придаточных о будущем
+S После when, as soon as, before, after, until, by the time и if будущее время не ставят. Даже если речь о будущем, в придаточной части нужен Present Simple или Present Perfect. will остаётся только в главной части.
+F Схема :: I will call you when I arrive
+F С завершением :: We'll go out after I have finished
+E As soon as I get the results, I'll tell you. || Как только получу результаты, я тебе скажу.
+E Don't leave before the teacher comes back. || Не уходи, пока не вернётся учитель.
+X I'll phone you when I will be home. → I'll phone you when I am home. || После when нет will.
+Q We'll start when everybody ___ here. || will be | *is | was || Придаточное времени: Present Simple.
+Q By the time you ___, I will have cooked dinner. || *arrive | will arrive | arrived || После by the time настоящее время.
+#rule m6r4 | Возможность и уверенность: may, might, could, must, can't
+S may, might и could значат «возможно»: ты не уверен. must показывает уверенность: «наверняка, должно быть». can't — уверенность в обратном: «не может быть». Отрицание для «возможно, не» — may not или might not, а не couldn't.
+F Не уверен :: She may / might / could be at work
+F Уверен :: He must be tired · That can't be true
+E She isn't answering. She might be in a lesson. || Она не отвечает. Возможно, она на уроке.
+E You've studied all night. You must be exhausted. || Ты занимался всю ночь. Ты, должно быть, без сил.
+X He mustn't be at home, the lights are off. → He can't be at home, the lights are off. || Уверенность в обратном: can't.
+Q He speaks five languages. He ___ be very clever. || can't | *must | might not || Есть доказательство, ты уверен.
+Q I'm not sure, but I ___ apply for that job. || must | can't | *might || I'm not sure: возможность.
+#tasks
+> m6r1
+1 I've decided. I ___ medicine. || will study | *am going to study | study || План, решение уже принято.
+1 I'm cold. — Wait, I ___ the window. || am going to close | close | *'ll close || Решение в момент речи.
+2 I think our team ___ (win) tonight. || will win || I think + мнение.
+4 Я обещаю, что помогу тебе. || I promise I will help you. / I promise that I will help you. / I promise to help you. || Обещание: will.
+> m6r2
+1 By the end of this course you ___ hundreds of new words. || will learn | *will have learnt | learn || By the end of: Future Perfect.
+2 I ___ (finish) the report by five o'clock. || will have finished / 'll have finished || Завершится к сроку.
+2 They ___ (not / repair) the road by winter. || won't have repaired / will not have repaired || won't have + V3.
+3 The lesson ends at 3.00. => By 3.05 the lesson ___. || will have ended / will have finished || К 3:05 уже закончится.
+> m6r3
+1 I'll send you a message as soon as I ___ there. || will get | *get | got || После as soon as нет will.
+2 She won't leave until she ___ (speak) to you. || speaks / has spoken || until + настоящее время.
+3 First I'll do my homework. Then I'll go out. (AFTER) => I'll go out after I ___ my homework. || do / have done / finish / have finished || after + Present.
+4 Я позвоню тебе, когда приеду домой. || I will call you when I get home. / I'll call you when I come home. / I will call you when I come home. / I'll call you when I get home. / I'll phone you when I get home. / I will call you when I arrive home. / I'll call you when I arrive home. || В придаточной части Present Simple.
+> m6r4
+1 It ___ be Anna at the door. She's in Spain this week! || must | *can't | might || Уверенность, что это невозможно.
+1 Take a dictionary. You ___ need it. || can't | must | *might || Возможно, понадобится.
+3 I'm sure he is the new teacher. => He ___ the new teacher. || must be || Уверенность: must be.
+3 It's possible that she knows the answer. => She ___ know the answer. || may / might / could || Возможность.
+4 Он, должно быть, на работе. || He must be at work. || Уверенность.
+#reading Eight languages before breakfast
+At six in the morning Ines is already at her desk, reading news in Finnish. || В шесть утра Инес уже за столом, читает новости на финском.
+At seven she moves on to Korean, and by the time her children wake up she will have used eight languages. || В семь она переходит на корейский, и к моменту, когда проснутся её дети, она успеет использовать восемь языков.
+People think she must be a genius, but she laughs at this idea. || Люди думают, что она наверняка гений, но она смеётся над этой мыслью.
+
+At school she failed French twice and nearly gave up. || В школе она дважды провалила французский и чуть не бросила.
+Things changed when a tutor told her to stop learning rules for a month and just listen. || Всё изменилось, когда репетитор велел ей на месяц забыть о правилах и просто слушать.
+She still makes mistakes, but she never lets them stop a conversation. || Она до сих пор делает ошибки, но никогда не позволяет им прервать разговор.
+
+Next year Ines is going to open a free online club where beginners will practise with older people who feel lonely. || В следующем году Инес собирается открыть бесплатный онлайн-клуб, где новички будут практиковаться с пожилыми людьми, которым одиноко.
+Learners may be nervous at first, she says, but they will improve quickly when they have a real person to talk to. || Поначалу ученики могут волноваться, говорит она, но они быстро улучшат язык, когда у них будет живой собеседник.
+Q What does Ines do before her children wake up? || cooks breakfast | *practises languages | teaches online || К этому времени она использует восемь языков.
+Q What do people think about her? || *She is extremely clever. | She is lazy. | She works too much. || She must be a genius.
+Q What helped her to learn? || learning more rules | *listening a lot | living abroad || Stop learning rules and just listen.
+Q How does she feel about mistakes? || She is afraid of them. | She never makes them. | *They don't stop her. || She never lets them stop a conversation.
+Q Who will the beginners talk to in her club? || children | *older people | teachers || Older people who feel lonely.
+#listening The summer job
+Mr Ross: So, Daniel, why did you apply for this job? || Итак, Даниэль, почему вы подали заявку на эту работу?
+Daniel: I'm going to study tourism, so I need experience with visitors. || Я собираюсь изучать туризм, поэтому мне нужен опыт работы с посетителями.
+Mr Ross: Do you speak any foreign languages? || Вы говорите на иностранных языках?
+Daniel: My mother tongue is Polish. I'm fluent in English, and I'm learning German. || Мой родной язык — польский. Я свободно говорю по-английски и учу немецкий.
+Mr Ross: Good. Can you start on the first of June? || Хорошо. Вы можете начать первого июня?
+Daniel: I'm afraid not. My last exam is on the tenth. || Боюсь, что нет. Мой последний экзамен десятого.
+Mr Ross: That's fine. You'll have finished by the fifteenth, then. || Ничего страшного. Значит, к пятнадцатому вы уже закончите.
+Daniel: Yes. I'll be ready to work as soon as school ends. || Да. Я буду готов работать, как только закончится школа.
+Q What does Daniel want to study? || languages | *tourism | history || I'm going to study tourism.
+Q Which language is he still learning? || Polish | English | *German || I'm learning German.
+Q Why can't he start on the first of June? || He is travelling. | *He has an exam. | He has another job. || My last exam is on the tenth.
+Q When will he probably start? || on the first | on the tenth | *in the middle of June || By the fifteenth he will have finished.
+#writing Неформальное письмо о планах
+T Подруга спрашивает: «What are you going to do after school?» Ответь письмом (90–110 слов).
+P Приветствие и спасибо за письмо
+P Твёрдый план: be going to
+P Что может измениться: may, might
+P К какому сроку что успеешь: will have + V3
+P Вопрос подруге и прощание
+U Thanks for your email. || Спасибо за письмо.
+U I've decided that I'm going to ... || Я решил, что собираюсь ...
+U I'm not sure yet, but I might ... || Пока не уверен, но, возможно, ...
+U By the time you visit me, I will have ... || К твоему приезду я уже ...
+M Hi Laura, || Привет, Лаура!
+M Thanks for your email. You asked about my plans. || Спасибо за письмо. Ты спрашивала о моих планах.
+M I've decided that I'm going to study design, because I love drawing. || Я решила, что буду учиться на дизайнера, потому что люблю рисовать.
+M I'm going to apply for a scholarship in March. || В марте я собираюсь подать заявку на стипендию.
+M If I don't get it, I might work in a café for a year. || Если не получу, возможно, год поработаю в кафе.
+M I'm also taking an English course, so by summer I will have learnt a lot of new words. || Ещё я хожу на курс английского, так что к лету выучу много новых слов.
+M I'll tell you everything as soon as I get the results! || Я всё расскажу, как только получу результаты!
+M What about you? Are you going to stay in your city? || А ты? Останешься в своём городе?
+M Take care! || Береги себя!

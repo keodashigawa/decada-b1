@@ -1,0 +1,137 @@
+#module 10 | Высокие технологии | Технологии, гаджеты, будущее | 8
+#words
+@Гаджеты
+device | устройство
+charge | заряжать
+battery | батарея
+screen | экран
+wireless | беспроводной
+portable | портативный
+headphones | наушники
+switch off | выключать
+plug in | подключать к розетке
+@Компьютер и интернет
+download | скачивать
+upload | загружать в сеть
+password | пароль
+software | программное обеспечение
+update | обновлять
+connection | соединение
+delete | удалять
+crash | зависнуть, дать сбой
+@Наука
+invention | изобретение
+scientist | учёный
+experiment | эксперимент
+research | исследование
+develop | разрабатывать
+solution | решение
+artificial intelligence | искусственный интеллект
+@Будущее: за и против
+predict | предсказывать
+replace | заменять
+be addicted to | быть зависимым от
+advantage | преимущество
+disadvantage | недостаток
+convenient | удобный
+privacy | личное пространство, приватность
+#rule m10r1 | Инфинитив: с to и без to
+S Инфинитив с to ставим после want, decide, hope, plan, offer, promise, refuse, learn, а также после прилагательных и для цели. Инфинитив без to идёт после модальных глаголов и после make и let с дополнением. После help возможны оба варианта. too и enough тоже требуют to.
+F С to :: decide to go · easy to use · too small to read
+F Без to :: can go · let me go · make him go
+E My parents let me use their laptop. || Родители разрешают мне пользоваться их ноутбуком.
+E She refused to give me her password. || Она отказалась дать мне свой пароль.
+E This phone is small enough to fit in my hand. || Этот телефон достаточно маленький, чтобы поместиться в руке.
+X They made me to restart it. → They made me restart it. || После make + человек нет to.
+Q He promised ___ my computer. || repairing | repair | *to repair || promise + to.
+Q Don't let the battery ___. || to die | *die | dying || let + объект + глагол без to.
+#rule m10r2 | Форма на -ing
+S Форму на -ing ставим после enjoy, avoid, finish, keep, mind, suggest, practise и после любых предлогов. Она же бывает подлежащим: Learning takes time. Некоторые глаголы меняют смысл: stop doing — перестать делать, stop to do — остановиться, чтобы сделать; remember doing — помнить, как делал, remember to do — не забыть сделать.
+F После глаголов :: enjoy reading · avoid using · don't mind waiting
+F После предлогов :: good at drawing · without asking · interested in learning
+F Меняют смысл :: stop talking ≠ stop to talk · remember locking ≠ remember to lock
+E Thank you for helping me with the update. || Спасибо, что помог мне с обновлением.
+E Remember to charge your phone tonight. || Не забудь зарядить телефон сегодня вечером.
+X I'm interested in learn about robots. → I'm interested in learning about robots. || После предлога глагол получает -ing.
+Q I can't avoid ___ my phone at work. || to use | use | *using || avoid + -ing.
+Q We stopped ___ a photo and then drove on. || *to take | taking | take || Остановились, чтобы сделать фото.
+#rule m10r3 | Модальные глаголы о прошлом: modal + have + V3
+S Так мы делаем выводы и оценки о прошлом. must have done — наверняка сделал, can't have done — не мог сделать, may, might, could have done — возможно, сделал. should have done — надо было сделать, но не сделал: это упрёк или сожаление.
+F Уверен :: must have forgotten · can't have seen
+F Не уверен :: may / might / could have left
+F Упрёк :: should have saved · shouldn't have clicked
+E The screen is broken. Somebody must have dropped it. || Экран разбит. Кто-то, наверное, его уронил.
+E You should have saved the file. || Тебе надо было сохранить файл.
+X He must has gone home. → He must have gone home. || После модального всегда have, а не has.
+Q I can't find my charger. I ___ it at school. || should have left | *might have left | can't have left || Не уверен: возможно.
+Q You ___ the red button! Now everything is deleted. || *shouldn't have pressed | must have pressed | might not have pressed || Упрёк за ошибку.
+#tasks
+> m10r1
+1 The teacher made us ___ our phones off. || to switch | *switch | switching || make + объект + глагол без to.
+1 I've decided ___ a new tablet. || buying | buy | *to buy || decide + to.
+2 It's too dark ___ (see) the screen. || to see || too + прилагательное + to.
+3 My brother allowed me to use his camera. (LET) => My brother ___ his camera. || let me use || let + объект + глагол без to.
+4 Я надеюсь найти решение. || I hope to find a solution. / I hope to find the solution. || hope + to.
+> m10r2
+1 Would you mind ___ the volume down? || to turn | *turning | turn || mind + -ing.
+1 ___ online is easier than going to the shops. || Buy | Bought | *Buying || Подлежащее: форма на -ing.
+2 She left without ___ (say) goodbye. || saying || Предлог without + -ing.
+2 Please remember ___ (lock) the door when you leave. || to lock || Не забыть сделать: to.
+3 I don't want to eat junk food any more. => I'm going to stop ___ junk food. || eating || Перестать делать: stop + -ing.
+4 Он хорошо решает проблемы. || He is good at solving problems. / He's good at solving problems. || good at + -ing.
+> m10r3
+1 The lights are off. They ___ to bed. || should have gone | *must have gone | can't have gone || Есть признак, ты почти уверен.
+1 She ___ the email. Her computer has been broken for a week! || must have sent | should have sent | *can't have sent || Уверенность, что это невозможно.
+2 I failed the test. I should ___ (study) harder. || have studied || should + have + V3.
+3 Perhaps they missed the train. => They might ___ the train. || have missed || might + have + V3.
+3 I'm sure he forgot his password. => He must ___ his password. || have forgotten || must + have + V3.
+4 Тебе не следовало удалять этот файл. || You shouldn't have deleted this file. / You shouldn't have deleted that file. / You should not have deleted this file. / You should not have deleted that file. || shouldn't have + V3.
+#reading A week with a simple phone
+Fifteen-year-old Leila spent nearly six hours a day looking at her phone. || Пятнадцатилетняя Лейла проводила в телефоне почти шесть часов в день.
+When her science teacher asked for volunteers for an experiment, she agreed to take part. || Когда учитель естествознания искал добровольцев для эксперимента, она согласилась участвовать.
+For seven days she had to use an old phone that could only make calls. || Семь дней она должна была пользоваться старым телефоном, который умел только звонить.
+
+The first two days were awful. || Первые два дня были ужасны.
+She kept reaching for a screen that wasn't there, and she missed talking to her friends online. || Она всё время тянулась к экрану, которого не было, и скучала по общению с друзьями в сети.
+On the third day she got lost because she couldn't open a map, so she stopped to ask an old man for help. || На третий день она заблудилась, потому что не могла открыть карту, и остановилась спросить дорогу у пожилого мужчины.
+They ended up talking for half an hour. || В итоге они проговорили полчаса.
+
+By the weekend she was sleeping better and had finished two books. || К выходным она спала лучше и дочитала две книги.
+Leila has gone back to her smartphone, but it now stays outside her bedroom. || Лейла вернулась к смартфону, но теперь он остаётся за дверью её спальни.
+I should have done this years ago, she says. || Надо было сделать это много лет назад, говорит она.
+Q Why did Leila change her phone? || It was broken. | *It was part of an experiment. | Her parents told her to. || She agreed to take part.
+Q What could the old phone do? || open maps | take photos | *make calls || It could only make calls.
+Q Why did she speak to the old man? || *She needed directions. | She knew him. | He was lost. || She got lost and asked for help.
+Q What was one result of the week? || She got ill. | *She read more. | She lost friends. || She had finished two books.
+Q What does Leila do now? || She never uses a smartphone. | She uses two phones. | *She keeps her phone out of her bedroom. || It now stays outside her bedroom.
+#listening Something is wrong
+Ella: Oh no! My laptop has crashed again. || О нет! Мой ноутбук снова завис.
+Max: Did you save your project? || Ты сохранила проект?
+Ella: No. I should have saved it an hour ago. || Нет. Надо было сохранить час назад.
+Max: Don't panic. Try switching it off and on. || Без паники. Попробуй выключить и включить.
+Ella: I've done that. Nothing happens. || Уже пробовала. Ничего не происходит.
+Max: The battery might have died. Have you plugged it in? || Может, села батарея. Ты подключила его к розетке?
+Ella: Oh. I must have forgotten. Wait, it's working! || Ой. Наверное, забыла. Подожди, работает!
+Max: Great. Now make a copy of your project before doing anything else. || Отлично. Теперь сделай копию проекта, прежде чем делать что-то ещё.
+Q What was Ella working on? || an email | *a project | a video || Did you save your project?
+Q What does Ella regret? || *not saving her work | buying the laptop | calling Max || I should have saved it an hour ago.
+Q What was the real problem? || a virus | an old program | *no power || The battery had died.
+Q What does Max tell her to do at the end? || buy a battery | *copy the project | switch it off || Make a copy of your project.
+#writing Эссе «за и против»
+T Напиши эссе (120–140 слов): «Is it a good idea for children under twelve to have their own smartphone?»
+P Вступление: тема своими словами
+P Аргументы за: 2 причины
+P Аргументы против: 2 причины
+P Вывод: твоё мнение
+U Nowadays, more and more ... || Сегодня всё больше ...
+U On the one hand, ... || С одной стороны, ...
+U On the other hand, ... || С другой стороны, ...
+U In conclusion, I believe that ... || В заключение: я считаю, что ...
+M Nowadays, more and more young children have their own smartphone. || Сегодня у всё большего числа маленьких детей есть собственный смартфон.
+M On the one hand, this has clear advantages. || С одной стороны, в этом есть явные плюсы.
+M Children can call their parents if they need help, and learning new things becomes easier. || Дети могут позвонить родителям, если нужна помощь, а узнавать новое становится проще.
+M On the other hand, there are some serious disadvantages. || С другой стороны, есть и серьёзные минусы.
+M Many children keep playing games instead of sleeping or spending time outside. || Многие дети играют вместо того, чтобы спать или гулять.
+M In addition, they may see things that are not suitable for their age. || Кроме того, они могут увидеть то, что не подходит им по возрасту.
+M In conclusion, I believe that a simple phone is enough for a child under twelve. || В заключение: я считаю, что ребёнку до двенадцати лет достаточно простого телефона.
+M Parents should let children have a smartphone only when they are ready to use it safely. || Родителям стоит разрешать смартфон, только когда дети готовы пользоваться им безопасно.

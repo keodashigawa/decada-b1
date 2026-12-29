@@ -1,0 +1,135 @@
+#module 2 | Экстрим и приключения | Экстремальный спорт, приключения, несчастья, травмы | 2
+#words
+@Экстрим
+extreme sport | экстремальный спорт
+rock climbing | скалолазание
+parachute | парашют
+helmet | шлем
+equipment | снаряжение
+instructor | инструктор
+thrilling | захватывающий
+take a risk | рисковать
+@В походе
+adventure | приключение
+explore | исследовать
+path | тропа
+get lost | заблудиться
+set off | отправиться в путь
+campsite | место для палаток
+rescue | спасать
+brave | смелый
+@Несчастья
+slip | поскользнуться
+fall off | упасть с чего-либо
+break down | сломаться (о машине)
+run out of | остаться без, израсходовать
+luckily | к счастью
+suddenly | внезапно
+scream | кричать, визжать
+panic | паниковать
+@Травмы
+injured | раненый, травмированный
+ankle | лодыжка
+bleed | кровоточить
+bandage | бинт
+ambulance | скорая помощь
+painful | болезненный
+bruise | синяк
+#rule m2r1 | Past Simple и Past Progressive
+S Past Progressive рисует фон: действие шло в какой-то момент прошлого. Past Simple называет событие, которое произошло на этом фоне или прервало его. Два долгих действия одновременно ставим оба в Progressive. Цепочку событий друг за другом ставим в Past Simple.
+F Past Progressive :: I was walking · they were walking · Were they walking?
+F Фон + событие :: I was walking home when it started to rain
+E We were putting up the tent when the wind became stronger. || Мы ставили палатку, когда ветер усилился.
+E She opened the door, turned on the light and sat down. || Она открыла дверь, включила свет и села.
+X When you called, I slept. → When you called, I was sleeping. || Сон уже шёл в момент звонка, это фон.
+Q He ___ when he hurt his knee. || ran | *was running | runs || Бег — фон, травма — событие.
+Q We ___ our bags and left. || were packing | *packed | pack || Два события друг за другом.
+#rule m2r2 | Придаточные времени: when, while, as, as soon as, until
+S while и as обычно вводят долгое действие, поэтому после них часто Past Progressive. when чаще вводит короткое событие в Past Simple. as soon as значит «как только», until значит «до тех пор пока не». Если придаточное стоит в начале, после него нужна запятая.
+F while + Progressive :: While I was cooking, he was reading
+F when / as soon as / until + Simple :: We waited until the rain stopped
+E While we were crossing the river, my shoe came off. || Пока мы переходили реку, у меня слетел ботинок.
+E He phoned us as soon as he arrived. || Он позвонил нам, как только приехал.
+X We waited until the bus didn't come. → We waited until the bus came. || until уже содержит смысл «пока не».
+Q ___ I was looking for my keys, the phone rang. || *While | Until | As soon as || Долгое действие вводит while.
+Q We stayed inside ___ the storm was over. || while | *until | as soon as || Оставались до тех пор, пока не закончилось.
+#rule m2r3 | Восклицания и придаточные результата
+S Восклицание с what относится к существительному, с how — к прилагательному или наречию. Чтобы показать результат, используем so или such ... that. После so идёт прилагательное или наречие, после such — сочетание с существительным. Со словами many, much, few, little ставим so.
+F Восклицания :: What a brave girl! · What bad weather! · How brave she is!
+F Результат :: so cold that ... · such a cold day that ... · so many people that ...
+E What a beautiful view! || Какой красивый вид!
+E It was such a dark night that we couldn't see the path. || Ночь была такая тёмная, что мы не видели тропу.
+E The water was so cold that nobody swam. || Вода была такая холодная, что никто не купался.
+X It was so nice day. → It was such a nice day. || Есть существительное day, значит such a.
+Q ___ exciting trip! || How | *What an | What || Исчисляемое в единственном числе: What an.
+Q He was ___ tired that he fell asleep on the bus. || such | *so | such a || После so стоит прилагательное.
+#tasks
+> m2r1
+1 I ___ a shower when the lights went out. || had | *was having | have || Долгое действие, которое прервали.
+1 She ___ on the ice and broke her arm. || was slipping | slips | *slipped || Два события друг за другом.
+2 At eight o'clock last night we ___ (watch) a match. || were watching || Действие шло в конкретный момент.
+2 While he was climbing, he ___ (drop) his phone. || dropped || Короткое событие на фоне.
+4 Я шёл домой, когда увидел её. || I was walking home when I saw her. / I was going home when I saw her. || Фон в Progressive, событие в Simple.
+> m2r2
+1 ___ the guide gave the signal, we jumped. || Until | *As soon as | While || Сразу после сигнала.
+1 Don't move! He shouted ___ we stopped. || while | *until | as || Кричал, пока мы не остановились.
+2 While they ___ (drive) through the forest, a deer ran across the road. || were driving || После while долгое действие.
+3 I saw the bear and I ran away immediately. (AS SOON AS) => I ran away ___ the bear. || as soon as I saw || Как только увидел.
+4 Мы ждали, пока не приехала скорая. || We waited until the ambulance came. / We waited until the ambulance arrived. || После until нет отрицания.
+> m2r3
+1 It was ___ a difficult climb that two people gave up. || so | *such | how || Есть a + существительное.
+1 There were ___ many tourists that we left. || such | *so | what || С many ставим so.
+2 ___ terrible weather! Let's stay at home. (What / How) || what || weather неисчисляемое, без артикля.
+3 The film was so boring that I left. => It was ___ film that I left. || such a boring || such a + прилагательное + существительное.
+3 The boy is very brave! (HOW) => ___ the boy is! || how brave || How + прилагательное.
+4 Какой ужасный день! || What a terrible day! / What an awful day! / What a horrible day! || What a + прилагательное + существительное.
+#reading Lost above the clouds
+Last August, Marta and her brother Pavel decided to walk to a mountain lake. || В прошлом августе Марта и её брат Павел решили дойти до горного озера.
+The sky was clear when they set off, so they left their warm jackets in the car. || Когда они отправились, небо было ясным, поэтому тёплые куртки они оставили в машине.
+It was such an easy path that they didn't even open the map. || Тропа была такой лёгкой, что они даже не открыли карту.
+
+At noon, while they were eating sandwiches, a thick cloud came down. || В полдень, пока они ели бутерброды, спустилось густое облако.
+In five minutes they couldn't see the path at all. || Через пять минут тропы совсем не было видно.
+Pavel wanted to keep walking, but Marta remembered her instructor's advice: if you are lost, stay in one place. || Павел хотел идти дальше, но Марта вспомнила совет инструктора: если потерялся, оставайся на месте.
+
+They sat behind a rock and blew a whistle every ten minutes. || Они сели за скалой и каждые десять минут свистели в свисток.
+Three hours later a farmer who was looking for his sheep heard the sound. || Через три часа звук услышал фермер, который искал своих овец.
+He took them to his house and gave them hot soup. || Он отвёл их к себе домой и накормил горячим супом.
+They never saw the lake, but now they always carry jackets, a map and a whistle. || Озера они так и не увидели, но теперь всегда берут куртки, карту и свисток.
+Q Why did they leave their jackets in the car? || They were in a hurry. | *The weather was good. | The jackets were heavy. || The sky was clear.
+Q What were they doing when the cloud came? || walking | sleeping | *eating || While they were eating sandwiches.
+Q Whose idea was it to stay in one place? || *Marta's | Pavel's | the farmer's || Marta remembered the advice.
+Q What was the farmer doing? || looking for the children | *looking for his animals | going to the lake || He was looking for his sheep.
+Q What is the main lesson of the story? || Never walk in summer. | *Be prepared for changes. | Farmers know the best paths. || Теперь они всегда берут снаряжение.
+#listening At the climbing wall
+Instructor: Welcome! Is this your first time here? || Добро пожаловать! Вы здесь впервые?
+Ben: Yes. I tried climbing on holiday once, but I fell off and hurt my ankle. || Да. Однажды я пробовал лазать на каникулах, но упал и повредил лодыжку.
+Instructor: Don't worry. Today you will wear a helmet and a rope. || Не волнуйтесь. Сегодня вы будете в шлеме и с верёвкой.
+Ben: How high is the wall? || А какой высоты стена?
+Instructor: Twelve metres, but beginners stop at six. || Двенадцать метров, но новички останавливаются на шести.
+Ben: And what should I do if I panic? || А что делать, если я запаникую?
+Instructor: Stop, breathe slowly and look at me, not at the floor. || Остановитесь, дышите медленно и смотрите на меня, а не на пол.
+Ben: OK. What a day! Let's start. || Хорошо. Ну и день! Давайте начнём.
+Q What happened to Ben on holiday? || He broke his arm. | *He hurt his ankle. | He lost his helmet. || I fell off and hurt my ankle.
+Q How high will Ben climb today? || *six metres | ten metres | twelve metres || Beginners stop at six.
+Q What should he do if he panics? || shout | climb down fast | *breathe slowly || Stop, breathe slowly.
+Q Where should he look? || at the floor | *at the instructor | at the rope || Look at me, not at the floor.
+#writing История
+T Напиши историю (100–120 слов), которая начинается так: «It was getting dark, and we were still in the forest.»
+P Фон: где, когда, кто (Past Progressive)
+P Проблема: suddenly, while, when
+P Что вы сделали: цепочка событий в Past Simple
+P Развязка и чувства: so / such ... that, What a ...!
+U It all started when ... || Всё началось, когда ...
+U Suddenly, we heard ... || Вдруг мы услышали ...
+U Luckily, ... || К счастью, ...
+U In the end, ... || В конце концов ...
+M It was getting dark, and we were still in the forest. || Темнело, а мы всё ещё были в лесу.
+M My cousin and I were looking for mushrooms, and we didn't notice the time. || Мы с двоюродным братом искали грибы и не заметили, как прошло время.
+M Suddenly, we heard a strange noise behind the trees. || Вдруг мы услышали странный шум за деревьями.
+M I was so scared that I couldn't move. || Мне было так страшно, что я не мог пошевелиться.
+M While I was looking for my torch, something ran towards us. || Пока я искал фонарик, что-то побежало к нам.
+M It was our neighbour's dog! || Это была собака нашего соседа!
+M Luckily, it knew the way home, so we followed it. || К счастью, она знала дорогу домой, и мы пошли за ней.
+M When we arrived, my mother was calling the police. || Когда мы пришли, мама звонила в полицию.
+M What a night it was! || Ну и ночь это была!

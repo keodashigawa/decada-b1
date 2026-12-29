@@ -1,0 +1,134 @@
+#module 12 | Общество и планета | Общество, экология, климат | 9
+#words
+@Общество
+society | общество
+homeless | бездомный
+poverty | бедность
+unemployment | безработица
+equality | равенство
+crime | преступность, преступление
+community | сообщество
+law | закон
+citizen | гражданин
+@Экология
+pollution | загрязнение
+recycle | перерабатывать
+rubbish | мусор
+endangered species | вымирающий вид
+protect | защищать
+renewable energy | возобновляемая энергия
+throw away | выбрасывать
+environmentally friendly | экологичный
+reduce | сокращать
+@Климат
+climate change | изменение климата
+global warming | глобальное потепление
+drought | засуха
+flood | наводнение
+melt | таять
+heatwave | сильная жара
+sea level | уровень моря
+@Действия
+solve | решать проблему
+raise awareness | привлекать внимание к проблеме
+take action | принимать меры
+be responsible for | быть ответственным за
+campaign | кампания
+#rule m12r1 | Косвенная речь: утверждения
+S Когда мы пересказываем чужие слова, время обычно сдвигается на шаг назад: is → was, went → had gone, will → would, can → could. Меняются и местоимения, и слова времени: today → that day, tomorrow → the next day, here → there. После tell нужен человек, после say — нет. Если слова верны всегда, время можно не менять.
+F Сдвиг времён :: am → was · do → did · did → had done · have done → had done
+F Модальные :: will → would · can → could · must → had to
+F say и tell :: He said (that) ... · He told me (that) ...
+E She said that the ice was melting. || Она сказала, что лёд тает.
+E They told us they had cleaned the beach the day before. || Они сказали нам, что убрали пляж накануне.
+X He said me he was busy. → He told me he was busy. || Если есть «кому», нужен tell.
+Q "I will help." → He said he ___ help. || will | *would | can || will → would.
+Q She ___ me that she lived in a village. || said | *told | spoke || Дальше стоит человек, поэтому tell.
+#rule m12r2 | Косвенные вопросы, просьбы и команды
+S В косвенном вопросе порядок слов прямой, do и did исчезают, время сдвигается. Если вопросительного слова нет, ставим if или whether. Просьбы и команды передаём через ask или tell + человек + to. Отрицание — not to.
+F Вопрос с wh- :: Where do you live? → She asked me where I lived
+F Вопрос да/нет :: Do you recycle? → He asked if I recycled
+F Команды :: Don't touch it! → She told me not to touch it
+E The reporter asked us why we had started the campaign. || Репортёр спросил, почему мы начали кампанию.
+E He asked me to close the window. || Он попросил меня закрыть окно.
+X She asked me where did I live. → She asked me where I lived. || Порядок слов прямой, did не нужен.
+Q "Are you ready?" → He asked me ___ ready. || was I | that I was | *if I was || Вопрос да/нет: if + прямой порядок.
+Q "Don't be late!" → She told us ___ late. || *not to be | to not be | don't be || told + человек + not to.
+#rule m12r3 | Каузатив: have something done
+S Эта конструкция показывает, что действие для нас выполняет кто-то другой, обычно за деньги или по просьбе. Порядок важен: have + предмет + V3. Время показывает глагол have. В разговорной речи вместо have часто говорят get.
+F Форма :: have / get + предмет + V3
+F Времена :: I had it repaired · I'm having it painted · I will have it cleaned
+E We had solar panels put on the roof. || Нам поставили на крышу солнечные панели.
+E She has her hair cut every month. || Она стрижётся каждый месяц (у парикмахера).
+X I repaired my car at the garage. → I had my car repaired at the garage. || Чинил мастер, а не ты.
+Q My bike is broken. I'm going to ___. || have repaired it | *have it repaired | repair it done || have + предмет + V3.
+Q He ___ his eyes tested last week. || has | *had | have || last week: had.
+#tasks
+> m12r1
+1 "I am tired," said Anna. → Anna said that she ___ tired. || is | were | *was || am → was.
+2 "We have finished the project." → They told us they ___ (finish) the project. || had finished || have finished → had finished.
+2 "I can't come." → He said that he ___ come. || couldn't / could not || can't → couldn't.
+3 "I saw a fox yesterday," said Tim. => Tim said that he ___ a fox the day before. || had seen || saw → had seen.
+3 "It will rain tomorrow," she told me. => She told me that it would rain ___. || the next day / the following day || tomorrow → the next day.
+4 Он сказал мне, что живёт в Лондоне. || He told me that he lived in London. / He told me he lived in London. / He told me that he lives in London. / He told me he lives in London. || told me + сдвиг времени (lives можно, если это верно до сих пор).
+> m12r2
+1 She asked me where ___. || did I work | do I work | *I worked || Прямой порядок слов.
+1 The police officer told the driver ___. || stop | *to stop | stopping || tell + человек + to.
+3 "Do you recycle glass?" he asked me. => He asked me ___ glass. || if I recycled / whether I recycled || Вопрос да/нет: if / whether.
+3 "What time does the meeting start?" she asked. => She asked what time the meeting ___. || started || does start → started.
+3 "Don't throw it away!" my mother told me. => My mother told me ___ it away. || not to throw || told + человек + not to.
+4 Она попросила меня помочь ей. || She asked me to help her. || ask + человек + to.
+> m12r3
+1 I ___ last month, so it looks new. || painted my room by a man | *had my room painted | had painted my room by || have + предмет + V3.
+2 We are having our roof ___ (repair) this week. || repaired || have + предмет + V3.
+3 A mechanic checks our car every year. => We have our car ___ every year. || checked || V3 после предмета.
+3 Someone stole my wallet on the bus. => I had my wallet ___ on the bus. || stolen || Так говорят и о неприятностях.
+4 Я вчера подстригся (в парикмахерской). || I had my hair cut yesterday. / I got my hair cut yesterday. / Yesterday I had my hair cut. / Yesterday I got my hair cut. || had + my hair + cut.
+#reading The street that said no to rubbish
+Three years ago Hill Street was known for one thing: rubbish. || Три года назад улица Хилл-стрит была известна только одним: мусором.
+People threw old furniture away on the pavement, and nobody felt responsible for it. || Люди выбрасывали старую мебель на тротуар, и никто не чувствовал себя ответственным.
+A twelve-year-old boy called Idris asked the city council why they did not clean it more often. || Двенадцатилетний мальчик по имени Идрис спросил городской совет, почему они не убирают чаще.
+They told him that there was not enough money. || Ему ответили, что не хватает денег.
+
+So Idris knocked on every door and asked his neighbours to give him one hour a week. || Тогда Идрис постучал в каждую дверь и попросил соседей уделять ему час в неделю.
+Some said they were too busy, but thirty people came on the first Saturday. || Некоторые сказали, что слишком заняты, но в первую субботу пришли тридцать человек.
+They repaired chairs, painted them and sold them to raise money for trees. || Они чинили стулья, красили их и продавали, чтобы собрать деньги на деревья.
+
+Today there are sixty trees on Hill Street, and in last summer's heatwave it was cooler than the streets around it. || Сегодня на Хилл-стрит шестьдесят деревьев, и в жару прошлым летом там было прохладнее, чем на соседних улицах.
+Other areas have copied the idea. || Другие районы переняли эту идею.
+Idris says he doesn't want to be called a hero. He only asked a question. || Идрис говорит, что не хочет, чтобы его называли героем. Он просто задал вопрос.
+Q What was the problem on Hill Street? || too many cars | *things thrown on the pavement | no shops || Old furniture on the pavement.
+Q What did the council say? || They would help soon. | It was not a problem. | *They could not pay for more cleaning. || There was not enough money.
+Q What did Idris ask people for? || *their time | their money | their furniture || One hour a week.
+Q How did they get money for trees? || The council paid. | *They sold repaired chairs. | They organised a concert. || They repaired, painted and sold chairs.
+Q What is one effect of the trees? || There is more rubbish. | The street is darker. | *The street is cooler in hot weather. || It was cooler than the streets around it.
+#listening A radio interview
+Host: Today we are talking to Marina, who studies rivers. Marina, what did you find this year? || Сегодня мы беседуем с Мариной, которая изучает реки. Марина, что вы обнаружили в этом году?
+Marina: The water level is lower than ever. There was very little snow in winter. || Уровень воды ниже, чем когда-либо. Зимой было очень мало снега.
+Host: Is that because of climate change? || Это из-за изменения климата?
+Marina: Partly. But we also waste a lot of water at home. || Отчасти. Но мы ещё и дома тратим много воды впустую.
+Host: A listener asked me what one person could do. || Один слушатель спросил меня, что может сделать один человек.
+Marina: Take shorter showers and have your old pipes checked. || Принимать душ быстрее и отдать старые трубы на проверку.
+Host: And what are your plans? || А какие у вас планы?
+Marina: In April we are starting a campaign in schools, because children teach their parents. || В апреле мы начинаем кампанию в школах, потому что дети учат своих родителей.
+Q What does Marina study? || schools | *rivers | snow || Marina, who studies rivers.
+Q Why is the water level low? || There was a lot of rain. | *There wasn't much snow. | The pipes are old. || Very little snow in winter.
+Q What does she tell people to do? || drink more water | *spend less time in the shower | move house || Take shorter showers.
+Q Where will the campaign take place? || on the radio | on the river | *in schools || A campaign in schools.
+#writing Эссе-мнение
+T Напиши эссе (120–140 слов): «What is the most serious problem in your town, and what can people do about it?»
+P Вступление: назови проблему и своё мнение
+P Почему это серьёзно: причины и примеры
+P Два решения: что могут сделать жители и что — власти
+P Вывод другими словами
+U In my opinion, the most serious problem is ... || По-моему, самая серьёзная проблема — ...
+U One reason for this is that ... || Одна из причин в том, что ...
+U A possible solution would be to ... || Возможным решением было бы ...
+U To sum up, ... || Подводя итог, ...
+M In my opinion, the most serious problem in my town is air pollution. || По-моему, самая серьёзная проблема моего города — загрязнение воздуха.
+M One reason for this is that most families drive everywhere, even to the nearest shop. || Одна из причин в том, что большинство семей везде ездит на машине, даже в ближайший магазин.
+M In winter the air is so dirty that children have to stay inside. || Зимой воздух такой грязный, что дети вынуждены сидеть дома.
+M A possible solution would be to make buses cheaper and more frequent. || Возможным решением было бы сделать автобусы дешевле и чаще.
+M If public transport were better, people would leave their cars at home. || Если бы общественный транспорт был лучше, люди оставляли бы машины дома.
+M Citizens can help too: my neighbour told me that he had started sharing his car with two colleagues. || Жители тоже могут помочь: сосед сказал мне, что стал ездить на одной машине с двумя коллегами.
+M To sum up, the problem is serious, but it can be solved if everyone takes action. || Подводя итог: проблема серьёзная, но её можно решить, если каждый будет действовать.

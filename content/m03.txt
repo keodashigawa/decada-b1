@@ -1,0 +1,128 @@
+#module 3 | Люди вокруг меня | Семья, друзья, отношения | 3
+#words
+@Семья
+relative | родственник
+sibling | родной брат или сестра
+only child | единственный ребёнок
+bring up | воспитывать
+grow up | вырастать
+look after | заботиться, присматривать
+generation | поколение
+get married | жениться, выйти замуж
+@Характер
+reliable | надёжный
+honest | честный
+generous | щедрый
+selfish | эгоистичный
+stubborn | упрямый
+sociable | общительный
+easy-going | лёгкий в общении
+bossy | любящий командовать
+@Дружба
+get on well with | ладить с
+have in common | иметь общее
+make friends with | подружиться с
+trust | доверять
+keep in touch | оставаться на связи
+rely on | полагаться на
+keep a secret | хранить секрет
+support | поддерживать
+@Ссоры и примирение
+argue | спорить, ссориться
+fall out with | поссориться с
+make up with | помириться с
+let down | подвести
+apologise | извиняться
+jealous | ревнивый, завистливый
+forgive | прощать
+#rule m3r1 | Present Perfect Simple и Past Simple
+S Present Perfect связывает прошлое с настоящим: важен опыт или результат, а время не названо. Past Simple говорит о законченном событии, когда время известно. Маркеры Perfect: ever, never, already, yet, just, since, for. Маркеры Past Simple: yesterday, last year, ago, when I was ten.
+F Present Perfect :: have / has + V3 · Have you ever been ...?
+F Past Simple :: V2 · Did you go ...?
+F for и since :: for ten years (срок) · since 2015 (начало)
+E I have known Dana since primary school. || Я знаю Дану с начальной школы.
+E We met in 2019. || Мы познакомились в 2019 году.
+E She has just apologised. || Она только что извинилась.
+X I have seen him yesterday. → I saw him yesterday. || yesterday — законченное время, нужен Past Simple.
+Q ___ you ever ___ out with your best friend? || Did / fall | *Have / fallen | Have / fell || Опыт в жизни, ever: Present Perfect.
+Q My aunt ___ married last summer. || has got | *got | gets || last summer: Past Simple.
+#rule m3r2 | Present Perfect Progressive
+S Это время показывает, что действие началось в прошлом и всё ещё идёт или только что закончилось и оставило след. Оно подчёркивает длительность: сколько времени кто-то этим занят. Если важен итог или количество, берём Present Perfect Simple. Глаголы состояния (know, be, have) остаются в Simple.
+F Форма :: have / has been + V-ing
+F Длительность или итог :: I have been writing all day · I have written three emails
+E They have been arguing for an hour. || Они спорят уже час.
+E Your eyes are red. Have you been crying? || У тебя красные глаза. Ты плакал?
+X I have been knowing her for years. → I have known her for years. || know — глагол состояния.
+Q How long ___ for me? || do you wait | *have you been waiting | are you waiting || How long + действие до сих пор.
+Q She ___ four messages this morning. || *has sent | has been sending | sends || Названо количество, важен итог.
+#tasks
+> m3r1
+1 I ___ my cousin since January. || didn't see | *haven't seen | don't see || since требует Present Perfect.
+1 When ___ your best friend? || have you met | *did you meet | do you met || When спрашивает о конкретном времени.
+1 We have been friends ___ ten years. || since | *for | from || for + срок.
+2 He ___ (already / forgive) me. || has already forgiven / 's already forgiven || already ставят между has и V3.
+2 My grandparents ___ (get) married in 1970. || got || Год назван: Past Simple.
+3 I met Tom five years ago. => I ___ Tom for five years. || have known / 've known || know — состояние, Present Perfect Simple.
+3 This is my first time in London. => I ___ to London before. || have never been / 've never been / haven't been / have not been || Опыт, которого не было.
+4 Ты когда-нибудь подводил друга? || Have you ever let a friend down? / Have you ever let down a friend? || ever + Present Perfect.
+> m3r2
+1 I'm tired because I ___ after my little brother all day. || have looked | *have been looking | look || Действие длилось весь день.
+1 They ___ each other for six years. || *have known | have been knowing | know || know не ставят в Progressive.
+2 She ___ (talk) on the phone for two hours, and she is still talking. || has been talking / 's been talking || Началось и всё ещё идёт.
+2 I ___ (read) fifty pages today. || have read / 've read || Количество, нужен Simple.
+3 He started learning Spanish in May and he is still learning it. => He ___ Spanish since May. || has been learning / 's been learning || Длительность до настоящего.
+3 We moved here two years ago. => We ___ here for two years. || have been living / have lived / 've been living / 've lived || С live возможны обе формы.
+4 Как долго ты её ждёшь? || How long have you been waiting for her? || How long + have been + -ing.
+4 Они знают друг друга с детства. || They have known each other since childhood. / They've known each other since childhood. || know — состояние, since + начало.
+#reading The Sunday table
+There are fourteen people in Kamila's family, and every Sunday they eat together. || В семье Камилы четырнадцать человек, и каждое воскресенье они едят вместе.
+The tradition began when her grandmother moved to the city in 1988. || Традиция началась, когда её бабушка переехала в город в 1988 году.
+She knew nobody there, so she invited her relatives and neighbours for soup. || Она никого там не знала, поэтому пригласила родственников и соседей на суп.
+
+Since then the table has become longer, but the rules have not changed. || С тех пор стол стал длиннее, но правила не изменились.
+Phones stay in a basket, everybody cooks something, and nobody leaves angry. || Телефоны лежат в корзине, каждый что-нибудь готовит, и никто не уходит злым.
+The last rule is the hardest one. || Последнее правило самое трудное.
+
+Two years ago Kamila's uncles fell out over an old car and stopped talking. || Два года назад дяди Камилы поссорились из-за старой машины и перестали разговаривать.
+For three Sundays there were two empty chairs. || Три воскресенья два стула стояли пустыми.
+Then her grandmother phoned them both and said she was ill. || Тогда бабушка позвонила обоим и сказала, что болеет.
+They came at once, found her dancing in the kitchen and started to laugh. || Они сразу приехали, увидели, что она танцует на кухне, и рассмеялись.
+They have been repairing that car together since that day. || С того дня они вместе чинят ту самую машину.
+Q Why did the grandmother start the tradition? || She loved cooking. | *She didn't know anyone in the city. | Her neighbours asked her. || She knew nobody there.
+Q What has changed since 1988? || the rules | the day | *the number of people || The table has become longer.
+Q What must people do with their phones? || *put them away | share photos | call relatives || Phones stay in a basket.
+Q Why did the uncles come back quickly? || They wanted soup. | *They thought their mother was ill. | They sold the car. || She said she was ill.
+Q What are the uncles doing now? || selling the car | arguing again | *repairing the car || They have been repairing that car together.
+#listening I need some advice
+Zoe: You look sad, Adam. What's happened? || Ты выглядишь грустным, Адам. Что случилось?
+Adam: I've fallen out with Chris. We haven't spoken for a week. || Я поссорился с Крисом. Мы не разговариваем неделю.
+Zoe: But you've been best friends since you were six! || Но вы же лучшие друзья с шести лет!
+Adam: I know. I forgot his birthday, and he says I'm selfish. || Знаю. Я забыл про его день рождения, и он говорит, что я эгоист.
+Zoe: Have you apologised? || Ты извинился?
+Adam: I sent him a message, but he hasn't answered yet. || Я отправил ему сообщение, но он пока не ответил.
+Zoe: A message isn't enough. Go to his house and talk to him. || Сообщения мало. Сходи к нему домой и поговори.
+Adam: You're right. I'll go after school today. || Ты права. Схожу сегодня после школы.
+Q How long have the boys not spoken? || a day | *a week | a month || We haven't spoken for a week.
+Q Why is Chris angry? || Adam told his secret. | Adam lost his phone. | *Adam forgot his birthday. || I forgot his birthday.
+Q What has Adam already done? || *sent a message | visited Chris | bought a present || I sent him a message.
+Q What is Zoe's advice? || Wait for an answer. | Write a letter. | *Speak to Chris in person. || Go to his house and talk to him.
+#writing Неформальное письмо
+T Ответь другу (90–110 слов). Он спросил: «Расскажи о своём лучшем друге. Давно вы знакомы? Вы когда-нибудь ссорились?»
+P Приветствие и реакция на письмо
+P Кто друг и давно ли вы знакомы: have known ... for / since
+P Характер и общие интересы
+P Случай из прошлого: Past Simple
+P Вопрос и прощание
+U It was great to hear from you! || Было здорово получить твоё письмо!
+U We have known each other since ... || Мы знаем друг друга с ...
+U We have a lot in common. || У нас много общего.
+U Anyway, I have to go now. || Ладно, мне пора.
+M Hi Tom, || Привет, Том!
+M It was great to hear from you! || Было здорово получить твоё письмо!
+M You asked about my best friend. Her name is Aisha, and we have known each other since we were seven. || Ты спрашивал о моей лучшей подруге. Её зовут Айша, и мы знаем друг друга с семи лет.
+M She is honest and funny, and I can always rely on her. || Она честная и весёлая, и я всегда могу на неё положиться.
+M We have a lot in common: we both love cycling and old films. || У нас много общего: мы обе любим велосипед и старые фильмы.
+M We fell out once because I told her secret to my sister. || Однажды мы поссорились, потому что я рассказала её секрет сестре.
+M I apologised, and she forgave me the next day. || Я извинилась, и на следующий день она меня простила.
+M What about you? Have you ever let a friend down? || А ты? Ты когда-нибудь подводил друга?
+M Write soon! || Пиши скорее!

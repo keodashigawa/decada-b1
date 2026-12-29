@@ -1,0 +1,136 @@
+#module 11 | К вашим услугам | Отели, рестораны, транспорт | 9
+#words
+@Отель
+book | бронировать
+reservation | бронь
+reception | стойка регистрации
+check in | заселиться
+check out | выселиться
+facilities | удобства, услуги
+double room | двухместный номер
+luggage | багаж
+view | вид
+@Ресторан
+starter | закуска
+main course | основное блюдо
+bill | счёт за услуги
+tip | чаевые
+waiter | официант
+order | заказывать
+delicious | очень вкусный
+@Транспорт
+platform | платформа
+delay | задержка
+single ticket | билет в одну сторону
+return ticket | билет туда и обратно
+traffic jam | пробка на дороге
+miss | опоздать на транспорт
+get on | садиться в транспорт
+get off | выходить из транспорта
+fare | стоимость проезда
+passenger | пассажир
+@Сервис
+complaint | жалоба
+polite | вежливый
+rude | грубый
+available | доступный, свободный
+provide | предоставлять
+#rule m11r1 | Причина, уступка, цель
+S Причину вводят because, as, since с предложением и because of, due to с существительным. Уступку («хотя, несмотря на») вводят although, even though с предложением и in spite of, despite с существительным или -ing. Цель показывают to, in order to, so as to с глаголом и so that с предложением.
+F Причина :: because it rained · because of the rain
+F Уступка :: although it was late · in spite of / despite the late hour
+F Цель :: to save money · in order not to be late · so that we can rest
+E Although the hotel was small, it was very comfortable. || Хотя отель был маленьким, он был очень удобным.
+E We took a taxi so that we wouldn't miss the train. || Мы взяли такси, чтобы не опоздать на поезд.
+X Despite of the rain, we went out. → Despite the rain, we went out. || Правильно despite или in spite of, но не вместе.
+Q ___ the delay, we arrived on time. || Although | *In spite of | Because || Дальше существительное, смысл уступки.
+Q The flight was cancelled ___ the fog. || because | so that | *because of || Дальше существительное, смысл причины.
+#rule m11r2 | Пожелания: I wish и if only
+S wish + Past Simple выражает сожаление о настоящем: хочется, чтобы сейчас было иначе. wish + Past Perfect — сожаление о прошлом. wish + would — раздражение или желание, чтобы кто-то изменил поведение. if only работает так же, но звучит сильнее.
+F О настоящем :: I wish I had more time
+F О прошлом :: I wish I had booked earlier
+F О чужом поведении :: I wish you would listen
+E I wish our room were bigger. || Жаль, что наш номер не больше.
+E If only we hadn't ordered the fish! || Если бы только мы не заказали рыбу!
+X I wish I can speak Italian. → I wish I could speak Italian. || После wish сдвигаемся на шаг в прошлое.
+Q I wish I ___ so far from the station. || don't live | *didn't live | hadn't lived || Сожаление о настоящем: Past Simple.
+Q It's cold. I wish I ___ my coat this morning. || took | would take | *had taken || Сожаление о прошлом: Past Perfect.
+#rule m11r3 | would rather и prefer
+S would rather значит «предпочёл бы» и требует глагола без to. Отрицание — would rather not. Если хотим, чтобы что-то сделал другой человек, ставим Past Simple: I'd rather you stayed. prefer требует to или -ing, а сравнение строится через to: I prefer tea to coffee.
+F О себе :: I'd rather walk than drive
+F О другом человеке :: I'd rather you didn't smoke
+F prefer :: I prefer walking to driving · I'd prefer to walk
+E I'd rather stay in tonight. || Сегодня вечером я бы лучше остался дома.
+E She'd rather we met at the station. || Она бы предпочла, чтобы мы встретились на вокзале.
+X I'd rather to go by train. → I'd rather go by train. || После would rather нет to.
+Q I'd rather ___ by bus than by plane. || to travel | *travel | travelling || would rather + глагол без to.
+Q I'd rather you ___ the window. I'm cold. || close | will close | *closed || О другом человеке: Past Simple.
+#tasks
+> m11r1
+1 ___ he was tired, he carried all our luggage. || Despite | *Although | Because of || Дальше целое предложение, смысл уступки.
+1 I set two alarms ___ I wouldn't miss the flight. || in order to | because of | *so that || Цель + предложение.
+2 We were late ___ of the traffic jam. || because || because of + существительное.
+3 Although the food was expensive, it wasn't good. (SPITE) => In ___ expensive, the food wasn't good. || spite of being || in spite of + -ing.
+3 She phoned the hotel because she wanted to cancel the room. => She phoned the hotel in order ___ the room. || to cancel || in order to + глагол.
+4 Несмотря на дождь, мы пошли гулять. || Despite the rain, we went for a walk. / In spite of the rain, we went for a walk. / We went for a walk despite the rain. / We went for a walk in spite of the rain. || despite / in spite of + существительное.
+> m11r2
+1 I wish I ___ how to drive. || know | *knew | had known || О настоящем: Past Simple.
+1 If only I ___ the train yesterday! || didn't miss | don't miss | *hadn't missed || О прошлом: Past Perfect.
+2 I wish the waiter ___ (hurry) up! || would hurry || Раздражение: would.
+3 I don't have a single room. I'm sorry about it. => I wish I ___ a single room. || had || О настоящем: Past Simple.
+3 I'm sorry I was rude to the driver. => I wish I ___ rude to the driver. || hadn't been / had not been || О прошлом: Past Perfect.
+4 Жаль, что я не говорю по-французски. || I wish I spoke French. / I wish I could speak French. || О настоящем: Past Simple или could.
+> m11r3
+1 I'd rather ___ anything, thanks. I'm not hungry. || not to order | *not order | don't order || would rather not + глагол.
+2 I prefer staying in small hotels ___ staying in big ones. || to || prefer ... to ...
+3 I would prefer to pay in cash. (RATHER) => I ___ in cash. || would rather pay / 'd rather pay || would rather + глагол без to.
+3 Please don't tell anyone. => I'd rather you ___ anyone. || didn't tell / did not tell || О другом человеке: Past Simple.
+4 Я бы лучше поехал на поезде. || I would rather go by train. / I'd rather go by train. / I would rather travel by train. / I'd rather travel by train. / I'd rather take the train. / I would rather take the train. || would rather + глагол без to.
+#reading The hotel with one guest
+Although it has only one room, the Harbour Crane is always full. || Хотя в нём всего один номер, отель «Портовый кран» всегда занят.
+It is an old machine that once lifted boxes from ships, and it stands forty metres above the water. || Это старая машина, которая когда-то поднимала ящики с кораблей, и стоит она в сорока метрах над водой.
+Two sisters bought it in 2014 in order to save it from being destroyed. || Две сестры купили её в 2014 году, чтобы спасти от сноса.
+
+Guests go up in a small lift, and breakfast is sent to them in a basket. || Гости поднимаются в маленьком лифте, а завтрак им отправляют в корзине.
+There is no television, no gym and no reception. || Там нет ни телевизора, ни спортзала, ни стойки регистрации.
+In spite of this, people wait up to a year for a reservation. || Несмотря на это, люди ждут брони до года.
+
+Not everyone is happy, of course. || Конечно, довольны не все.
+One guest left after an hour because of the wind, which moves the room a little. || Один гость уехал через час из-за ветра, который слегка качает комнату.
+I wish we had warned him, the older sister says, but I'd rather have one honest complaint than a hundred boring reviews. || Жаль, что мы его не предупредили, говорит старшая сестра, но я предпочту одну честную жалобу сотне скучных отзывов.
+Q What was the building used for in the past? || sleeping | *moving boxes | cooking || It once lifted boxes from ships.
+Q Why did the sisters buy it? || to live in it | to sell it | *to protect it || To save it from being destroyed.
+Q How do guests get their breakfast? || *It comes up in a basket. | They cook it. | A waiter brings it. || Breakfast is sent in a basket.
+Q Why did one guest leave early? || The room was dirty. | *The room moved in the wind. | The food was bad. || Because of the wind.
+Q What does the older sister think about complaints? || They are always rude. | She never reads them. | *An honest one can be useful. || Предпочитает честную жалобу скучным отзывам.
+#listening At the station
+Traveller: Hello. I'd like a ticket to Brighton, please. || Здравствуйте. Билет до Брайтона, пожалуйста.
+Clerk: Single or return? || В одну сторону или туда и обратно?
+Traveller: Return, please. I'm coming back on Sunday. || Туда и обратно. Я возвращаюсь в воскресенье.
+Clerk: That's twenty-four pounds. The next train is at 10.40 from platform six. || Двадцать четыре фунта. Следующий поезд в 10:40 с шестой платформы.
+Traveller: Isn't there a train at 10.15? || А разве нет поезда в 10:15?
+Clerk: There is, but there's a delay of an hour because of the snow. || Есть, но он задерживается на час из-за снега.
+Traveller: I see. Then I'd rather take the later one. Do I have to change? || Понятно. Тогда лучше поеду на том, что позже. Нужна пересадка?
+Clerk: No, it's direct. Have a good journey! || Нет, он прямой. Счастливого пути!
+Q What kind of ticket does the traveller buy? || a single | *a return | a weekly ticket || Return, please.
+Q Which platform does the train leave from? || platform four | platform ten | *platform six || From platform six.
+Q Why is the 10.15 train late? || *because of the weather | because of an accident | because of a strike || Because of the snow.
+Q What do we learn about the 10.40 train? || It is expensive. | *There are no changes. | It is full. || It's direct.
+#writing Статья о путешествии
+T Напиши статью (110–130 слов) для туристического сайта: «My best or worst hotel experience».
+P Цепляющий заголовок и первая фраза
+P Что ожидал и что получил: although, in spite of
+P Главный случай и твои чувства
+P Чего жаль или что посоветуешь: I wish, I'd rather
+U I will never forget ... || Я никогда не забуду ...
+U In spite of the ..., we ... || Несмотря на ..., мы ...
+U I wish I had ... || Жаль, что я не ...
+U My advice? ... || Мой совет? ...
+M The Room Without a Door || Номер без двери
+M I will never forget our holiday by the sea last July. || Я никогда не забуду наш отпуск у моря в прошлом июле.
+M Although the photos of the hotel looked perfect, our room had no bathroom door! || Хотя на фотографиях отель выглядел идеально, в нашем номере не было двери в ванную!
+M We went to reception in order to change rooms, but nothing was available because of a music festival. || Мы пошли на стойку, чтобы поменять номер, но из-за музыкального фестиваля свободных не было.
+M In spite of the problem, the staff were very kind. || Несмотря на проблему, персонал был очень добрым.
+M They gave us a free dinner, and the main course was delicious. || Нам подарили бесплатный ужин, и основное блюдо было очень вкусным.
+M I wish I had read the reviews before booking. || Жаль, что я не прочитал отзывы до бронирования.
+M My advice? Always call the hotel first, and be polite. || Мой совет? Всегда сначала звоните в отель и будьте вежливы.

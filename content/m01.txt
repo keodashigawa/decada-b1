@@ -1,0 +1,143 @@
+#module 1 | Моя жизнь | Распорядок, привычки, хобби, школа | 1
+#words
+@Распорядок дня
+daily routine | распорядок дня
+wake up | просыпаться
+get dressed | одеваться
+be in a hurry | торопиться
+commute | ездить на учёбу или работу
+on time | вовремя
+do the chores | делать дела по дому
+stay up late | не ложиться допоздна
+@Привычки и характер
+habit | привычка
+tidy | аккуратный, убранный
+lazy | ленивый
+give up | бросать, сдаваться
+spend time | проводить время
+can't stand | терпеть не мочь
+be fond of | любить, увлекаться
+@Хобби и интересы
+collect | коллекционировать, собирать
+take up | начать заниматься
+join a club | вступить в клуб
+be into | увлекаться
+play the drums | играть на барабанах
+board game | настольная игра
+be good at | хорошо уметь
+creative | творческий
+@Школа
+subject | школьный предмет
+pupil | ученик
+timetable | расписание
+strict | строгий
+break | перемена, перерыв
+mark | оценка
+revise | повторять материал
+uniform | форма
+#rule m1r1 | Present Simple и Present Progressive
+S Present Simple описывает то, что бывает обычно: привычки, расписания, факты. Present Progressive описывает то, что происходит прямо сейчас, временную ситуацию или договорённость на ближайшее будущее. Смотри на маркеры: always, usually, every day ведут к Simple; now, at the moment, this week ведут к Progressive.
+F Present Simple :: I work · she works · Does she work? · She doesn't work
+F Present Progressive :: I am working · she is working · Is she working?
+E My brother plays tennis every Sunday. || Мой брат играет в теннис каждое воскресенье.
+E He is playing tennis now, so call him later. || Он сейчас играет в теннис, так что позвони ему позже.
+E I am staying with my aunt this week. || На этой неделе я живу у тёти.
+X She go to school by bus. → She goes to school by bus. || После he, she, it глаголу нужно окончание -s.
+Q Be quiet! The baby ___. || sleeps | *is sleeping | sleep || Действие идёт прямо сейчас, поэтому Progressive.
+Q Our lessons usually ___ at eight. || *start | are starting | starts || Это расписание, а lessons — множественное число.
+#rule m1r2 | Глаголы состояния (stative verbs)
+S Некоторые глаголы называют не действие, а состояние: мысли, чувства, владение, восприятие. Обычно их не ставят в Progressive, даже если речь о настоящем моменте. Это know, believe, understand, like, want, need, own, belong, seem. Глаголы think и have меняют смысл: I think = считаю, I am thinking = обдумываю.
+F Состояние → Simple :: I know · She wants · It belongs to me
+F Смена смысла :: I think it's good (мнение) · I'm thinking about it (процесс)
+E I need your help right now. || Мне прямо сейчас нужна твоя помощь.
+E We are having lunch, but we have no bread. || Мы обедаем, но хлеба у нас нет.
+X I am knowing the answer. → I know the answer. || know — состояние, а не процесс.
+Q I ___ what you mean. || *understand | am understanding | understanding || understand — глагол состояния.
+Q What are you doing? — I ___ about our trip. || think | *am thinking | thinks || Здесь think — процесс: обдумываю.
+#rule m1r3 | Past Simple
+S Past Simple описывает законченное действие в прошлом, когда время известно или понятно. Правильные глаголы получают -ed, у неправильных берётся вторая форма. В вопросе и отрицании стоит did, а глагол возвращается в начальную форму. Маркеры: yesterday, last week, two days ago, in 2020.
+F Утверждение :: I watched · she went
+F Вопрос и отрицание :: Did she go? · She didn't go
+E We moved to this flat three years ago. || Мы переехали в эту квартиру три года назад.
+E Did you see Anna yesterday? || Ты видел Анну вчера?
+X Did you went there? → Did you go there? || Прошедшее время уже показал did.
+Q She ___ me last night. || *didn't call | didn't called | doesn't call || После didn't идёт начальная форма.
+Q When ___ this bike? || you bought | *did you buy | did you bought || В вопросе did + подлежащее + начальная форма.
+#rule m1r4 | used to и would
+S Обе конструкции говорят о прошлых привычках, которых больше нет. used to подходит и для действий, и для состояний. would подходит только для повторяющихся действий, а с be, have, like, live его не ставят. В вопросе и отрицании пишем use без d.
+F used to + V :: I used to live here · Did you use to live here? · I didn't use to live here
+F would + V :: Every summer we would swim in the lake
+E I used to have long hair. || Раньше у меня были длинные волосы.
+E My grandfather would tell us stories every evening. || Дедушка каждый вечер рассказывал нам истории.
+X I would be shy as a child. → I used to be shy as a child. || be — состояние, поэтому только used to.
+Q There ___ a cinema here, but it closed. || would be | *used to be | use to be || Состояние в прошлом: used to.
+Q Did you ___ glasses? || used to wear | *use to wear | would wear || После did пишем use to.
+#tasks
+> m1r1
+1 Look! It ___ again. || snows | *is snowing | snow || Look! показывает, что это происходит сейчас.
+1 My parents ___ meat. They are vegetarians. || *don't eat | aren't eating | doesn't eat || Постоянный факт, parents = they.
+2 She usually ___ (get) up at six. || gets || Привычка, поэтому Present Simple и -s.
+2 I can't talk now. I ___ (do) my homework. || am doing / 'm doing || Сейчас, значит Progressive.
+4 Он обычно ездит в школу на автобусе. || He usually goes to school by bus. / He usually goes to school on the bus. / He usually takes the bus to school. || Наречие usually стоит перед глаголом.
+> m1r2
+1 This bag ___ to my sister. || is belonging | *belongs | belong || belong — глагол состояния.
+2 Be careful, I ___ (not believe) his story. || don't believe / do not believe || believe не ставят в Progressive.
+4 Мне нужна новая тетрадь. || I need a new notebook. / I need a new exercise book. || need — состояние, Present Simple.
+> m1r3
+1 We ___ a great film last Friday. || see | *saw | have seen || last Friday требует Past Simple.
+2 I ___ (not sleep) well last night. || didn't sleep / did not sleep || didn't + начальная форма.
+2 Where ___ you ___ (go) yesterday? || did go / did you go || Вопрос: did + подлежащее + go. Впиши оба слова.
+3 They came home late. => They ___ home early. || didn't come / did not come || Отрицание: didn't + come.
+> m1r4
+1 When I was five, I ___ afraid of dogs. || would be | *used to be | use to be || be — состояние, would нельзя.
+3 I don't play chess now, but I played it as a child. => I ___ chess as a child. || used to play || Прошлая привычка, которой уже нет.
+3 Every Sunday we visited our grandparents. (WOULD) => Every Sunday we ___ our grandparents. || would visit || Повторяющееся действие, would подходит.
+4 Раньше я жил в деревне. || I used to live in a village. / I used to live in the village. || live — состояние, поэтому used to.
+#reading Two mornings
+Nurlan and his cousin Sofia are the same age, but their mornings are very different. || Нурлан и его двоюродная сестра София одного возраста, но их утро проходит совсем по-разному.
+Nurlan's alarm rings at 6.15. || Будильник Нурлана звонит в 6:15.
+He lives in a small town and his school is forty minutes away, so he commutes by train. || Он живёт в маленьком городе, а до школы сорок минут, поэтому он ездит на поезде.
+He used to sleep on the way, but now he listens to podcasts in English. || Раньше он спал в дороге, а теперь слушает подкасты на английском.
+
+Sofia lives next to her school, and that is her problem. || София живёт рядом со школой, и в этом её проблема.
+She thinks she has a lot of time, stays in bed and then runs out without breakfast. || Она думает, что времени много, лежит в кровати, а потом выбегает без завтрака.
+Last month she was late nine times, and her teacher phoned her mother. || В прошлом месяце она опоздала девять раз, и учитель позвонил её маме.
+
+This week they are trying an experiment. || На этой неделе они проводят эксперимент.
+Nurlan calls Sofia from the train at seven, and they talk while she is making tea. || В семь Нурлан звонит Софии из поезда, и они болтают, пока она готовит чай.
+So far Sofia hasn't been late once, and Nurlan says the journey feels shorter. || Пока София ни разу не опоздала, а Нурлан говорит, что дорога кажется короче.
+Q How does Nurlan get to school? || by bus | *by train | on foot || He commutes by train.
+Q What did Nurlan use to do on the way? || listen to podcasts | read books | *sleep || He used to sleep on the way.
+Q Why is Sofia often late? || Her school is far away. | *She thinks she has plenty of time. | Her train is slow. || Она живёт рядом и думает, что успеет.
+Q Who phoned Sofia's mother? || *her teacher | Nurlan | the head of the school || Her teacher phoned her mother.
+Q What is the result of the experiment? || Nurlan is late now. | Sofia makes breakfast for him. | *Sofia arrives on time. || Sofia hasn't been late once.
+#listening A new club
+Mia: Hi, Leo! Where are you going with those big bags? || Привет, Лео! Куда ты идёшь с такими большими сумками?
+Leo: To the music room. I'm in the drum club now. We meet every Tuesday and Thursday. || В музыкальный класс. Я теперь в клубе барабанщиков. Мы встречаемся каждый вторник и четверг.
+Mia: Really? You used to play the guitar. || Правда? Ты же раньше играл на гитаре.
+Leo: I did, but I gave it up last year. My fingers always hurt. || Играл, но бросил в прошлом году. У меня всегда болели пальцы.
+Mia: Can beginners join? || А новичкам можно вступить?
+Leo: Of course. It's free, but you need your own drumsticks. || Конечно. Это бесплатно, но нужны свои палочки.
+Mia: Great. I'm free on Thursday, so see you then! || Отлично. В четверг я свободна, так что увидимся!
+Q How often does the club meet? || once a week | *twice a week | every day || Every Tuesday and Thursday.
+Q Why did Leo stop playing the guitar? || It was expensive. | He was bored. | *His fingers hurt. || My fingers always hurt.
+Q What does Mia need to bring? || money | *drumsticks | a guitar || You need your own drumsticks.
+Q When will Mia come? || on Tuesday | *on Thursday | next month || I'm free on Thursday.
+#writing Письмо о себе
+T Напиши письмо новому другу по переписке (80–100 слов). Расскажи, кто ты, какой у тебя обычный день, чем ты увлекаешься сейчас и чем занимался раньше.
+P Приветствие и кто ты: имя, возраст, город
+P Обычный день: Present Simple
+P Хобби сейчас и раньше: be into, used to
+P Вопрос другу и прощание
+U I'm writing to tell you about myself. || Пишу, чтобы рассказать о себе.
+U In my free time I'm into ... || В свободное время я увлекаюсь ...
+U I used to ..., but now I ... || Раньше я ..., а теперь ...
+U Write back soon! || Напиши мне поскорее!
+M Hi Emma, || Привет, Эмма!
+M I'm Arman, I'm sixteen and I live in a small town near the mountains. || Я Арман, мне шестнадцать, и я живу в маленьком городе у гор.
+M I usually wake up at seven and walk to school with my best friend. || Обычно я просыпаюсь в семь и иду в школу с лучшим другом.
+M My favourite subject is biology because our teacher makes it fun. || Мой любимый предмет — биология, потому что учитель делает её интересной.
+M In my free time I'm into photography. || В свободное время я увлекаюсь фотографией.
+M I used to play football, but I gave it up last year. || Раньше я играл в футбол, но в прошлом году бросил.
+M What about you? What do you do after school? || А ты? Что ты делаешь после школы?
+M Write back soon! || Напиши мне поскорее!

@@ -1,0 +1,136 @@
+#module 5 | Здоровый образ жизни | Еда, здоровье, фитнес, спорт | 4
+#words
+@Еда и напитки
+dairy product | молочный продукт
+vegetable | овощ
+junk food | вредная еда
+balanced diet | сбалансированное питание
+snack | перекус
+ingredient | ингредиент
+portion | порция
+raw | сырой
+fizzy drink | газированный напиток
+@Здоровье
+sore throat | больное горло
+cough | кашель, кашлять
+have a temperature | иметь температуру
+flu | грипп
+prescription | рецепт врача
+recover | выздоравливать
+symptom | симптом
+treatment | лечение
+put on weight | набирать вес
+@Фитнес
+work out | тренироваться
+keep fit | быть в форме
+muscle | мышца
+stretch | растягиваться
+warm up | разминаться
+energetic | энергичный
+cut down on | сократить потребление
+@Спорт
+beat | победить соперника
+opponent | соперник
+score a goal | забить гол
+referee | судья
+match | матч
+coach | тренер
+#rule m5r1 | Существительные и количество
+S Исчисляемые существительные можно посчитать: an apple, two apples. Неисчисляемые нельзя: water, bread, advice, money, information. many и few идут с исчисляемыми, much и little — с неисчисляемыми, a lot of и some подходят всем. a few и a little значат «немного, но хватает», few и little без a — «мало, не хватает».
+F Исчисляемые :: many eggs · a few eggs · How many ...?
+F Неисчисляемые :: much sugar · a little sugar · How much ...?
+F Порции :: a slice of bread · a bottle of water · a piece of advice
+E There is little milk left. We need to buy some. || Молока осталось мало. Нужно купить.
+E I have a few friends who do yoga. || У меня есть несколько друзей, которые занимаются йогой.
+X She gave me many good advices. → She gave me a lot of good advice. || advice неисчисляемое и не имеет множественного числа.
+Q How ___ salt do you need? || many | *much | few || salt неисчисляемое.
+Q Only ___ people came, so the match was cancelled. || little | a little | *a few || people исчисляемое, only a few = всего несколько.
+#rule m5r2 | Обязанность, запрет, отсутствие необходимости
+S must и have to значат «должен»: must чаще выражает мнение говорящего, have to — внешнее правило. mustn't и can't — это запрет. don't have to и don't need to значат «не обязательно», это не запрет. В прошлом и будущем вместо must используем had to и will have to.
+F Обязанность :: You must stop · She has to wear a uniform
+F Запрет :: You mustn't smoke · You can't park here
+F Не обязательно :: You don't have to come · You don't need to pay
+E I had to stay in bed for a week. || Мне пришлось неделю лежать в постели.
+E You don't have to finish it all. || Ты не обязан всё доедать.
+X Yesterday I must go to the doctor. → Yesterday I had to go to the doctor. || У must нет прошедшей формы.
+Q Entrance is free. You ___ buy a ticket. || mustn't | *don't have to | have to || Не обязательно, но не запрещено.
+Q You ___ use your phone during the exam. It's not allowed. || *mustn't | don't have to | needn't || Это запрет.
+#rule m5r3 | Совет: should, ought to, had better
+S should и ought to дают обычный совет, смысл у них почти одинаковый. had better звучит сильнее: «лучше бы сделать, иначе будут проблемы». После should и had better глагол идёт без to. Отрицания: shouldn't и had better not.
+F Совет :: You should rest · You ought to rest
+F Сильный совет :: You had better see a doctor · You'd better not go out
+E You should eat more vegetables. || Тебе стоит есть больше овощей.
+E We'd better leave now or we'll miss the start. || Нам лучше выйти сейчас, иначе пропустим начало.
+X You had better to go home. → You had better go home. || После had better нет to.
+Q You look pale. You ___ to see a doctor. || should | *ought | had better || Только ought сочетается с to.
+Q It's icy. You had better ___ fast. || not to drive | don't drive | *not drive || had better not + глагол без to.
+#tasks
+> m5r1
+1 There isn't ___ juice in the fridge. || many | *much | few || juice неисчисляемое.
+1 Hurry up! We have very ___ time. || *little | few | a few || time неисчисляемое, времени мало.
+2 Can I have a ___ of bread, please? (кусочек, ломтик) || slice / piece || a slice / a piece of bread.
+2 How ___ eggs do we need for the cake? || many || eggs исчисляемое.
+3 There are only two or three apples. => There are only a ___ apples. || few || a few + исчисляемое.
+4 Она дала мне хороший совет. || She gave me some good advice. / She gave me good advice. / She gave me a good piece of advice. || advice без a и без -s.
+> m5r2
+1 It's Sunday, so I ___ get up early. || mustn't | *don't have to | must || Нет необходимости.
+1 You ___ touch that wire. It's dangerous! || *mustn't | don't have to | don't need to || Запрет.
+2 Last year she ___ (have to) take medicine every day. || had to || Прошедшее время.
+3 It isn't necessary to bring food. => You don't ___ bring food. || have to / need to || Не обязательно.
+3 Swimming here is not allowed. => You ___ here. || mustn't swim / must not swim / can't swim / cannot swim || Запрет.
+4 Мне пришлось отменить тренировку. || I had to cancel the training. / I had to cancel my training. / I had to cancel training. / I had to cancel the workout. / I had to cancel my workout. || Прошлое: had to.
+> m5r3
+1 You ___ better take an umbrella. || should | *had | have || Устойчивая форма had better.
+2 You ought ___ (drink) more water. || to drink || После ought идёт to.
+3 I advise you to go to bed earlier. => You ___ to bed earlier. || should go / ought to go / had better go / 'd better go || Совет.
+3 It's not a good idea to eat so late. => You ___ so late. || shouldn't eat / should not eat || Отрицательный совет.
+4 Тебе лучше не есть это. || You had better not eat this. / You'd better not eat this. / You had better not eat it. / You'd better not eat it. / You had better not eat that. / You'd better not eat that. || had better not + глагол.
+#reading The ten-minute rule
+When doctors told Viktor that he had to change his life, he was only thirty-four. || Когда врачи сказали Виктору, что он должен изменить жизнь, ему было всего тридцать четыре.
+He worked twelve hours a day, ate in front of a screen and took very little exercise. || Он работал по двенадцать часов в день, ел перед экраном и очень мало двигался.
+He knew what he should do, but he didn't have much time or energy. || Он знал, что ему стоит делать, но у него было мало времени и сил.
+
+Then a friend gave him a simple piece of advice: do anything healthy for ten minutes. || Тогда друг дал ему простой совет: делай что угодно полезное десять минут.
+You don't have to run a marathon, he said, but you mustn't skip a day. || Ты не обязан бежать марафон, сказал он, но пропускать день нельзя.
+Viktor began with a short walk after lunch. || Виктор начал с короткой прогулки после обеда.
+
+After a few weeks ten minutes became twenty, and he started to cook at home. || Через несколько недель десять минут превратились в двадцать, и он начал готовить дома.
+A year later he hasn't become an athlete, but he sleeps well and his back has stopped hurting. || Год спустя он не стал спортсменом, но хорошо спит, и спина перестала болеть.
+The secret, he says, is that ten minutes is too short for an excuse. || Секрет, говорит он, в том, что десять минут — слишком мало для отговорки.
+Q Why did Viktor have a problem? || He was too old. | *He had an unhealthy routine. | He did too much sport. || Много работы, мало движения.
+Q What was his friend's advice? || run a marathon | join a gym | *do something healthy every day || Ten minutes, never skip a day.
+Q What did Viktor do first? || *He went for short walks. | He cooked at home. | He stopped working. || He began with a short walk.
+Q What is true about Viktor now? || He is an athlete. | *He feels better. | He has back pain. || He sleeps well, his back has stopped hurting.
+Q What does the last sentence mean? || Ten minutes is not useful. | Viktor has many excuses. | *Everyone can find ten minutes. || Слишком мало времени, чтобы отговариваться.
+#listening At the doctor's
+Doctor: Come in, Elena. What seems to be the problem? || Проходите, Елена. На что жалуетесь?
+Elena: I've had a sore throat for three days, and I feel weak. || У меня три дня болит горло, и я чувствую слабость.
+Doctor: Have you got a cough? || Кашель есть?
+Elena: No, but I had a temperature last night. || Нет, но вчера вечером была температура.
+Doctor: I see. It isn't flu, but you should stay at home until Friday. || Понятно. Это не грипп, но вам стоит побыть дома до пятницы.
+Elena: I have a volleyball match on Thursday! || Но в четверг у меня волейбольный матч!
+Doctor: I'm afraid you mustn't play. Drink warm tea and rest. || Боюсь, играть нельзя. Пейте тёплый чай и отдыхайте.
+Elena: Do I have to take any medicine? || Мне нужно принимать лекарства?
+Doctor: Only this spray, twice a day. || Только этот спрей, два раза в день.
+Q How long has Elena been ill? || one day | *three days | a week || A sore throat for three days.
+Q Which symptom does she NOT have? || a sore throat | a temperature | *a cough || На вопрос о кашле она отвечает No.
+Q What was Elena planning for Thursday? || *a sports match | a trip | an exam || A volleyball match on Thursday.
+Q How often should she use the spray? || once a day | *twice a day | every hour || Twice a day.
+#writing Пост с советом
+T На форуме пишут: «I'm always tired and I eat a lot of junk food. What should I do?» Напиши ответ (90–110 слов).
+P Поддержка: ты понимаешь проблему
+P Два-три совета: should, ought to, had better
+P Объясни результат каждого совета
+P Пожелание в конце
+U I know exactly how you feel. || Я точно знаю, что ты чувствуешь.
+U If I were you, I would ... || На твоём месте я бы ...
+U You don't have to ..., but you should ... || Ты не обязан ..., но стоит ...
+U Good luck! || Удачи!
+M I know exactly how you feel, because I had the same problem last year. || Я точно знаю, что ты чувствуешь, потому что в прошлом году у меня была та же проблема.
+M First of all, you should go to bed before eleven. || Прежде всего тебе стоит ложиться до одиннадцати.
+M You ought to eat a real breakfast too, because it gives you energy. || Ещё тебе следует нормально завтракать, потому что это даёт энергию.
+M You don't have to stop eating snacks, but you'd better buy fruit and nuts instead of crisps. || Ты не обязан отказываться от перекусов, но лучше покупай фрукты и орехи вместо чипсов.
+M Finally, try to walk for a few minutes every day. || Наконец, старайся каждый день ходить пешком хотя бы несколько минут.
+M I started with one bus stop, and now I walk home from school. || Я начал с одной остановки, а теперь хожу из школы домой пешком.
+M You mustn't expect results in a day, but you will feel better soon. || Не жди результата за день, но скоро тебе станет лучше.
+M Good luck! || Удачи!

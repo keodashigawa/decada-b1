@@ -1,0 +1,134 @@
+#module 9 | Деньги: заработать и потратить | Работа, деньги, покупки, сбор средств | 7
+#words
+@Работа
+salary | зарплата
+employer | работодатель
+colleague | коллега
+part-time job | подработка
+earn | зарабатывать
+resign | увольняться
+deadline | крайний срок
+@Деньги
+save up | копить
+borrow | брать в долг
+lend | давать в долг
+owe | быть должным
+afford | позволить себе
+debt | долг
+cash | наличные
+account | счёт
+waste | тратить впустую
+@Покупки
+bargain | выгодная покупка
+discount | скидка
+receipt | чек
+refund | возврат денег
+customer | покупатель
+try on | примерять
+brand | бренд
+@Сбор средств
+raise money | собирать деньги
+charity | благотворительность
+donate | жертвовать
+volunteer | волонтёр
+cause | дело, цель
+event | мероприятие
+sell out | распродать полностью
+in need | нуждающийся
+#rule m9r1 | Условные 0 и 1 типа
+S Нулевой тип описывает то, что верно всегда: если есть условие, результат наступает каждый раз. Первый тип говорит о реальной возможности в будущем. В части с if нет will. unless значит «если не» и сам несёт отрицание.
+F Тип 0 :: If you heat ice, it melts
+F Тип 1 :: If it rains, we will stay at home
+F unless :: Unless you hurry, you'll miss the sale
+E If you don't keep the receipt, the shop won't give you a refund. || Если не сохранишь чек, магазин не вернёт деньги.
+E You can't enter unless you have a ticket. || Нельзя войти, если у тебя нет билета.
+X If I will have time, I'll help. → If I have time, I'll help. || В части с if нет will.
+Q If the price ___ down, I'll buy it. || will go | *goes | went || Тип 1: в части с if Present Simple.
+Q I won't lend you money ___ you promise to return it. || if | when | *unless || unless = если не.
+#rule m9r2 | Условные 2 типа
+S Второй тип говорит о воображаемой или маловероятной ситуации сейчас или в будущем. В части с if стоит Past Simple, хотя речь не о прошлом. В главной части would, could или might. Вместо was после if часто пишут were, особенно в совете If I were you.
+F Форма :: If I had more money, I would travel
+F Совет :: If I were you, I would save it
+E If I won the lottery, I would give half to charity. || Если бы я выиграл в лотерею, я бы отдал половину на благотворительность.
+E What would you do if you lost your job? || Что бы ты делал, если бы потерял работу?
+X If I would be rich, I would buy it. → If I were rich, I would buy it. || В части с if нет would.
+Q If she ___ closer, we would see her more often. || lives | *lived | would live || Воображаемая ситуация сейчас: Past Simple.
+Q If I were you, I ___ that phone. It's too expensive. || won't buy | didn't buy | *wouldn't buy || Главная часть: would + V.
+#rule m9r3 | Условные 3 типа
+S Третий тип говорит о прошлом, которое уже нельзя изменить: чего не случилось и что было бы иначе. В части с if стоит Past Perfect, в главной части would have + V3. Часто это сожаление или упрёк.
+F Форма :: If I had known, I would have helped
+F Отрицание :: If we hadn't stopped, we wouldn't have been late
+E If you had asked me, I would have lent you the money. || Если бы ты попросил, я бы одолжил тебе денег.
+E They wouldn't have sold out if the show hadn't been so good. || Они бы не продали всё, если бы шоу не было таким хорошим.
+X If I would have seen it, I would have bought it. → If I had seen it, I would have bought it. || В части с if стоит Past Perfect.
+Q If he ___ earlier, he would have met the deadline. || started | *had started | has started || Прошлое, которого не было.
+Q We would have saved money if we ___ online. || bought | would have bought | *had bought || Часть с if: Past Perfect.
+#tasks
+> m9r1
+1 Water ___ if you heat it to 100 degrees. || will boil | *boils | boiled || Всегда верно: тип 0.
+2 If you ___ (not pay) today, you will lose the discount. || don't pay / do not pay || Тип 1: Present Simple после if.
+2 We ___ (raise) more money if the weather is good. || will raise / 'll raise || Главная часть: will + V.
+3 If you don't hurry, the shop will close. (UNLESS) => ___, the shop will close. || unless you hurry || unless без отрицания.
+4 Если я найду подработку, я начну копить деньги. || If I find a part-time job, I will save up. / If I find a part-time job, I will start saving up. / If I find a part-time job, I'll start saving up. / If I find a part-time job, I will start saving money. / If I find a part-time job, I'll start saving money. / If I find a part-time job, I will start to save money. / If I find a part-time job, I'll start to save money. / If I find a part-time job, I will start to save up. / If I find a part-time job, I'll start to save up. || Реальное будущее: тип 1.
+> m9r2
+1 If I ___ a car, I would drive you home. || have | *had | would have || Машины нет: тип 2.
+2 If I were you, I ___ (keep) the money. || would keep / 'd keep || Совет: would + V.
+2 What would you do if you ___ (find) a wallet? || found || Воображаемая ситуация: Past Simple.
+3 I don't have enough cash, so I can't buy it. => If I ___ enough cash, I could buy it. || had || Тип 2: обратное реальности.
+4 На твоём месте я бы не тратил деньги впустую. || If I were you, I wouldn't waste money. / If I were you, I would not waste money. / If I were you, I wouldn't waste the money. / If I were you, I wouldn't waste my money. / If I were you, I would not waste my money. || If I were you + wouldn't.
+> m9r3
+1 If you had told me, I ___ you. || would help | *would have helped | had helped || Прошлое: would have + V3.
+2 If she had read the email, she ___ (not miss) the event. || wouldn't have missed / would not have missed || Тип 3, отрицание.
+3 I didn't try the shoes on, so I bought the wrong size. => If I ___ the shoes on, I wouldn't have bought the wrong size. || had tried / 'd tried || Обратное тому, что было.
+3 We got lost because we didn't have a map. => If we ___ a map, we wouldn't have got lost. || had had / 'd had || had + V3 глагола have.
+4 Если бы я знал, я бы пришёл. || If I had known, I would have come. / If I'd known, I'd have come. / If I had known, I would've come. / If I'd known, I would have come. || Тип 3.
+#reading The shop with no prices
+In a quiet street in Lisbon there is a clothes shop where nothing has a price. || На тихой улице Лиссабона есть магазин одежды, где ни на чём нет цены.
+If you like a jacket, you try it on, and then you decide what it is worth. || Если тебе нравится куртка, ты её примеряешь, а потом сам решаешь, сколько она стоит.
+All the money goes to families in need. || Все деньги идут нуждающимся семьям.
+
+The owner, Beatriz, used to be a bank manager with a good salary. || Хозяйка Беатрис раньше была менеджером банка с хорошей зарплатой.
+If her own daughter hadn't become ill, she says, she would never have thought about charity. || Если бы её дочь не заболела, говорит она, она бы никогда не задумалась о благотворительности.
+Strangers helped the family then, and she wanted to do the same. || Тогда семье помогли незнакомые люди, и она захотела поступить так же.
+
+Friends warned her that customers would pay almost nothing. || Друзья предупреждали, что покупатели почти ничего не будут платить.
+A few do, but most pay more than she would ask. || Некоторые так и делают, но большинство платит больше, чем она бы попросила.
+If people trust you, she says, they usually try to deserve it. || Если тебе доверяют, говорит она, обычно стараешься это заслужить.
+Q What is unusual about the shop? || It sells old furniture. | *Customers choose the price. | It is open at night. || Nothing has a price.
+Q Where does the money go? || to a bank | to Beatriz's friends | *to people who need help || Families in need.
+Q What was Beatriz's job before? || *She worked in a bank. | She was a doctor. | She made clothes. || A bank manager.
+Q Why did she become interested in charity? || She lost her job. | *Other people had helped her family. | Her friends asked her. || Strangers helped the family.
+Q How much do most customers pay? || nothing | very little | *more than expected || Most pay more than she would ask.
+#listening In the shop
+Customer: Excuse me. I bought these headphones on Monday, and they don't work. || Извините. Я купила эти наушники в понедельник, и они не работают.
+Assistant: I'm sorry to hear that. Have you got the receipt? || Мне жаль это слышать. У вас есть чек?
+Customer: Yes, here it is. If possible, I'd like a refund. || Да, вот он. Если можно, я хотела бы вернуть деньги.
+Assistant: If you paid by card, the money will be in your account in five days. || Если вы платили картой, деньги придут на счёт через пять дней.
+Customer: I paid in cash. || Я платила наличными.
+Assistant: Then I can give it back now. That's thirty-five pounds. || Тогда могу вернуть сейчас. Тридцать пять фунтов.
+Customer: Thank you. If I had read the reviews first, I wouldn't have chosen this brand. || Спасибо. Если бы я сначала прочитала отзывы, я бы не выбрала этот бренд.
+Assistant: We have better ones, with a ten per cent discount today. || У нас есть лучше, и сегодня на них скидка десять процентов.
+Q When did the woman buy the headphones? || today | *on Monday | five days ago || On Monday.
+Q How did she pay? || by card | online | *in cash || I paid in cash.
+Q How much money does she get back? || £5 | *£35 | £30 || Thirty-five pounds.
+Q What does she regret? || *not reading the reviews | paying in cash | losing the receipt || If I had read the reviews first ...
+#writing Формальное письмо
+T Ты увидел объявление о работе волонтёром на благотворительном мероприятии. Напиши формальное письмо (100–120 слов): представься, объясни, почему подходишь, задай два вопроса.
+P Dear Sir or Madam, и цель письма
+P Кто ты и какой у тебя опыт
+P Почему это дело важно для тебя
+P Два вежливых вопроса
+P Официальное прощание, без сокращений
+U I am writing to apply for ... || Пишу, чтобы подать заявку на ...
+U I would be grateful if you could tell me ... || Буду благодарен, если вы сообщите ...
+U I look forward to hearing from you. || С нетерпением жду ответа.
+U Yours faithfully, || С уважением (если имя адресата неизвестно),
+M Dear Sir or Madam, || Уважаемые господа!
+M I am writing to apply to be a volunteer at your charity event in May. || Пишу, чтобы подать заявку на участие волонтёром в вашем благотворительном мероприятии в мае.
+M I am seventeen years old, and last year I helped to organise a book sale at my school. || Мне семнадцать лет, в прошлом году я помогал организовать книжную распродажу в школе.
+M We raised enough money to buy computers for a children's hospital. || Мы собрали достаточно денег, чтобы купить компьютеры для детской больницы.
+M I am reliable, and I enjoy working with people. || Я ответственный и люблю работать с людьми.
+M I would be grateful if you could tell me what time the event starts and whether I need any special training. || Буду благодарен, если вы сообщите, во сколько начинается мероприятие и нужна ли мне специальная подготовка.
+M If you choose me, I will do my best. || Если вы выберете меня, я сделаю всё возможное.
+M I look forward to hearing from you. || С нетерпением жду ответа.
+M Yours faithfully, Arman Serik || С уважением, Арман Серик

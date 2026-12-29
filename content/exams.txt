@@ -1,0 +1,292 @@
+#exam mid | Мидтерм | Модули 1–6 | 60
+#part vocab | Лексика
+> v1
+1 I'm sorry, I can't talk now. I'm ___. || on time | *in a hurry | tidy || in a hurry = торопиться.
+1 Our teacher is very ___. Nobody speaks in her lessons. || lazy | creative | *strict || strict = строгий.
+2 I want to t___ up painting as a hobby. (начать заниматься) || take || take up = начать заниматься.
+> v2
+1 We ___ petrol in the middle of nowhere. || broke down | *ran out of | fell off || run out of = остаться без.
+1 Always wear a ___ when you ride a motorbike. || bandage | bruise | *helmet || helmet = шлем.
+> v3
+1 You can tell her anything. She can ___. || *keep a secret | fall out | let down || keep a secret = хранить секрет.
+2 He always shares his food. He is very g___. (щедрый) || generous || generous = щедрый.
+> v4
+1 The ___ between the two countries is a river. || coast | *border | valley || border = граница.
+1 Many people live in a quiet ___ and work in the centre. || cliff | skyscraper | *suburb || suburb = пригород.
+> v5
+1 The doctor gave me a ___ for some medicine. || *prescription | portion | symptom || prescription = рецепт врача.
+2 Always w___ up before you start running. (разминаться) || warm || warm up = разминаться.
+> v6
+1 She got the job because she had a lot of ___. || accent | gesture | *experience || experience = опыт.
+#part grammar | Грамматика
+> m1r1
+1 Why ___ your coat? Are you going out? || do you wear | *are you wearing | you are wearing || Прямо сейчас: Present Progressive.
+> m1r2
+1 This soup ___ more salt. || is needing | need | *needs || need — глагол состояния.
+> m1r4
+1 My uncle ___ a beard, but he shaved it off. || would have | *used to have | use to have || have — состояние, поэтому used to.
+> m2r1
+2 The children ___ (sleep) when we got home. || were sleeping || Фон в прошлом.
+> m2r2
+1 Stay here ___ I come back. || while | as | *until || until = до тех пор пока.
+> m2r3
+1 It was ___ good advice that I wrote it down. || so | *such | such a || advice неисчисляемое: such без a.
+> m3r1
+2 We ___ (not see) Kate since the party. || haven't seen / have not seen || since: Present Perfect.
+> m3r2
+1 It ___ since early morning, and the streets are wet. || is raining | rained | *has been raining || Длится до настоящего момента.
+> m4r1
+1 The guide, ___ name was Leo, knew every street. || who | *whose | which || Чьё имя: whose.
+> m4r2
+2 She closed the door ___ (quiet). || quietly || Описываем действие: наречие.
+> m4r3
+2 Today is ___ (hot) day of the year. || the hottest || hot → the hottest.
+> m5r1
+1 We've got ___ time before the bus, so let's have a coffee. || little | *a little | a few || a little = немного, но хватает.
+> m5r2
+1 The museum is free on Mondays. We ___ pay. || mustn't | must | *don't have to || Не обязательно.
+> m5r3
+1 You'd better ___ that wound. || to clean | *clean | cleaning || had better + глагол без to.
+> m6r1
+1 Watch out! That glass ___! || *is going to fall | will fall | falls || Видимая причина прямо сейчас.
+> m6r2
+2 By midnight we ___ (drive) 500 kilometres. || will have driven || by + момент в будущем.
+> m6r3
+1 I'll lend you the book when I ___ it. || will finish | finished | *have finished || После when нет will.
+> m6r4
+1 That ___ be Paul. Paul is much taller. || mustn't | *can't | might || Уверенность, что это не он.
+#part transform | Переделай предложение
+> m1r4
+3 I went swimming every day as a child, but I don't now. => I ___ swimming every day as a child. || used to go || Привычка в прошлом.
+> m2r2
+3 I was cooking. The phone rang. (WHILE) => The phone rang ___ cooking. || while i was || while + Past Progressive.
+> m3r1
+3 I started working here in 2020. => I ___ here since 2020. || have worked / have been working / 've worked / 've been working || since: Perfect.
+> m4r3
+3 My room is smaller than yours. => My room is not ___ yours. || as big as / as large as || not as ... as.
+> m5r2
+3 It is forbidden to take photos here. => You ___ photos here. || mustn't take / must not take / can't take / cannot take || Запрет.
+> m6r4
+3 Perhaps Lucy is ill. => Lucy ___ ill. || may be / might be / could be || Возможность.
+#part reading | Чтение
+#text The night bus library
+In a small town in Portugal there is a bus that never carries passengers. || В одном маленьком городе Португалии есть автобус, который никогда не возит пассажиров.
+It is full of books, and it only works at night. || Он полон книг и работает только ночью.
+Its driver, Joana, used to be a nurse. || Его водитель Жуана раньше была медсестрой.
+She noticed that many people who worked at night felt lonely and had nowhere to go during their breaks. || Она заметила, что многие, кто работает ночью, чувствуют себя одиноко и им некуда пойти в перерыв.
+
+Four years ago she bought an old school bus and spent six months repairing it. || Четыре года назад она купила старый школьный автобус и полгода его ремонтировала.
+Since then she has parked it outside the hospital, the bakery and the fire station. || С тех пор она паркует его у больницы, пекарни и пожарной станции.
+Visitors don't have to be quiet, and they can keep a book for as long as they want. || Посетители не обязаны соблюдать тишину и могут держать книгу сколько угодно.
+
+The most popular books are not new novels, as Joana expected, but cookbooks. || Самые популярные книги — не новые романы, как ожидала Жуана, а кулинарные.
+At four in the morning everybody is hungry, she says. || В четыре утра все голодные, говорит она.
+Next year she is going to buy a second bus for a nearby town. || В следующем году она собирается купить второй автобус для соседнего города.
+Q What is special about the bus? || It is very fast. | *It is a library. | It carries nurses. || It is full of books.
+Q Why did Joana start the project? || She lost her job. | She loved driving. | *She wanted to help night workers. || People who worked at night felt lonely.
+Q How long did it take to repair the bus? || *six months | four years | a year || Six months.
+Q What is one rule of the library? || You must be quiet. | *There is no time limit. | You have to pay. || They can keep a book for as long as they want.
+Q What surprised Joana? || the number of visitors | the price of the bus | *the kind of books people chose || Cookbooks, not novels.
+#part listening | Аудирование
+#audio A weekend plan
+Tom: Hi, Rita. We're going to climb Eagle Peak on Saturday. Do you want to come? || Привет, Рита. В субботу мы собираемся подняться на Орлиный пик. Хочешь с нами?
+Rita: I'd love to, but I've had a cough since Monday. || Я бы с радостью, но у меня с понедельника кашель.
+Tom: Oh no. Have you seen a doctor? || О нет. Ты была у врача?
+Rita: Yes. She says it isn't serious, but I shouldn't do any sport this week. || Да. Она говорит, что ничего серьёзного, но на этой неделе мне не стоит заниматься спортом.
+Tom: Then why don't we go next Saturday? The mountain isn't going anywhere! || Тогда почему бы не пойти в следующую субботу? Гора никуда не денется!
+Rita: Great! What do I have to bring? || Отлично! Что мне нужно взять?
+Tom: Good boots and some water. You don't have to bring food. My brother is making sandwiches. || Хорошие ботинки и воду. Еду брать не нужно. Мой брат делает бутерброды.
+Rita: Perfect. What time shall we meet? || Прекрасно. Во сколько встречаемся?
+Tom: At half past six, at the bus stop. It's early, but it will be too hot later. || В половине седьмого на автобусной остановке. Рано, но потом будет слишком жарко.
+Q What is wrong with Rita? || She has a sore throat. | *She has a cough. | She has hurt her leg. || I've had a cough since Monday.
+Q When will they go to the mountain? || this Saturday | on Monday | *next Saturday || Why don't we go next Saturday?
+Q What must Rita bring? || *boots and water | food | sandwiches and boots || Good boots and some water.
+Q Where are they meeting? || at Tom's house | *at the bus stop | at the mountain || At the bus stop.
+Q Why are they leaving so early? || The bus is cheaper. | Tom is busy later. | *It gets hot later in the day. || It will be too hot later.
+#part writing | Письмо
+T Напиши другу письмо (100–120 слов): расскажи о человеке, который повлиял на тебя, что вы пережили вместе и что собираетесь делать в этом году.
+P Приветствие и вступление
+P Кто это и давно ли вы знакомы (Present Perfect)
+P Один случай из прошлого (Past Simple и Past Progressive)
+P Планы (be going to, might)
+P Вопрос и прощание
+M Hi Mark, || Привет, Марк!
+M You asked me about someone important in my life, so I want to tell you about my cousin Alan. || Ты спрашивал о важном человеке в моей жизни, поэтому я хочу рассказать о двоюродном брате Алане.
+M I have known him since I was born, and he has always been honest with me. || Я знаю его с рождения, и он всегда был со мной честен.
+M Two years ago I was failing maths, and I wanted to give up. || Два года назад у меня не шла математика, и я хотел всё бросить.
+M One evening, while I was playing games, he came in, switched off the computer and opened my book. || Однажды вечером, пока я играл, он вошёл, выключил компьютер и открыл мой учебник.
+M We worked together every day until I passed the exam. || Мы занимались вместе каждый день, пока я не сдал экзамен.
+M This summer we are going to walk in the mountains for a week. || Этим летом мы собираемся на неделю в горы.
+M My sister might come with us too. || Возможно, с нами пойдёт и моя сестра.
+M What about you? Who do you rely on? || А ты? На кого ты полагаешься?
+M Take care! || Береги себя!
+#exam final | Финальный экзамен | Модули 1–12 | 90
+#part vocab | Лексика
+> v1
+1 I'm not ___ sport, but I love chess. || good | *into | fond || be into = увлекаться.
+> v2
+1 The car ___ on the motorway, so we called for help. || set off | slipped | *broke down || break down = сломаться.
+> v3
+2 I'm sorry I l___ you down. I promise it won't happen again. (подвести) || let || let down = подвести.
+> v4
+1 The village is so ___ that there is no road to it. || crowded | *remote | lively || remote = отдалённый.
+> v5
+1 I'm trying to ___ sugar. I only have one biscuit a day. || *cut down on | warm up | put on || cut down on = сократить.
+> v6
+1 Don't ___ me while I'm speaking, please. || hire | attend | *interrupt || interrupt = перебивать.
+> v7
+1 The wedding will ___ in an old castle. || celebrate | *take place | discover || take place = проходить.
+2 My grandmother gave me her r___ for apple cake. (рецепт блюда) || recipe || recipe — рецепт блюда, prescription — рецепт врача.
+> v8
+1 I knew the ending after five minutes. The film was so ___. || gripping | hilarious | *predictable || predictable = предсказуемый.
+> v9
+1 Could you ___ me ten pounds? I'll pay you back tomorrow. || borrow | *lend | owe || lend = дать в долг, borrow = взять в долг.
+2 Keep the r___ in case you want to return the shoes. (чек) || receipt || receipt = чек.
+> v10
+1 I need to ___ my phone. The battery is almost dead. || delete | download | *charge || charge = заряжать.
+> v11
+1 The ___ is too high, so I'm going to walk. || *fare | tip | view || fare = стоимость проезда.
+> v12
+1 There has been no rain for months. It's the worst ___ in years. || flood | *drought | law || drought = засуха.
+#part cloze | Текст с пропусками
+#cloze A letter from the lighthouse | Письмо с маяка
+My grandfather, {1} is eighty-two, was the last keeper of a lighthouse. || Мой дедушка, которому восемьдесят два года, был последним смотрителем маяка.
+He {2} live there with only a dog and a radio. || Раньше он жил там только с собакой и радио.
+The lighthouse {3} built in 1901, and it has never been closed. || Маяк построили в 1901 году, и его ни разу не закрывали.
+One night the wind was {4} strong that the windows broke. || Однажды ночью ветер был таким сильным, что окна разбились.
+Grandfather {5} been sleeping for an hour when he heard the noise. || Дедушка спал уже час, когда услышал шум.
+He repaired the light in {6} of the storm. || Он починил фонарь, несмотря на бурю.
+If he had stayed in bed, two ships {7} have hit the rocks. || Если бы он остался в кровати, два корабля разбились бы о скалы.
+The captains wrote to him and asked {8} he needed anything. || Капитаны написали ему и спросили, не нужно ли ему чего-нибудь.
+He asked them {9} send him a new radio. || Он попросил их прислать ему новое радио.
+I wish I {10} been there to see it. || Жаль, что меня там не было.
+A 1 | who | m4r1 | Дополнительная информация о человеке: who.
+A 2 | used to | m1r4 | live — состояние: used to.
+A 3 | was | m8r1 | Пассив в прошлом: was built.
+A 4 | so | m2r3 | so + прилагательное + that.
+A 5 | had | m7r1 | Past Perfect Progressive: had been sleeping.
+A 6 | spite | m11r1 | in spite of = несмотря на.
+A 7 | would / could / might | m9r3 | Тип 3: would have + V3.
+A 8 | if / whether | m12r2 | Косвенный вопрос да/нет.
+A 9 | to | m12r2 | ask + человек + to.
+A 10 | had | m11r2 | Сожаление о прошлом: wish + Past Perfect.
+#part grammar | Грамматика
+> m2r1
+1 I ___ my keys while I was running for the bus. || was dropping | *dropped | drop || Короткое событие на фоне.
+> m3r2
+1 How long ___ English? || do you learn | are you learning | *have you been learning || Длительность до настоящего.
+> m5r3
+1 You ___ to apologise to her. || should | *ought | had better || Только ought сочетается с to.
+> m6r3
+1 We can't start until the director ___. || will arrive | *arrives | arrived || После until нет will.
+> m7r1
+2 When we reached the cinema, the film ___ (already / begin). || had already begun || Раньше другого события: Past Perfect.
+> m7r2
+1 I didn't enjoy the concert. — ___ || So did I. | *Neither did I. | Neither do I. || Отрицание, Past Simple.
+> m7r3
+1 ___ of my five cousins lives here. || Neither | Both | *None || Больше двух: none.
+> m8r1
+2 The new bridge ___ (open) next month. || will be opened || Будущее, пассив.
+> m9r1
+1 If you mix blue and yellow, you ___ green. || would get | *get | got || Всегда верно: тип 0.
+> m9r2
+2 If I ___ (know) her number, I would call her. || knew || Воображаемая ситуация: Past Simple.
+> m10r1
+1 The film made me ___. || to cry | crying | *cry || make + объект + глагол без to.
+> m10r2
+1 He suggested ___ a taxi. || *taking | to take | take || suggest + -ing.
+> m10r3
+1 The ground is wet. It ___ during the night. || should have rained | *must have rained | can't have rained || Вывод по признаку.
+> m11r1
+1 She spoke slowly ___ everyone could understand. || because of | in order to | *so that || Цель + предложение.
+> m11r3
+1 I'd rather you ___ here tonight. || stay | *stayed | will stay || О другом человеке: Past Simple.
+> m12r3
+2 I don't cut my own hair. I ___ (have / it / cut) at the salon. || have it cut || have + предмет + V3.
+#part transform | Переделай предложение
+> m8r2
+3 A famous chef cooked our dinner. => Our dinner ___ a famous chef. || was cooked by || Past Simple Passive + by.
+> m9r1
+3 You won't pass if you don't revise. (UNLESS) => You won't pass ___. || unless you revise || unless без отрицания.
+> m9r3
+3 I didn't call you because I lost my phone. => If I hadn't lost my phone, I ___ you. || would have called / 'd have called || Тип 3.
+> m10r3
+3 It was a mistake to sell my bike. => I ___ my bike. || shouldn't have sold / should not have sold || Сожаление о прошлом.
+> m11r1
+3 Although it was raining, they played the match. (DESPITE) => They played the match ___ rain. || despite the || despite + существительное.
+> m11r2
+3 I'm sorry I don't have a brother. => I wish I ___ a brother. || had || Сожаление о настоящем.
+> m12r1
+3 "I have never been abroad," said Ivan. => Ivan said that he ___ abroad. || had never been / 'd never been || have been → had been.
+> m12r2
+3 "Where is the station?" she asked me. => She asked me where ___. || the station was || Прямой порядок слов.
+#part wordform | Словообразование
+> v5
+2 She did some ___ stretches before the race. (ENERGY → прилагательное) || energetic || energy → energetic.
+> v6
+2 Your ___ is much better now. (PRONOUNCE → существительное) || pronunciation || pronounce → pronunciation, без второй o.
+> v8
+2 The end of the film was really ___. (DISAPPOINT → прилагательное) || disappointing || Фильм разочаровывает: -ing.
+> v10
+2 The telephone was a very important ___. (INVENT → существительное) || invention || invent → invention.
+> v11
+2 The guest made a ___ about the noise. (COMPLAIN → существительное) || complaint || complain → complaint.
+> v12
+2 Air ___ is a serious problem in big cities. (POLLUTE → существительное) || pollution || pollute → pollution.
+#part reading | Чтение
+#text The repair café
+On the last Sunday of each month, a school kitchen in Ghent is turned into an unusual café. || В последнее воскресенье каждого месяца школьная кухня в Генте превращается в необычное кафе.
+Nobody comes for the coffee, although it is free. || За кофе сюда никто не приходит, хотя он бесплатный.
+They come with broken lamps, old radios and trousers without buttons. || Приходят со сломанными лампами, старыми радио и брюками без пуговиц.
+
+The idea belongs to Lotte Maes, a retired engineer. || Идея принадлежит Лотте Мас, инженеру на пенсии.
+When her coffee machine stopped working, the shop told her that it would be cheaper to buy a new one. || Когда её кофемашина сломалась, в магазине ей сказали, что дешевле купить новую.
+She went home, opened the machine and found that a tiny plastic part had broken. || Она пошла домой, разобрала машину и обнаружила, что сломалась крошечная пластиковая деталь.
+It cost her forty cents to replace. || Замена обошлась ей в сорок центов.
+
+If the shop had been honest, there would be no café today, she says with a smile. || Если бы магазин был честным, сегодня не было бы никакого кафе, говорит она с улыбкой.
+Visitors are not allowed to leave their things and go. || Посетителям нельзя оставить вещь и уйти.
+They have to sit next to a volunteer and learn how the repair is done. || Они должны сесть рядом с волонтёром и научиться чинить.
+About seven out of ten objects are saved. || Удаётся спасти примерно семь вещей из десяти.
+
+Some local shops complained at first, because they were afraid of losing customers. || Сначала некоторые местные магазины жаловались, потому что боялись потерять покупателей.
+Now two of them send people to Lotte when they cannot help. || Теперь два из них отправляют людей к Лотте, когда не могут помочь сами.
+Q Why do people go to the café? || to drink coffee | *to repair their things | to buy old objects || Они приносят сломанные вещи.
+Q What did the shop tell Lotte? || *to buy a new machine | to repair the machine | to come back later || It would be cheaper to buy a new one.
+Q What was the real problem with the machine? || It was too old. | The battery was dead. | *A small part was broken. || A tiny plastic part had broken.
+Q What does Lotte mean by "there would be no café today"? || She wants to close the café. | *The shop's bad advice gave her the idea. | The shop helped her to open it. || Из-за нечестного совета и появилась идея.
+Q What must visitors do? || pay for the repair | leave their things | *take part in the repair || They have to sit and learn.
+Q How have some shops changed their opinion? || *They now work with the café. | They have closed. | They still complain. || Two of them send people to Lotte.
+#part listening | Аудирование
+#audio A call to the hotel
+Clerk: Good evening, Lake View Hotel. How can I help you? || Добрый вечер, отель «Лейк Вью». Чем могу помочь?
+Guest: Hello. I booked a double room for Friday, but I'd like to change the date. || Здравствуйте. Я забронировал двухместный номер на пятницу, но хотел бы поменять дату.
+Clerk: Certainly. What's your name, please? || Конечно. Как ваше имя?
+Guest: Daniel Novak. I wish I had called earlier, but my flight was cancelled today. || Даниэль Новак. Жаль, что не позвонил раньше, но мой рейс сегодня отменили.
+Clerk: No problem. We have a room on Saturday, but it doesn't have a view of the lake. || Ничего страшного. На субботу есть номер, но без вида на озеро.
+Guest: I'd rather have the view. What about Sunday? || Я бы предпочёл с видом. А в воскресенье?
+Clerk: Yes, Sunday is available. It's ninety euros, and breakfast is included. || Да, на воскресенье есть. Девяносто евро, завтрак включён.
+Guest: Lovely. My wife asked me if you had a swimming pool. || Чудесно. Жена спрашивала, есть ли у вас бассейн.
+Clerk: We do, but it's being repaired at the moment. It will be ready in June. || Есть, но сейчас его ремонтируют. Он будет готов в июне.
+Guest: That's fine. We'll swim in the lake! || Ничего. Поплаваем в озере!
+Q Why does the guest call? || to complain | to cancel the room | *to change the date || I'd like to change the date.
+Q Why does he need a new date? || His wife is ill. | *His flight was cancelled. | He has to work. || My flight was cancelled today.
+Q What is the problem with Saturday's room? || *There is no view. | It is a single room. | It is too expensive. || It doesn't have a view of the lake.
+Q When will the guests stay? || on Friday | on Saturday | *on Sunday || Sunday is available.
+Q What does the price include? || the pool | *breakfast | dinner || Breakfast is included.
+Q What do we learn about the pool? || It is closed forever. | It is only for adults. | *It is not open now. || It's being repaired.
+#part writing | Письмо
+T Напиши эссе (130–150 слов): «Young people should do volunteer work before they finish school. Do you agree?»
+P Вступление: тема своими словами и твоё мнение
+P Два аргумента с примерами
+P Аргумент другой стороны: although, on the other hand
+P Вывод другими словами
+M Every year millions of people give their time to help others for free. || Каждый год миллионы людей бесплатно тратят своё время, чтобы помогать другим.
+M In my opinion, every pupil should try volunteer work before leaving school. || По-моему, каждый ученик должен попробовать волонтёрство до окончания школы.
+M First of all, it teaches skills that are not taught in lessons. || Прежде всего, оно учит тому, чему не учат на уроках.
+M When my class helped at an animal centre, we learned to work as a team and to solve problems quickly. || Когда наш класс помогал в приюте для животных, мы научились работать в команде и быстро решать проблемы.
+M Secondly, young people start to understand the community they live in. || Во-вторых, молодые люди начинают понимать сообщество, в котором живут.
+M If I hadn't visited older people last winter, I would never have known how lonely some of them are. || Если бы прошлой зимой я не навещал пожилых людей, я бы никогда не узнал, как одиноки некоторые из них.
+M On the other hand, some pupils are already very busy, and they shouldn't be made to do more. || С другой стороны, некоторые ученики и так очень заняты, и не стоит заставлять их делать ещё больше.
+M However, even two hours a month can make a difference. || Однако даже два часа в месяц могут что-то изменить.
+M To sum up, I believe that volunteer work is good for society and for the volunteers themselves. || Подводя итог, я считаю, что волонтёрство полезно и обществу, и самим волонтёрам.

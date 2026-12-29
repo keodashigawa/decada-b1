@@ -1,0 +1,124 @@
+#module 8 | Искусство повсюду | Фильмы, музыка, искусство | 7
+#words
+@Кино
+plot | сюжет
+director | режиссёр
+scene | сцена
+special effects | спецэффекты
+cast | актёрский состав
+leading role | главная роль
+release | выпускать
+be based on | быть основанным на
+soundtrack | саундтрек
+@Музыка
+lyrics | слова песни
+tune | мелодия
+band | группа
+audience | публика
+perform | выступать, исполнять
+live concert | живой концерт
+hit | хит
+@Искусство
+exhibition | выставка
+gallery | галерея
+painting | картина
+portrait | портрет
+sketch | набросок
+landscape | пейзаж
+artist | художник
+@Отзывы
+review | рецензия
+predictable | предсказуемый
+gripping | увлекательный, держащий в напряжении
+disappointing | разочаровывающий
+recommend | рекомендовать
+hilarious | уморительный
+moving | трогательный
+critic | критик
+#rule m8r1 | Passive: форма и времена
+S Пассив нужен, когда важно само действие или его объект, а не тот, кто его сделал. Формула всегда одна: be в нужном времени + V3. Меняется только be: is, was, has been, will be, is being. С модальными глаголами получается can be done, must be done.
+F Настоящее :: is made · is being made · has been made
+F Прошедшее :: was made · was being made · had been made
+F Будущее и модальные :: will be made · can be made · must be made
+E The film was released in 2021. || Фильм вышел в 2021 году.
+E A new gallery is being built near the park. || Рядом с парком строят новую галерею.
+E Tickets can be bought online. || Билеты можно купить онлайн.
+X The picture painted in 1890. → The picture was painted in 1890. || Картина не рисовала сама, нужен be + V3.
+Q These songs ___ all over the world. || know | *are known | are knowing || Песни знают: be + V3.
+Q The concert ___ because of the storm yesterday. || is cancelled | has cancelled | *was cancelled || yesterday: was + V3.
+#rule m8r2 | Из актива в пассив: by, with и два дополнения
+S Дополнение активного предложения становится подлежащим пассивного. Исполнителя вводит by, инструмент или материал — with. Если исполнитель неизвестен или неважен, его не называют. У глаголов give, show, send, offer два дополнения, и чаще в начало ставят человека.
+F Перевод в пассив :: Van Gogh painted it → It was painted by Van Gogh
+F Инструмент :: The door was opened with a key
+F Два дополнения :: They gave her a prize → She was given a prize
+E The main role is played by a young actress. || Главную роль играет молодая актриса.
+E We were shown a short film. || Нам показали короткий фильм.
+X The song was written from my brother. → The song was written by my brother. || Исполнителя вводит by.
+Q The portrait was painted ___ a very small brush. || by | *with | from || Кисть — инструмент, значит with.
+Q They offered him a job. → He ___ a job. || offered | is offered | *was offered || offered в прошлом → was offered.
+#tasks
+> m8r1
+1 The lyrics ___ into ten languages since last year. || were translated | *have been translated | are translated || since last year: Present Perfect Passive.
+1 The winner ___ tomorrow evening. || is announced | was announced | *will be announced || tomorrow: will be + V3.
+1 Be quiet, please. The scene ___ right now. || is filmed | *is being filmed | was filmed || right now: is being + V3.
+2 This castle ___ (build) in 1520. || was built || Год в прошлом: was + V3.
+2 Food must not ___ (take) into the gallery. || be taken || Модальный глагол + be + V3.
+2 Three paintings ___ (steal) last night. || were stolen || Множественное число: were + V3.
+4 Этот фильм был снят в Италии. || This film was made in Italy. / This movie was made in Italy. / This film was shot in Italy. / This movie was shot in Italy. / This film was filmed in Italy. / This movie was filmed in Italy. || was + V3.
+4 Английский изучают во многих странах. || English is studied in many countries. / English is learnt in many countries. / English is learned in many countries. || Факт: is + V3.
+> m8r2
+1 The soup was served ___ a silver spoon. || by | *with | of || Ложка — инструмент.
+2 The soundtrack was written ___ a famous composer. || by || Исполнитель: by.
+3 A teenager wrote this song. => This song ___ a teenager. || was written by || Past Simple Passive + by.
+3 They are repairing the stage. => The stage ___. || is being repaired || Present Progressive Passive.
+3 Someone has broken the window. => The window ___. || has been broken || Present Perfect Passive.
+3 They gave the band a prize. => The band ___ a prize. || was given / were given || Человек или группа в начале: was given.
+3 You can see the exhibition until May. => The exhibition ___ until May. || can be seen || can + be + V3.
+4 Ей подарили билет на концерт. || She was given a ticket to the concert. / She was given a concert ticket. / She was given a ticket for the concert. || give с двумя дополнениями.
+#reading The cinema that moves
+In the north of Scotland there are villages where the nearest cinema is three hours away. || На севере Шотландии есть деревни, от которых до ближайшего кинотеатра три часа езды.
+So the cinema comes to them. || Поэтому кинотеатр приезжает к ним сам.
+A large blue lorry is driven from village to village, and its sides are opened like a box. || Большой синий грузовик ездит из деревни в деревню, и его стенки раскрываются, как коробка.
+In less than an hour it is turned into a warm room with eighty seats. || Меньше чем за час он превращается в тёплый зал на восемьдесят мест.
+
+The project was started in the 1990s and is loved by both children and grandparents. || Проект запустили в 1990-х, и его любят и дети, и бабушки с дедушками.
+New films are shown there soon after they are released, and tickets are sold at a low price. || Новые фильмы показывают там вскоре после выхода, а билеты продают недорого.
+
+The driver does everything: he parks the lorry, sells tickets and starts the film. || Водитель делает всё: паркует грузовик, продаёт билеты и запускает фильм.
+Sometimes a show has to be cancelled because of strong wind, but this is rarely done. || Иногда сеанс приходится отменять из-за сильного ветра, но так бывает редко.
+People here have been given something bigger than a film: a reason to meet. || Местным подарили нечто большее, чем кино: повод встретиться.
+Q Why does the cinema travel? || It is broken. | *The villages are far from cinemas. | The driver likes travelling. || The nearest cinema is three hours away.
+Q What happens in less than an hour? || The film ends. | *The lorry becomes a cinema. | The tickets are sold out. || It is turned into a warm room.
+Q Who likes the project? || only children | only older people | *people of different ages || Children and grandparents.
+Q Why are shows sometimes cancelled? || *because of the weather | because nobody comes | because films are old || Because of strong wind.
+Q What is the main idea of the last sentence? || Films are too long. | *The cinema brings people together. | People need more cinemas. || A reason to meet.
+#listening After the film
+Kate: So, what did you think of it? || Ну, как тебе?
+Sam: Honestly, it was a bit disappointing. The plot was so predictable. || Честно говоря, я немного разочарован. Сюжет такой предсказуемый.
+Kate: Really? I found it gripping, especially the scene on the bridge. || Правда? Меня он захватил, особенно сцена на мосту.
+Sam: That was good. The special effects were great too. || Она хорошая. И спецэффекты отличные.
+Kate: Did you know it's based on a true story? || А ты знал, что он основан на реальной истории?
+Sam: No! Who was the leading role played by? || Нет! А кто сыграл главную роль?
+Kate: A student. He was chosen from two thousand people. || Студент. Его выбрали из двух тысяч человек.
+Sam: Wow. He was the best thing in the film. || Ого. Он и был лучшим в фильме.
+Q What didn't Sam like? || the music | *the plot | the actors || The plot was predictable.
+Q Which scene did Kate like most? || *the one on the bridge | the first one | the last one || Especially the scene on the bridge.
+Q What is the film based on? || a book | a game | *real events || A true story.
+Q Who played the leading role? || a famous actor | *a student | the director || A student chosen from two thousand people.
+#writing Рецензия
+T Напиши рецензию на фильм, который ты недавно видел (100–120 слов).
+P Название, жанр, режиссёр, когда вышел: пассив
+P Сюжет в двух-трёх предложениях, Present Simple, без финала
+P Что понравилось и что нет: игра, музыка, эффекты
+P Кому советуешь
+U It was directed by ... || Режиссёр фильма — ...
+U The film is set in ... || Действие происходит в ...
+U What I liked most was ... || Больше всего мне понравилось ...
+U I would recommend it to anyone who ... || Советую всем, кто ...
+M The Last Lighthouse is a drama which was released last year. || «Последний маяк» — драма, которая вышла в прошлом году.
+M The film is set on a small island and is based on a true story. || Действие происходит на маленьком острове, фильм основан на реальной истории.
+M It tells the story of a girl who has to save her family's lighthouse. || Он рассказывает о девушке, которая должна спасти маяк своей семьи.
+M The leading role is played by a new actress, and she is excellent. || Главную роль играет новая актриса, и она великолепна.
+M What I liked most was the music, which was recorded near the sea. || Больше всего мне понравилась музыка, записанная у моря.
+M However, some scenes are too slow, and the ending is a little predictable. || Однако некоторые сцены слишком медленные, а финал немного предсказуем.
+M I would recommend it to anyone who enjoys quiet, moving stories. || Советую всем, кому нравятся спокойные, трогательные истории.

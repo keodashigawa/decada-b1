@@ -1,0 +1,136 @@
+#module 4 | По всему миру | Города, страны, природа | 3
+#words
+@Город
+capital | столица
+crowded | переполненный людьми
+skyscraper | небоскрёб
+neighbourhood | район, окрестности
+sight | достопримечательность
+public transport | общественный транспорт
+lively | оживлённый
+suburb | пригород
+@Страны
+border | граница
+population | население
+local | местный
+currency | валюта
+native language | родной язык
+foreign | иностранный
+abroad | за границей, за границу
+@Природа
+island | остров
+desert | пустыня
+valley | долина
+waterfall | водопад
+coast | побережье
+peak | вершина
+rainforest | тропический лес
+cliff | утёс, обрыв
+cave | пещера
+@Описание мест
+breathtaking | захватывающий дух
+ancient | древний
+remote | отдалённый
+huge | огромный
+peaceful | спокойный, мирный
+narrow | узкий
+be located in | находиться в
+#rule m4r1 | Определительные придаточные: defining и non-defining
+S Defining relative clause уточняет, о ком или о чём речь: без неё смысл теряется, запятых нет. Non-defining даёт дополнительную информацию и выделяется запятыми. who — о людях, which — о вещах, where — о местах, whose — чей, when — о времени. that заменяет who и which только в defining.
+F Defining :: The man who / that lives here is a guide
+F Non-defining :: Oslo, which is the capital, is expensive
+F Можно опустить :: The city (that) I visited — если дальше есть своё подлежащее
+E That's the hotel where we stayed. || Это отель, где мы останавливались.
+E My uncle, who lives in Rome, speaks four languages. || Мой дядя, который живёт в Риме, говорит на четырёх языках.
+E I met a girl whose father is a pilot. || Я познакомился с девушкой, чей отец — пилот.
+X Paris, that is in France, is lovely. → Paris, which is in France, is lovely. || После запятой that не ставят.
+Q The village ___ I was born is very small. || which | *where | who || Место, где я родился: where.
+Q Lake Baikal, ___ is in Siberia, is very deep. || that | where | *which || Есть запятые, поэтому which.
+#rule m4r2 | Прилагательные и наречия
+S Прилагательное описывает предмет, наречие описывает действие. Обычно наречие получается с помощью -ly. После be, look, feel, seem, taste, smell ставим прилагательное. Запомни исключения: good → well, fast → fast, hard → hard, late → late; hardly значит «едва», lately значит «в последнее время».
+F Прилагательное :: a quiet street · The street is quiet
+F Наречие :: He speaks quietly · She drives well
+E The soup smells delicious. || Суп пахнет восхитительно.
+E He works hard, but he hardly sleeps. || Он много работает, но почти не спит.
+X She sings beautiful. → She sings beautifully. || Описываем действие, нужно наречие.
+Q You look ___ today. || happily | *happy | happiness || После look ставим прилагательное.
+Q Our guide spoke English very ___. || good | goodly | *well || Наречие от good — well.
+#rule m4r3 | Сравнения
+S Короткие прилагательные получают -er и -est, длинные — more и the most. Равенство показываем через as ... as, неравенство через not as ... as или less ... than. Исключения: good – better – best, bad – worse – worst, far – further – furthest. Усилить сравнение помогают much, a lot, far.
+F Сравнение :: bigger than · more expensive than · less crowded than
+F Превосходная степень :: the biggest · the most expensive
+F Равенство :: as tall as · not as tall as
+E This beach is much quieter than the other one. || Этот пляж намного тише другого.
+E It's the oldest bridge in the country. || Это самый старый мост в стране.
+E Trains are not as fast as planes. || Поезда не такие быстрые, как самолёты.
+X This city is more big than mine. → This city is bigger than mine. || Короткое прилагательное получает -er.
+Q It was ___ trip of my life. || the better | *the best | best || Превосходная степень с the.
+Q The bus is ___ the train. || cheaper as | as cheap than | *cheaper than || Сравнение: -er + than.
+#tasks
+> m4r1
+1 I know a man ___ has climbed that mountain. || which | *who | whose || Речь о человеке.
+1 The woman ___ bag was stolen called the police. || who | which | *whose || Чья сумка: whose.
+2 Istanbul, ___ lies on two continents, is very old. (which / that) || which || После запятой только which.
+3 We stayed in a hotel. It had a pool. (WHICH) => We stayed in a hotel ___ a pool. || which had || which заменяет it.
+4 Это место, где мы познакомились. || This is the place where we met. / That's the place where we met. / That is the place where we met. || Место: where.
+> m4r2
+1 The driver was tired and drove very ___. || slow | *slowly | slowness || Описываем действие.
+1 I can ___ hear you. It's too noisy here. || hard | *hardly | harder || hardly = едва.
+2 The children were playing ___ (happy) in the park. || happily || happy → happily.
+3 He is a careful climber. => He climbs ___. || carefully || Наречие от careful.
+4 Она хорошо говорит по-английски. || She speaks English well. || Наречие well стоит в конце.
+> m4r3
+1 My suitcase is ___ than yours. || heavy | more heavy | *heavier || heavy → heavier.
+2 This is ___ (bad) hotel I've ever stayed in. || the worst || bad → the worst.
+2 Living in the country is ___ (peaceful) than living in the city. || more peaceful || Длинное прилагательное: more.
+3 The museum is more interesting than the park. => The park is not ___ the museum. || as interesting as || not as ... as.
+3 No street in the city is longer than this one. => This is ___ street in the city. || the longest || Превосходная степень.
+4 Лето здесь намного жарче, чем зима. || Summer here is much hotter than winter. / Summer is much hotter than winter here. / The summer here is much hotter than the winter. || hot → hotter, усилитель much.
+#reading A town under the ground
+In the middle of the Australian desert there is a small town where many people live underground. || Посреди австралийской пустыни есть маленький город, где многие живут под землёй.
+Coober Pedy, which began as a mining town in 1915, is one of the hottest places in the country. || Кубер-Педи, который возник как шахтёрский посёлок в 1915 году, — одно из самых жарких мест страны.
+In summer it can be more than 45 degrees outside. || Летом на улице может быть больше 45 градусов.
+
+The first miners noticed that their tunnels were much cooler than their houses. || Первые шахтёры заметили, что в их туннелях намного прохладнее, чем в домах.
+So they started to build bedrooms, kitchens and even a church below the surface. || Поэтому они начали строить спальни, кухни и даже церковь под поверхностью.
+Today visitors can sleep in an underground hotel, which is as quiet as a cave. || Сегодня туристы могут переночевать в подземном отеле, где тихо, как в пещере.
+
+Life there is not as strange as it sounds. || Жизнь там не такая странная, как кажется.
+The homes are bright and comfortable, and the temperature hardly changes all year. || Дома светлые и удобные, а температура почти не меняется весь год.
+But there is one thing that local people miss: windows. || Но есть одно, чего местным не хватает: окна.
+Q Where is the town? || on the coast | *in the desert | in the mountains || In the middle of the Australian desert.
+Q Why did people start building underground? || It was cheaper. | It was safer. | *It was cooler. || Tunnels were much cooler.
+Q What can tourists do there? || *stay in a hotel below the ground | buy a house | work in a mine || Visitors can sleep in an underground hotel.
+Q What does the text say about the temperature in the homes? || It is very high. | It changes every day. | *It stays almost the same. || Hardly changes = почти не меняется.
+Q What don't the homes have? || kitchens | *windows | light || Local people miss windows.
+#listening At the tourist office
+Woman: Good morning. Can I help you? || Доброе утро. Могу я вам помочь?
+Man: Yes. We only have one day here. What's the best sight in the city? || Да. У нас здесь всего один день. Какая лучшая достопримечательность в городе?
+Woman: Most people go to the castle, but it's crowded in the morning. || Большинство идёт в замок, но утром там много людей.
+Man: So when should we go? || Тогда когда нам идти?
+Woman: After four. In the morning, take a boat to the island. It's more peaceful. || После четырёх. А утром плывите на лодке на остров. Там спокойнее.
+Man: How much is the boat? || Сколько стоит лодка?
+Woman: Eight euros for adults and five for children. || Восемь евро для взрослых и пять для детей.
+Man: Two adults and one child, please. || Двое взрослых и один ребёнок, пожалуйста.
+Q What is the problem with the castle in the morning? || It's closed. | It's expensive. | *There are too many people. || It's crowded.
+Q When does the woman recommend visiting the castle? || before noon | *after four o'clock | at eight || After four.
+Q What is the island like? || *quiet | lively | far away || It's more peaceful.
+Q How much will the man pay? || thirteen euros | eighteen euros | *twenty-one euros || 8 + 8 + 5 = 21.
+#writing Статья
+T Напиши статью для школьного журнала (100–120 слов): «A place everyone should visit».
+P Заголовок и вопрос читателю в первой строке
+P Где находится место и чем известно: which, where
+P Что там делать: сравнения и сильные прилагательные
+P Почему стоит поехать: вывод и совет
+U Have you ever dreamed of ...? || Ты когда-нибудь мечтал о ...?
+U It is located in ... || Оно находится в ...
+U One of the most ... places I have ever seen || Одно из самых ... мест, что я видел
+U If you like ..., this is the place for you. || Если тебе нравится ..., это место для тебя.
+M The Lake with Two Colours || Озеро двух цветов
+M Have you ever seen a lake that has two colours? || Ты когда-нибудь видел озеро, у которого два цвета?
+M Balkhash, which is located in the east of Kazakhstan, is one of the most unusual lakes in the world. || Балхаш, который находится на востоке Казахстана, — одно из самых необычных озёр мира.
+M One half has fresh water and the other half is salty. || В одной половине вода пресная, а другая половина солёная.
+M In summer you can swim, fish or simply watch the sunset, which is breathtaking. || Летом можно купаться, рыбачить или просто смотреть на закат, от которого захватывает дух.
+M The beaches are quieter than at the seaside, and the local fish is delicious. || Пляжи здесь тише, чем на море, а местная рыба очень вкусная.
+M If you like peaceful places, this is the place for you. || Если ты любишь спокойные места, это место для тебя.
+M Bring a hat, because it gets really hot! || Возьми шляпу, потому что бывает очень жарко!

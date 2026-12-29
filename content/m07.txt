@@ -1,0 +1,132 @@
+#module 7 | Разные культуры | История, искусство, кухня, праздники | 6
+#words
+@История
+century | век
+ruins | руины
+archaeologist | археолог
+discover | обнаружить
+empire | империя
+civilisation | цивилизация
+warrior | воин
+ancestor | предок
+@Праздники и традиции
+tradition | традиция
+celebrate | праздновать
+festival | фестиваль
+parade | парад
+costume | костюм
+fireworks | фейерверк
+take place | проходить, состояться
+custom | обычай
+@Кухня
+cuisine | кухня страны
+dish | блюдо
+recipe | рецепт блюда
+spicy | острый
+taste | вкус, пробовать
+boil | варить, кипятить
+fry | жарить
+bake | печь
+@Искусство и ремёсла
+sculpture | скульптура
+pottery | керамика
+craft | ремесло
+carpet | ковёр
+heritage | наследие
+masterpiece | шедевр
+handmade | ручной работы
+#rule m7r1 | Past Perfect Simple и Progressive
+S Past Perfect — это «прошлое до прошлого»: одно событие уже закончилось, когда началось другое. Past Perfect Progressive подчёркивает, сколько времени действие длилось до этого момента. Маркеры: by the time, already, before, after, when. Если порядок событий и так ясен, можно обойтись Past Simple.
+F Simple :: had + V3 · The show had started when we came
+F Progressive :: had been + V-ing · We had been waiting for an hour
+E When we got to the square, the parade had finished. || Когда мы дошли до площади, парад уже закончился.
+E Her hands were dirty because she had been making pottery. || Руки у неё были грязные, потому что она лепила керамику.
+X When I arrived, she already left. → When I arrived, she had already left. || Она ушла раньше, чем я приехал.
+Q I was hungry because I ___ breakfast. || didn't have | *hadn't had | haven't had || Завтрака не было раньше, до момента в прошлом.
+Q They ___ for two years before they found the temple. || *had been digging | have been digging | were digging || Длительность до момента в прошлом.
+#rule m7r2 | so, neither, too, either: «я тоже»
+S Чтобы согласиться с утверждением, говорим So do I или I do too. Чтобы согласиться с отрицанием, говорим Neither do I или I don't either. Вспомогательный глагол берём из первой фразы: am, do, did, have, can. После so и neither порядок обратный: глагол перед подлежащим.
+F Да + да :: I like it. — So do I. / I do too.
+F Нет + нет :: I can't cook. — Neither can I. / I can't either.
+E She has been to Peru, and so has her sister. || Она была в Перу, и её сестра тоже.
+E He didn't enjoy the food, and I didn't either. || Ему не понравилась еда, и мне тоже.
+X I love music. — So I do. → I love music. — So do I. || После so сначала глагол, потом подлежащее.
+Q I'm tired. — ___ || So do I. | *So am I. | Neither am I. || В первой фразе глагол am.
+Q I haven't seen this film. — ___ || So have I. | I haven't too. | *Neither have I. || Отрицание, глагол have.
+#rule m7r3 | both, either, neither, all, none и парные союзы
+S both, either, neither говорят о двух; all, none — о трёх и более. Парные союзы: both ... and (и ..., и ...), either ... or (или ..., или ...), neither ... nor (ни ..., ни ...), not only ... but also (не только ..., но и ...). После neither и none глагол стоит без отрицания.
+F О двух :: both of them · either of them · neither of them
+F О группе :: all of us · none of us
+F Пары :: both A and B · either A or B · neither A nor B · not only A but also B
+E Neither of my parents eats spicy food. || Ни один из моих родителей не ест острое.
+E The dish is not only cheap but also delicious. || Это блюдо не только дешёвое, но и вкусное.
+X None of my friends didn't come. → None of my friends came. || none уже содержит отрицание.
+Q We can meet ___ on Friday or on Saturday. || both | neither | *either || Пара either ... or.
+Q I have three brothers. ___ of them can dance. || Neither | *None | Both || Их трое, поэтому none.
+#tasks
+> m7r1
+1 By the time the police came, the thief ___. || escaped | *had escaped | has escaped || Сбежал раньше, чем приехала полиция.
+1 He was tired because he ___ all night. || has been driving | drives | *had been driving || Длительность до момента в прошлом.
+2 She ___ (never / see) snow before she moved to Norway. || had never seen / 'd never seen || До переезда: Past Perfect.
+3 First we ate. Then we watched the fireworks. (AFTER) => We watched the fireworks after we ___. || had eaten || Более раннее действие: had + V3.
+4 Когда мы приехали, фестиваль уже начался. || When we arrived, the festival had already started. / When we arrived, the festival had already begun. / When we came, the festival had already started. / When we came, the festival had already begun. / The festival had already started when we arrived. / The festival had already begun when we arrived. || Начался раньше, чем мы приехали.
+> m7r2
+1 I can't stand loud music. — ___ || So can I. | *Neither can I. | I can too. || Отрицание can't.
+2 Tim went to the museum, and so ___ his friends. || did || went — Past Simple, вспомогательный did.
+2 She doesn't like fish, and I don't ___. || either || В отрицании either.
+3 My mother can bake bread. My aunt can bake bread. => My mother can bake bread, and ___ my aunt. || so can || so + can + подлежащее.
+> m7r3
+1 ___ of the two restaurants was open, so we went home. || None | *Neither | Both || Их два, и ни один.
+1 You can have ___ tea or coffee. || both | *either | neither || either ... or.
+2 Neither Olga ___ Ivan knew the answer. || nor || neither ... nor.
+3 Paul plays the piano. He plays the violin too. (BOTH) => Paul plays ___ the violin. || both the piano and || both ... and.
+3 She doesn't eat meat. She doesn't eat fish. => She eats ___ fish. || neither meat nor || neither ... nor, без отрицания у глагола.
+4 Все мои друзья любят этот праздник. || All my friends love this festival. / All of my friends love this festival. / All my friends like this festival. / All of my friends like this festival. / All my friends love this holiday. / All of my friends love this holiday. / All my friends like this holiday. / All of my friends like this holiday. || all (of) my friends + множественное число.
+#reading The bread oven under the garden
+When Rosa and her husband bought an old house in a Spanish village, they only wanted a place for the summer. || Когда Роза с мужем купили старый дом в испанской деревне, им просто нужно было место на лето.
+They had been digging in the garden for a week when they hit something hard. || Они копали в саду уже неделю, когда наткнулись на что-то твёрдое.
+It was neither a stone nor a pipe. It was the roof of an old bread oven. || Это был не камень и не труба. Это была крыша старой хлебной печи.
+
+An archaeologist from the local museum told them that people had built it about four centuries earlier. || Археолог из местного музея сказал им, что люди построили её примерно четыре века назад.
+At that time, families had not had ovens at home, so the whole street had baked bread together. || Тогда у семей не было печей дома, поэтому вся улица пекла хлеб вместе.
+
+Rosa could either sell the oven to the museum or repair it. || Роза могла либо продать печь музею, либо починить её.
+She chose to repair it, and both her neighbours and her family helped. || Она решила починить её, и ей помогли и соседи, и семья.
+Now the village bakes there on the first Saturday of every month. || Теперь вся деревня печёт там хлеб в первую субботу каждого месяца.
+None of the bread is for sale, but nobody goes home without a warm loaf. || Хлеб не продают, но никто не уходит домой без тёплой буханки.
+Q What were they doing when they found the oven? || painting the house | *working in the garden | baking bread || They had been digging in the garden.
+Q How old is the oven? || about 40 years | about 100 years | *about 400 years || Four centuries.
+Q Why did people bake together in the past? || It was a festival. | *They had no ovens at home. | Bread was expensive. || Families had not had ovens at home.
+Q What did Rosa decide to do with the oven? || sell it | give it away | *repair it || She chose to repair it.
+Q What happens once a month? || *Villagers bake bread. | The museum opens. | Rosa sells bread. || On the first Saturday of every month.
+#listening Planning a food festival
+Nina: The school festival is in two weeks. Have you chosen a dish, Omar? || Школьный фестиваль через две недели. Ты выбрал блюдо, Омар?
+Omar: Yes, I'm making my grandmother's rice with vegetables. It isn't spicy. || Да, я готовлю бабушкин рис с овощами. Он не острый.
+Nina: Good. I don't like spicy food. || Хорошо. Я не люблю острое.
+Omar: Neither do I. What about you? || Я тоже. А ты что готовишь?
+Nina: I had planned to bake a cake, but both ovens at school are broken. || Я планировала испечь торт, но обе печи в школе сломаны.
+Omar: Then make something cold, like a fruit salad. || Тогда сделай что-нибудь холодное, например фруктовый салат.
+Nina: Great idea. Will there be a costume parade too? || Отличная идея. А парад костюмов тоже будет?
+Omar: Yes, at three, after the food. || Да, в три, после еды.
+Q When is the festival? || tomorrow | next week | *in two weeks || In two weeks.
+Q What do Nina and Omar agree about? || *They don't like spicy food. | They love cakes. | They hate rice. || I don't like spicy food. — Neither do I.
+Q Why can't Nina bake a cake? || She has no recipe. | *The ovens don't work. | She has no time. || Both ovens are broken.
+Q What happens at three o'clock? || the meal | a concert | *the parade || A costume parade at three.
+#writing История о празднике
+T Напиши историю (110–130 слов), которая заканчивается так: «It was the best celebration we had ever had.»
+P Обстановка: где и какой праздник
+P Что случилось раньше: Past Perfect
+P Проблема и как вы её решили
+P Последнее предложение из задания
+U By the time we arrived, ... had already ... || К нашему приезду ... уже ...
+U To our surprise, ... || К нашему удивлению, ...
+U Not only ... but also ... || Не только ..., но и ...
+M Last spring our whole street decided to celebrate the new season together. || Прошлой весной вся наша улица решила вместе отпраздновать новый сезон.
+M We had been preparing for a week, and everybody had cooked something special. || Мы готовились неделю, и каждый приготовил что-то особенное.
+M But by the time the guests arrived, it had started to rain. || Но к приходу гостей начался дождь.
+M The tables were wet, and the music had stopped. || Столы промокли, а музыка смолкла.
+M Neither my father nor the neighbours knew what to do. || Ни мой отец, ни соседи не знали, что делать.
+M Then old Mrs Kim opened her garage and told everyone to come in. || Тогда старая миссис Ким открыла свой гараж и велела всем заходить.
+M There was not only enough space but also a piano! || Там было не только достаточно места, но и пианино!
+M We sang, danced and ate until midnight. || Мы пели, танцевали и ели до полуночи.
+M It was the best celebration we had ever had. || Это был лучший праздник в нашей жизни.
