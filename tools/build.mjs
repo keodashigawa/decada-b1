@@ -153,10 +153,24 @@ modules.forEach(m => {
 essay.ch.forEach(c => { scan(c.en); scanPairs(c.s); });
 exams.forEach(e => e.parts.forEach(p => { p.items.forEach(scanItem); (p.p || []).forEach(scanPairs); if (p.w) scanPairs(p.w.model); }));
 
-const count = { слова: words.length, правила: ids.size, задания: modules.reduce((s, m) => s + m.tasks.length + m.rules.reduce((a, r) => a + r.q.length, 0) + m.reading.q.length + m.listening.q.length, 0), экзамены: exams.map(e => `${e.id}: ${e.parts.reduce((s, p) => s + p.items.length, 0)}`).join(', '), 'слов в эссе': essay.ch.reduce((s, c) => s + c.s.reduce((a, [t]) => a + t.split(/\s+/).length, 0), 0), словарик: Object.keys(gloss).length };
+// главный список слов: переводы, примеры и категории свои
+const main = { name: 'Key Links B1: слова с моих скриншотов', words: [], gloss: {}, tracks: JSON.parse(fs.readFileSync(path.join(root, 'content/main/tracks.json'), 'utf8')) };
+{
+  let cat = ''; const seen = new Set();
+  for (const f of ['words1.txt', 'words2.txt', 'words3.txt']) fs.readFileSync(path.join(root, 'content/main', f), 'utf8').split('\n').forEach((l, n) => {
+    if (!l.trim()) return; if (l[0] === '@') { cat = l.slice(1).trim(); return; }
+    const [en, ru, ex] = l.split(' | '); if (!en || !ru || (ex && ex.split('*').length < 3)) return err('main/' + f, n, 'строка не по формату'); if (seen.has(en.toLowerCase())) err('main/' + f, n, 'повтор: ' + en); seen.add(en.toLowerCase());
+    main.words.push({ en, ru, cat, ...(ex ? { ex } : {}) });
+  });
+  fs.readFileSync(path.join(root, 'content/main/gloss.txt'), 'utf8').split(/[;\n]/).forEach(p => { const [a, b] = p.split('='); if (b) main.gloss[a.trim()] = b.trim(); });
+  const lk = makeLookup({ words: [...main.words.map(w => ({ en: w.en.toLowerCase().replace(/\s*\(.*?\)/g, ''), ru: w.ru })), ...words], verbs, gloss: { ...gloss, ...main.gloss } });
+  main.words.forEach(w => tokens((w.ex || '').replace(/\*/g, '') + ' ' + w.en).forEach(t => { if (t.length > 1 && !lk(t)) missing.set(t.toLowerCase(), 1); }));
+}
+const count = { 'главные слова': main.words.length, записи: main.tracks.length, слова: words.length, правила: ids.size, задания: modules.reduce((s, m) => s + m.tasks.length + m.rules.reduce((a, r) => a + r.q.length, 0) + m.reading.q.length + m.listening.q.length, 0), экзамены: exams.map(e => `${e.id}: ${e.parts.reduce((s, p) => s + p.items.length, 0)}`).join(', '), 'слов в эссе': essay.ch.reduce((s, c) => s + c.s.reduce((a, [t]) => a + t.split(/\s+/).length, 0), 0), словарик: Object.keys(gloss).length };
 console.log(count);
 if (process.env.MAPS) fs.writeFileSync(process.env.MAPS, [...new Set(maps)].sort().join(' '));
 if (missing.size) { fs.writeFileSync(process.env.MISSING || '/dev/null', [...missing.keys()].sort().join('\n')); console.log('без перевода:', missing.size); }
 if (errors.length) { console.log('ОШИБКИ:\n' + errors.join('\n')); process.exitCode = 1; }
 if (process.argv.includes('--strict') && missing.size) { console.log([...missing.keys()].join(' ')); process.exitCode = 1; }
+fs.writeFileSync(path.join(root, 'docs', 'words.js'), 'export default ' + JSON.stringify(main) + ';\n');
 fs.writeFileSync(path.join(root, 'docs', 'data.js'), 'export default ' + JSON.stringify({ modules, essay, exams, verbs, gloss }) + ';\n');

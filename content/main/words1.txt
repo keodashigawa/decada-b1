@@ -1,0 +1,281 @@
+@Характер и чувства
+adventurous | любящий приключения | My aunt is *adventurous* and travels alone.
+amazed | изумлённый | We were *amazed* by the size of the cave.
+amusing | забавный | He told us an *amusing* story.
+annoy | раздражать | Loud music *annoys* my dad.
+annoyed | раздражённый | She was *annoyed* because we were late.
+annoying | раздражающий | That noise is really *annoying*.
+anxious | встревоженный | I feel *anxious* before exams.
+ashamed (of) | стыдящийся | He was *ashamed* of his lie.
+crazy | сумасшедший | It was a *crazy* idea, but it worked.
+creative | творческий | *Creative* people see things differently.
+delighted | в восторге | They were *delighted* with the present.
+disappointed | разочарованный | I was *disappointed* with my mark.
+disappointing | разочаровывающий | The end of the book was *disappointing*.
+eager | жаждущий, полный желания | The kids were *eager* to start.
+easy-going | лёгкий в общении | Our coach is *easy-going* and kind.
+embarrass | смущать | Please don't *embarrass* me in front of them!
+embarrassed | смущённый | I was *embarrassed* when I forgot her name.
+frightened | испуганный | The cat was *frightened* by the dog.
+frightening | пугающий | The storm was *frightening*.
+generous | щедрый | It was *generous* of you to pay for us.
+gentle | мягкий, нежный | Be *gentle* with the baby.
+grateful (for) | благодарный | I'm *grateful* for your help.
+hard-working | трудолюбивый | She is the most *hard-working* girl in class.
+hopeful | полный надежды | We are *hopeful* about the results.
+hopeless | безнадёжный | I'm *hopeless* at drawing.
+impatient | нетерпеливый | Don't be so *impatient*, wait a minute.
+jealous (of) | завистливый, ревнивый | He is *jealous* of his brother.
+kind | добрый | It was *kind* of her to call.
+kindness | доброта | I will never forget your *kindness*.
+proud | гордый | My parents are *proud* of me.
+satisfied (with) | довольный | Are you *satisfied* with your work?
+stress | стресс | Sport helps me to fight *stress*.
+stressed (about) | в стрессе | Mum is *stressed* about her job.
+supportive | поддерживающий | My friends are very *supportive*.
+thrilled | в полном восторге | I was *thrilled* to win.
+unfriendly | недружелюбный | The neighbours seemed *unfriendly*.
+unkind | недобрый | It was *unkind* to laugh at him.
+upset | расстроенный | She was *upset* about the news.
+imagination | воображение | Use your *imagination*!
+imagine | представлять | *Imagine* a world without cars.
+hope | надежда | There is still *hope*.
+@Отношения и люди
+childhood | детство | I spent my *childhood* in a village.
+community | сообщество | The whole *community* helped to clean the park.
+care | заботиться, волноваться | He doesn't *care* about fashion.
+care home | дом престарелых | She visits people in a *care home*.
+catch up (with sb) | наверстать, догнать; поболтать | Let's meet and *catch up*!
+elderly | пожилой | We help *elderly* people with shopping.
+generation | поколение | Three *generations* live in this house.
+grow apart | отдалиться друг от друга | We *grew apart* after school.
+grow up | вырастать | I want to be a pilot when I *grow up*.
+host | хозяин, ведущий | Our *host* cooked dinner for us.
+hug | обнимать | She *hugged* her grandmother.
+introduce | знакомить, представлять | Let me *introduce* my cousin.
+keep a promise | сдержать обещание | You can trust him to *keep a promise*.
+keep a secret | хранить секрет | Can you *keep a secret*?
+break a promise | нарушить обещание | He never *breaks a promise*.
+make a promise | дать обещание | Don't *make a promise* you can't keep.
+kiss | целовать | He *kissed* his mother goodbye.
+lose contact (with sb) | потерять связь | I *lost contact* with my old classmates.
+make friends | подружиться | It's easy to *make friends* at camp.
+miss one's family | скучать по семье | I *miss my family* when I travel.
+quality time | время, проведённое вместе с пользой | We spend *quality time* together on Sundays.
+stranger | незнакомец | Don't open the door to *strangers*.
+support | поддерживать; поддержка | Thank you for your *support*.
+take care of sb/sth | заботиться о | Who will *take care of* the dog?
+tell a lie | солгать | It's wrong to *tell a lie*.
+tell sb a secret | рассказать секрет | I'll *tell you a secret*.
+tell sb a story | рассказать историю | Dad *told us a story*.
+tell the truth | говорить правду | Please *tell the truth*.
+trust | доверять | I *trust* my best friend.
+under one roof | под одной крышей | Six people live *under one roof*.
+watch over sb | присматривать за | The nurse *watched over* him all night.
+want | нужда, потребность | He gave them everything for all their *wants*.
+@Общение и жесты
+apology | извинение | Please accept my *apology*.
+apologise | извиняться | You should *apologise* to her.
+bow | кланяться | The actors *bowed* to the audience.
+clap | хлопать | Everybody *clapped* at the end.
+disagree | не соглашаться | I'm afraid I *disagree* with you.
+discuss | обсуждать | Let's *discuss* the plan.
+discussion | обсуждение | We had a long *discussion* about money.
+explanation | объяснение | Her *explanation* was clear.
+face-to-face | лично, с глазу на глаз | I prefer *face-to-face* conversations.
+gesture | жест | A smile is a friendly *gesture*.
+nod | кивать | He *nodded* and said yes.
+respond | отвечать, реагировать | She didn't *respond* to my message.
+react | реагировать | How did he *react* to the news?
+retell | пересказывать | *Retell* the story in your own words.
+wave | махать рукой | She *waved* from the window.
+hang up | повесить трубку | He *hung up* before I could answer.
+keep sb informed | держать в курсе | Please *keep me informed*.
+make a suggestion | внести предложение | Can I *make a suggestion*?
+make an excuse | придумать отговорку | He always *makes an excuse*.
+warn | предупреждать | I *warned* you about the ice.
+warning | предупреждение | There was no *warning* before the storm.
+@Фразы для разговора
+Can I add something? | Можно я кое-что добавлю?
+Can/Could/May I/you possibly...? | Не могли бы вы ...? / Можно мне ...?
+Could I say something before you continue? | Можно я скажу, прежде чем вы продолжите?
+Sorry to interrupt, but... | Извините, что перебиваю, но ...
+How awful! | Какой ужас!
+How unlucky! | Какая неудача!
+I can't say for sure. | Не могу сказать точно.
+I couldn't believe my eyes! | Я не поверил своим глазам!
+I couldn't believe my ears! | Я не поверил своим ушам!
+I didn't mean to do that. | Я не хотел этого делать.
+I didn't think twice. | Я не раздумывал.
+I don't have a clue. | Понятия не имею.
+I get it. | Понял.
+I have no doubt... | Я не сомневаюсь, ...
+I have to go now. | Мне пора идти.
+I must go now. | Мне пора.
+I held my breath! | Я затаил дыхание!
+I'm afraid that it won't be possible to... | Боюсь, не получится ...
+I'm all ears. | Я весь внимание.
+I'm positive... | Я уверен, ...
+I'm so glad to hear that! | Я так рад это слышать!
+I'm sorry for all the trouble. | Извините за все неудобства.
+It doesn't matter. | Это неважно.
+It was nothing special. | Ничего особенного.
+It would be my pleasure. | С удовольствием.
+it's the thought that counts | важно внимание, а не подарок
+Never mind! | Ничего страшного!
+Thank you for your time. | Спасибо, что уделили время.
+That makes sense. | Логично.
+that will do the trick | это поможет, это сработает
+the way I see it | на мой взгляд
+time's up | время вышло
+Unbelievable! | Невероятно!
+Would it be possible to...? | Можно ли было бы ...?
+You can say that again. | И не говори, полностью согласен.
+You never know. | Кто знает.
+You poor thing! | Бедняжка!
+You shouldn't miss it (for the world)! | Это нельзя пропустить!
+You won't believe what happened to me! | Ты не поверишь, что со мной случилось!
+You're kidding! | Да ты шутишь!
+to be honest | честно говоря | *To be honest*, I didn't like it.
+generally speaking | в целом | *Generally speaking*, trains are on time.
+@Письма
+All the best,... | Всего наилучшего, ...
+As you can see from my (attached) CV / curriculum vitae,... | Как видно из моего (приложенного) резюме, ...
+Dear Sir/Madam,... | Уважаемый господин / Уважаемая госпожа, ...
+Email me when you get the chance. | Напиши мне, когда сможешь.
+I am available for an interview. | Я готов прийти на собеседование.
+I haven't heard from you for ages. | Давно от тебя не было вестей.
+I hope to hear from you | Надеюсь получить от тебя ответ
+I'm looking forward to hearing from you. | С нетерпением жду ответа.
+It was nice to hear from you again. | Было приятно снова получить от тебя весточку.
+Keep in touch,... | Не пропадай, ...
+Sorry I didn't reply sooner, but... | Извини, что не ответил раньше, но ...
+Sorry I haven't written for so long, but... | Извини, что так долго не писал, но ...
+Yours faithfully,... | С уважением, ... (имя адресата неизвестно)
+Yours sincerely,... | С уважением, ... (имя адресата известно)
+attach | прикреплять | I have *attached* the photos.
+covering email | сопроводительное письмо | Send a *covering email* with your CV.
+note | записка, заметка | He left a *note* on the table.
+@Слова-связки
+according to | согласно, по словам | *According to* the map, it's near here.
+after all | в конце концов, всё-таки | It didn't rain *after all*.
+again and again | снова и снова | He made the same mistake *again and again*.
+all of a sudden | внезапно | *All of a sudden*, the lights went out.
+all the time | всё время | She talks *all the time*.
+along the way | по пути | We met new friends *along the way*.
+although | хотя | *Although* it was cold, we swam.
+among | среди | He was *among* the first to arrive.
+apart from | кроме | Everyone came *apart from* Leo.
+as | так как; в то время как | *As* it was late, we went home.
+as a result | в результате | He didn't study and *as a result* he failed.
+as well | также | I play the piano *as well*.
+at present | в настоящее время | *At present* she lives in Rome.
+at the end (of) | в конце | We were tired *at the end* of the day.
+at the latest | самое позднее | Be here by six *at the latest*.
+based on | основанный на | The film is *based on* a true story.
+due to | из-за | The match was cancelled *due to* rain.
+from start to finish | от начала до конца | I enjoyed it *from start to finish*.
+from time to time | время от времени | We meet *from time to time*.
+from... to | от ... до; с ... до | The shop is open *from* nine *to* five.
+furthermore | более того | It's cheap; *furthermore*, it's healthy.
+hardly ever | почти никогда | I *hardly ever* eat meat.
+in some way | каким-то образом | Everybody helped *in some way*.
+in the past | в прошлом | People wrote letters *in the past*.
+in time | вовремя, успев | We arrived just *in time* for the film.
+lastly | наконец, в заключение | *Lastly*, add some salt.
+logically | логично | Try to think *logically*.
+minus | минус | It was *minus* ten this morning.
+no longer | больше не | She *no longer* works here.
+of all time | всех времён | It's the best film *of all time*.
+on and on | без остановки | He talked *on and on*.
+over | через, над; свыше | *Over* fifty people came.
+somehow | как-то, каким-то образом | We'll do it *somehow*.
+the rest (of) | остальное | I ate *the rest of* the cake.
+therefore | поэтому | He was ill and *therefore* stayed at home.
+to begin with | для начала | *To begin with*, let's look at the plan.
+to sum up | подводя итог | *To sum up*, both ideas are good.
+towards | по направлению к | A dog ran *towards* us.
+pros and cons | за и против | Think about the *pros and cons*.
+@Наречия
+accidentally | случайно | I *accidentally* deleted the file.
+across | через, на другую сторону | We swam *across*.
+away | прочь, на расстоянии | The sea is two miles *away*.
+carelessly | небрежно | He drove *carelessly*.
+completely | полностью | I *completely* forgot about it.
+definitely | определённо | I will *definitely* come.
+greatly | очень, значительно | Your help was *greatly* needed.
+luckily | к счастью | *Luckily*, nobody was hurt.
+mostly | в основном | The visitors are *mostly* students.
+necessarily | обязательно | Expensive is not *necessarily* better.
+outdoors | на улице | We had lunch *outdoors*.
+pretty | довольно, весьма | The test was *pretty* easy.
+previously | ранее | She *previously* worked in a bank.
+properly | как следует | Close the door *properly*.
+quite | довольно | It's *quite* cold today.
+recently | недавно | Have you seen her *recently*?
+simply | просто | It's *simply* the best.
+straight | прямо | Go *straight* home.
+surprisingly | удивительно, на удивление | The food was *surprisingly* good.
+thankfully | к счастью | *Thankfully*, the train was late too.
+totally | совершенно | You are *totally* right.
+unfortunately | к сожалению | *Unfortunately*, we lost.
+unluckily | к несчастью | *Unluckily*, it started to snow.
+live | вживую; прямой, живой | The match is shown *live*.
+@Описания
+360-degree | на 360 градусов | The tower has a *360-degree* view.
+active | активный | She is ninety and still *active*.
+attractive | привлекательный | It's an *attractive* town.
+aware | осведомлённый | Are you *aware* of the danger?
+clear | ясный, понятный; очищать, убирать | The instructions are *clear*.
+complete | полный; завершать | I have the *complete* collection.
+descriptive | описательный | Use *descriptive* words in your story.
+disgusting | отвратительный | The soup was *disgusting*.
+extraordinary | необыкновенный | She has an *extraordinary* voice.
+harmful (to) | вредный | Smoking is *harmful* to your health.
+horrible | ужасный | We had *horrible* weather.
+huge | огромный | They live in a *huge* house.
+inactive | неактивный | The volcano is *inactive*.
+incorrect | неверный | Two answers were *incorrect*.
+incredible | невероятный | The view was *incredible*.
+intermediate | средний (об уровне) | This is an *intermediate* course.
+limited | ограниченный | We have a *limited* number of seats.
+lively | оживлённый | It's a *lively* market.
+local | местный | Try the *local* cheese.
+lost | потерянный, заблудившийся | We got *lost* in the old town.
+magnificent | великолепный | The palace is *magnificent*.
+minimum | минимальный | The *minimum* age is sixteen.
+narrow | узкий | The street is too *narrow* for cars.
+natural | естественный, природный | It's made of *natural* materials.
+negative | отрицательный | He is so *negative* about everything.
+normal | нормальный, обычный | It was a *normal* school day.
+obvious | очевидный | The answer is *obvious*.
+official | официальный | Visit the *official* website.
+painful | болезненный | My knee is still *painful*.
+particular | конкретный, особый | Is there a *particular* reason?
+powerful | мощный, сильный | It's a *powerful* story.
+powerless | бессильный | We were *powerless* to help.
+practical | практичный, практический | She gave me *practical* advice.
+previous | предыдущий | I liked my *previous* school.
+real | настоящий | Is that a *real* diamond?
+similar | похожий | Our bags are *similar*.
+simple | простой | It's a *simple* recipe.
+suitable | подходящий | The film is *suitable* for children.
+surprising | удивительный | It's *surprising* that he came.
+tiny | крошечный | The room was *tiny*.
+tiring | утомительный | It was a *tiring* journey.
+top-quality | высшего качества | They sell *top-quality* shoes.
+total | общий, полный | The *total* price is ninety euros.
+traditional | традиционный | We ate *traditional* food.
+unable | неспособный | He was *unable* to walk.
+uncomfortable | неудобный | This chair is *uncomfortable*.
+unforgettable | незабываемый | It was an *unforgettable* trip.
+unique | уникальный | Every carpet is *unique*.
+unlikely | маловероятный | It's *unlikely* to rain today.
+unpleasant | неприятный | There was an *unpleasant* smell.
+untidy | неопрятный, неубранный | My desk is always *untidy*.
+unusual | необычный | He has an *unusual* name.
+useless | бесполезный | This old map is *useless*.
+usual | обычный | We met at the *usual* place.
+various | различный | We sell *various* kinds of tea.
+weak | слабый | I felt *weak* after the flu.
+wrong | неправильный | You took the *wrong* bus.

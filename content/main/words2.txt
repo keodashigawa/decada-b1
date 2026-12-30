@@ -1,0 +1,228 @@
+@Учёба
+ability | способность | She has the *ability* to explain things.
+achieve | достигать | You can *achieve* your goals.
+achievement | достижение | Winning was a great *achievement*.
+aim | цель; стремиться | Our *aim* is to help people.
+ambition | цель, честолюбие | Her *ambition* is to be a doctor.
+attempt | пытаться | He *attempted* to swim across the river.
+attend | посещать | Forty people *attended* the course.
+campus | территория университета | The library is on *campus*.
+choice | выбор | You made the right *choice*.
+compare | сравнивать | *Compare* these two pictures.
+degree | градус; диплом о высшем образовании | She has a *degree* in history.
+detail | подробность | Tell me every *detail*.
+drop out | бросить учёбу | He *dropped out* of university.
+educational | образовательный | It's an *educational* game.
+expert | эксперт | Ask an *expert*.
+graduate | окончить университет | She will *graduate* in June.
+hand in | сдать работу | Please *hand in* your homework.
+idea | идея | That's a great *idea*!
+keep in | оставить внутри; оставить после уроков | The teacher *kept* us *in* after class.
+knowledge | знание | He has a good *knowledge* of English.
+look sth up | найти в справочнике | *Look* the word *up* in a dictionary.
+make a mistake | сделать ошибку | Everyone *makes mistakes*.
+make an effort | приложить усилие | You need to *make an effort*.
+miss a class | пропустить занятие | Don't *miss a class* before the test.
+presentation | презентация | My *presentation* is on Friday.
+present | представлять | She *presented* her project.
+questionnaire | анкета | Please fill in the *questionnaire*.
+reader | читатель | She is a fast *reader*.
+responsibility | ответственность | A pet is a big *responsibility*.
+responsible (for) | ответственный | Who is *responsible* for this?
+situation | ситуация | It was a difficult *situation*.
+skill | навык | Cooking is a useful *skill*.
+solve | решать | We *solved* the problem.
+timetable | расписание | Check the *timetable*.
+topic | тема | What's the *topic* of your essay?
+training | обучение, тренировка | The *training* lasts two weeks.
+uniform | форма | We don't wear a *uniform*.
+workshop | мастер-класс; мастерская | I went to a photography *workshop*.
+article | статья | I read an *article* about sharks.
+analyse | анализировать | We *analysed* the results.
+bar graph | столбчатая диаграмма | The *bar graph* shows our sales.
+@Работа и карьера
+accountant | бухгалтер | My mum is an *accountant*.
+applicant | кандидат, претендент | There were ninety *applicants* for the job.
+apply | подавать заявку | I *applied* for a summer job.
+be in charge (of) | отвечать за, руководить | She *is in charge* of the team.
+branch | филиал; ветка | The bank has a *branch* in our town.
+career | карьера | He started his *career* in a hotel.
+carpenter | плотник | The *carpenter* made this table.
+cashier | кассир | Pay the *cashier*, please.
+company car | служебная машина | The job comes with a *company car*.
+computer-literate | умеющий пользоваться компьютером | You must be *computer-literate*.
+designer | дизайнер | She is a famous *designer*.
+experience | опыт; испытывать | Do you have any *experience*?
+experienced | опытный | He is an *experienced* driver.
+farmer | фермер | The *farmer* sells fresh milk.
+full-time | на полный день | She works *full-time*.
+full-time employment | работа на полный день | He is looking for *full-time employment*.
+hairdresser | парикмахер | My *hairdresser* is great.
+interview | собеседование, интервью; проводить собеседование | I have a job *interview* tomorrow.
+job application | заявление о приёме на работу | Send your *job application* by email.
+job market | рынок труда | The *job market* is changing.
+lawyer | юрист | You need a good *lawyer*.
+lose one's job | потерять работу | He *lost his job* last year.
+low-paid job | низкооплачиваемая работа | It's a *low-paid job*.
+out of work | без работы | She has been *out of work* since May.
+part-time | на неполный день | I work *part-time* in a café.
+qualification | квалификация | What *qualifications* do you have?
+qualified | квалифицированный | He is a *qualified* teacher.
+sailor | моряк | The *sailor* told us about the storm.
+temporary job | временная работа | I found a *temporary job* for the summer.
+unemployed | безработный | He was *unemployed* for a year.
+unemployment | безработица | *Unemployment* is high in this area.
+unprofessional | непрофессиональный | It was *unprofessional* to be late.
+wage | зарплата (почасовая, недельная) | The *wage* is ten euros an hour.
+salary | оклад | She earns a good *salary*.
+work environment | рабочая обстановка | We have a friendly *work environment*.
+work experience | опыт работы | You don't need *work experience*.
+working conditions | условия труда | The *working conditions* are good.
+working hours | рабочие часы | My *working hours* are nine to five.
+zoologist | зоолог | A *zoologist* studies animals.
+deal with sth | заниматься чем-то, справляться с | I *deal with* customers.
+@Деньги и покупки
+% (per cent) off | скидка в процентах | Everything is twenty *per cent off*.
+account | счёт | I opened a bank *account*.
+add up to | составлять в сумме | It *adds up to* fifty pounds.
+advert/ad/advertisement | реклама, объявление | I saw your *advert* online.
+advertise | рекламировать | They *advertise* on TV.
+advertiser | рекламодатель | The *advertiser* paid for the page.
+afford | позволить себе | I can't *afford* a new phone.
+amount | сумма, количество | It's a large *amount* of money.
+bargain | выгодная покупка | These boots were a *bargain*.
+be broke | быть без денег | I can't go out, I'm *broke*.
+brand | бренд | What *brand* are your trainers?
+cash machine | банкомат | Is there a *cash machine* near here?
+deliver | доставлять | They *deliver* pizza until midnight.
+delivery | доставка | *Delivery* is free.
+discount | скидка | Students get a *discount*.
+earn | зарабатывать | How much do you *earn*?
+fund | финансировать | The city *funds* the museum.
+fundraiser | мероприятие по сбору средств | The school *fundraiser* is on Sunday.
+half price | полцены | I bought it at *half price*.
+in the sales | на распродаже | I got this coat *in the sales*.
+item | предмет, товар | You can return three *items*.
+lose money | терять деньги | The company is *losing money*.
+make money | зарабатывать деньги | He *makes money* from his videos.
+offer | предлагать; предложение | They *offered* me a seat.
+price tag | ценник | There's no *price tag* on this bag.
+quality | качество | The *quality* is excellent.
+quantity | количество | We need a large *quantity* of water.
+raise money | собирать деньги | We *raised money* for the hospital.
+receipt | чек | Keep your *receipt*.
+sale | продажа, распродажа | The house is for *sale*.
+sum | сумма | It's a small *sum*.
+till | касса | Please pay at the *till*.
+Two for the price of one. | Два по цене одного.
+valuable | ценный | This is a *valuable* painting.
+value | ценность, стоимость | The ring has great *value* for me.
+worth | стоимость, ценность | We bought twenty pounds' *worth* of food.
+waste | тратить впустую | Don't *waste* your money.
+waste of sth | пустая трата | It's a *waste of* time.
+@Одежда, цвета и мода
+baggy | мешковатый | He wears *baggy* jeans.
+fashion | мода | She loves *fashion*.
+fashionable | модный | Hats are *fashionable* again.
+fasten | застёгивать | *Fasten* your seat belt.
+fuchsia | цвета фуксии | She wore a *fuchsia* dress.
+lace | кружево; шнурок | The dress has a *lace* collar.
+lime | лаймовый (цвет) | He painted the door *lime* green.
+navy blue | тёмно-синий | Our uniform is *navy blue*.
+olive | оливковый | I bought an *olive* jacket.
+out of fashion | вышедший из моды | These shoes are *out of fashion*.
+silk | шёлк | The scarf is made of *silk*.
+sparkly | блестящий, искрящийся | She wore *sparkly* shoes.
+tight | тесный, обтягивающий | These jeans are too *tight*.
+torn | рваный | His shirt was *torn*.
+trend | тенденция, тренд | It's the latest *trend*.
+trendy | модный, стильный | It's a *trendy* café.
+try sth on | примерять | Can I *try* this *on*?
+turquoise | бирюзовый | The sea was *turquoise*.
+violet | фиолетовый | The flowers are *violet*.
+woollen | шерстяной | I need *woollen* socks.
+design | дизайн; проектировать | I like the *design* of this lamp.
+@Еда
+chop | рубить, нарезать | *Chop* the onions.
+churros | чуррос | We had *churros* with chocolate.
+cream | сливки, крем | Do you want *cream* on your cake?
+diet | питание, диета | A healthy *diet* is important.
+dressing | заправка для салата | Add some *dressing* to the salad.
+fatty food | жирная еда | Avoid *fatty food*.
+garlic | чеснок | I don't like *garlic*.
+grapes | виноград | She bought some *grapes*.
+junk food | вредная еда | He eats too much *junk food*.
+lamb | ягнёнок, баранина | We had *lamb* for dinner.
+lasagne | лазанья | My dad makes great *lasagne*.
+litre | литр | Drink a *litre* of water.
+main course | основное блюдо | I had fish as a *main course*.
+make a cake | испечь торт | Let's *make a cake* for her.
+miss breakfast/lunch/dinner | пропустить завтрак/обед/ужин | Never *miss breakfast*.
+noodles | лапша | I love spicy *noodles*.
+oatmeal | овсянка | I eat *oatmeal* every morning.
+salmon | лосось | The *salmon* was delicious.
+salty | солёный | The soup is too *salty*.
+slice | нарезать ломтиками | *Slice* the bread.
+soup kitchen | бесплатная столовая для нуждающихся | They volunteer at a *soup kitchen*.
+sour | кислый | Lemons are *sour*.
+sushi | суши | Have you ever tried *sushi*?
+sweet | сладкий | This apple is very *sweet*.
+turkey | индейка | We eat *turkey* at New Year.
+vegetarian | вегетарианец | I'm a *vegetarian*.
+vitamin | витамин | Oranges have *vitamin* C.
+preparation | подготовка, приготовление | The *preparation* takes an hour.
+@Здоровье и спорт
+bandage | бинт | The nurse put a *bandage* on my arm.
+be sick of | быть сытым по горло | I *am sick of* this rain.
+compete | соревноваться | Twelve teams *competed* in the race.
+competition | соревнование | She won the *competition*.
+competitive | соревновательный, азартный | My brother is very *competitive*.
+break a record | побить рекорд | He *broke a* world *record*.
+fresh air | свежий воздух | I need some *fresh air*.
+gain | получать, набирать | He *gained* five kilos.
+harm | вред; вредить | Too much sun can *harm* your skin.
+ice pack | пакет со льдом | Put an *ice pack* on your knee.
+in shape | в форме | She runs to stay *in shape*.
+out of shape | не в форме | I'm really *out of shape*.
+jog | бегать трусцой | I *jog* in the park.
+jogger | бегун трусцой | A *jogger* found the keys.
+knee | колено | I hurt my *knee*.
+lose a match | проиграть матч | We *lost a match* on Friday.
+miss a match | пропустить матч | Don't *miss the match* tonight.
+lose weight | худеть | He wants to *lose weight*.
+put on weight | набирать вес | I *put on weight* in winter.
+skin | кожа | My *skin* is dry.
+temperature | температура | The *temperature* is falling.
+tournament | турнир | The tennis *tournament* starts today.
+trainer | тренер; кроссовка | My *trainer* is strict.
+virus | вирус | The *virus* spread quickly.
+work out | тренироваться | I *work out* twice a week.
+workout | тренировка | It was a hard *workout*.
+be crazy about | обожать | She *is crazy about* football.
+@Экстрим и приключения
+canoe | каноэ; плавать на каноэ | We crossed the lake by *canoe*.
+crash (into sth) | врезаться | The car *crashed* into a tree.
+expedition | экспедиция | They went on an *expedition* to the north.
+experience of a lifetime | незабываемое впечатление | The trip was the *experience of a lifetime*.
+explore | исследовать | We *explored* the old town.
+explorer | исследователь | The *explorer* found a new island.
+extreme sport | экстремальный спорт | Climbing is an *extreme sport*.
+fall over | упасть, споткнуться | She *fell over* on the ice.
+hot-air balloon | воздушный шар | We flew in a *hot-air balloon*.
+hunt | охотиться | Lions *hunt* at night.
+keep safe | оставаться в безопасности, хранить | *Keep* your passport *safe*.
+lose control | потерять контроль | The driver *lost control*.
+out of danger | вне опасности | She is *out of danger* now.
+safari | сафари | They saw lions on *safari*.
+safety | безопасность | *Safety* comes first.
+sail | плыть под парусом | They *sailed* around the island.
+sailing boat | парусная лодка | We rented a *sailing boat*.
+sandboarding | сэндбординг | We tried *sandboarding* in the desert.
+skydiving | прыжки с парашютом | *Skydiving* is my dream.
+trip (over sth) | споткнуться | He *tripped* over a stone.
+ziplining | спуск на зиплайне | We went *ziplining* above the trees.
+accident | несчастный случай | He had an *accident* on his bike.
+action | действие | We need *action*, not words.
+in trouble | в беде | Call me if you're *in trouble*.
+out of trouble | подальше от неприятностей | Try to stay *out of trouble*.
+trouble | неприятность | We had *trouble* with the car.

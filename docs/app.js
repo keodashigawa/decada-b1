@@ -1,4 +1,5 @@
 import D from './data.js';
+import BASE from './words.js';
 import { makeLookup, WORD } from './lemma.js';
 
 /* ---------- данные ---------- */
@@ -24,7 +25,7 @@ D.modules.forEach(m => {
 });
 const BY = new Map(WORDS.map(w => [w.en, w]));
 
-/* ---------- личный набор: слова ученика, хранятся только в его браузере ---------- */
+/* ---------- главные слова: встроенный список, вместо него можно загрузить свой ---------- */
 const PKEY = 'decada-pack', PDAYS = 9;
 // все допустимые записи ответа: «take care of sb/sth» → «take care of», «a/the» → «a» или «the»
 function variants(en) {
@@ -40,7 +41,7 @@ function usePack(p) {
   look = makeLookup({ words: [...[...PV].map(([k, w]) => ({ en: k, ru: w.ru })), ...WORDS], verbs: D.verbs, gloss: { ...(p?.gloss || {}), ...D.gloss } });
 }
 const packOk = p => p && Array.isArray(p.words) && p.words.length && p.words.every(w => typeof w.en === 'string' && typeof w.ru === 'string');
-try { const p = JSON.parse(localStorage.getItem(PKEY)); usePack(packOk(p) ? p : null); } catch { usePack(null); }
+try { const p = JSON.parse(localStorage.getItem(PKEY)); if (p && p.name === BASE.name) localStorage.removeItem(PKEY); usePack(packOk(p) && p.name !== BASE.name ? p : BASE); } catch { usePack(BASE); }
 const packWord = en => PACK?.words.find(w => w.en === en);
 const mainWords = () => PACK ? PACK.words : WORDS;
 const extraWords = () => PACK ? WORDS.filter(w => !PV.has(w.en)) : [];
@@ -231,16 +232,19 @@ function cards(el, list, done) {
 /* ---------- прогресс ---------- */
 const sid = (m, s) => `m${m}:${s}`;
 const isDone = id => !!S.done[id];
-const track = m => S.tracks.find(t => t.m === m);
+// записи к учебнику играют прямо с сайта издательства, копий у нас нет; своя запись того же модуля важнее
+const AUDIO = 'https://mmpublications-hu.s3.eu-central-1.amazonaws.com/SCD/KLB1/', LIVE = BASE.tracks.map(t => ({ ...t, n: t.f, url: `${AUDIO}Audio/${t.f}.mp3` }));
+const TOPIC = new Map(LIVE.map(t => [t.b, t.m])); // модуль учебника → модуль курса
+const track = m => S.tracks.find(t => t.m === m) || LIVE.find(t => t.m === m);
 // с личным набором слова модуля уходят в дополнительный тренажёр, а аудио встаёт после диалога
-const stepsOf = m => STEPS.filter(s => !(PACK && s[0] === 'words')).flatMap(s => s[0] === 'listening' && track(m) ? [s, ['audio', 'Аудио из учебника', 'твоя запись: слова, диктант, повтор вслух']] : [s]);
+const stepsOf = m => STEPS.filter(s => !(PACK && s[0] === 'words')).flatMap(s => s[0] === 'listening' && track(m) ? [s, ['audio', 'Аудио из учебника', 'слова на слух, диктант, повтор вслух']] : [s]);
 const dayIds = d => { const n = DAYS.indexOf(d) + 1; return [...(PACK && PACK.words.some(w => w.m === n) ? ['p' + n] : []), ...d.flatMap(x => typeof x === 'number' ? stepsOf(x).map(s => sid(x, s[0])) : [x])]; };
 const pct = ids => ids.filter(isDone).length / ids.length * 100;
 const finishStep = (id, r, t) => { S.done[id] = today(); if (t) S.score[id] = [r, t]; save(); };
 const allIds = () => DAYS.flatMap(dayIds);
 const nextStep = () => allIds().find(i => !isDone(i));
 const stepHref = id => id === 'mid' || id === 'final' ? '#/exams/' + id : id === 'essay' ? '#/essay/all' : id[0] === 'p' ? '#/pack/' + id.slice(1) : `#/m/${id.slice(1).replace(':', '/')}`;
-const stepName = id => { if (id === 'mid') return 'Мидтерм'; if (id === 'final') return 'Финальный экзамен'; if (id === 'essay') return 'Всё эссе целиком'; if (id[0] === 'p') return `Мои слова, часть ${id.slice(1)}`; const [m, s] = id.slice(1).split(':'); return `Модуль ${m}: ${stepsOf(+m).find(x => x[0] === s)[1].toLowerCase()}`; };
+const stepName = id => { if (id === 'mid') return 'Мидтерм'; if (id === 'final') return 'Финальный экзамен'; if (id === 'essay') return 'Всё эссе целиком'; if (id[0] === 'p') return `Слова учебника, часть ${id.slice(1)}`; const [m, s] = id.slice(1).split(':'); return `Модуль ${m}: ${stepsOf(+m).find(x => x[0] === s)[1].toLowerCase()}`; };
 
 /* ---------- экраны ---------- */
 const view = {};
@@ -252,7 +256,7 @@ view.home = () => {
     <a class="btn light" href="${nx ? stepHref(nx) : '#/exams'}">${!nx ? 'К экзаменам' : total ? 'Продолжить' : 'Начать день 1'}</a><div class="stack">${bar(total)}<p class="small muted">Пройдено ${Math.round(total)}% курса</p></div></section>
     <nav class="card stairs" aria-label="Дни курса">${DAYS.map((d, i) => { const p = pct(dayIds(d)); return `<a href="#/day/${i + 1}" class="${i === di && nx ? 'now' : ''} ${p === 100 ? 'done' : ''}" style="--h:${28 + i * 8}%;--p:${p}%" aria-label="День ${i + 1}, пройдено ${Math.round(p)}%"><span>${i + 1}</span></a>`; }).join('')}</nav></div>
     <div class="facts"><a class="card fact" href="#/review"><b>${due}</b>повторить сегодня</a><a class="card fact" href="#/words"><b>${known} / ${mainWords().length}</b>слов в работе</a><a class="card fact" href="#/mistakes"><b>${mistakes().length}</b>${plural(mistakes().length, 'ошибка', 'ошибки', 'ошибок')} разобрать</a></div>
-    <a class="card row between pk" href="#/pack"><span><b>${PACK ? 'Мой набор' : 'Учишься по своему учебнику?'}</b><br><span class="muted small">${PACK ? `${PACK.words.length} ${plural(PACK.words.length, 'слово', 'слова', 'слов')} и ${S.tracks.length} ${plural(S.tracks.length, 'аудиозапись', 'аудиозаписи', 'аудиозаписей')}` : 'Загрузи свои слова и аудио, и они станут главными в плане'}</span></span><span class="btn">${PACK ? 'Открыть' : 'Загрузить'}</span></a><h2 style="margin:34px 0 14px">План по дням</h2><div class="days">${DAYS.map((d, i) => `<section class="card day" id="d${i + 1}"><span class="n">${i + 1}</span><div>${PACK && PACK.words.some(w => w.m === i + 1) ? `<a href="#/pack/${i + 1}">Мои слова, часть ${i + 1}<small>${PACK.words.filter(w => w.m === i + 1).length} слов: ${[...new Set(PACK.words.filter(w => w.m === i + 1).map(w => w.cat))].join(', ').toLowerCase()}</small></a>` : ''}${d.map(x => typeof x === 'number' ? `<a href="#/m/${x}">${M.get(x).title}<small>${M.get(x).topics}</small></a>` : `<a href="${stepHref(x)}">${stepName(x)}<small>${x === 'mid' ? 'модули 1–6' : x === 'final' ? 'модули 1–12' : 'вспомни все слова в истории'}</small></a>`).join('')}<div style="margin-top:10px">${bar(pct(dayIds(d)))}</div></div></section>`).join('')}</div>`;
+    <a class="card row between pk" href="#/pack"><span><b>Слова и аудио из учебника</b><br><span class="muted small">${PACK.words.length} ${plural(PACK.words.length, 'слово', 'слова', 'слов')} и ${LIVE.length + S.tracks.length} ${plural(LIVE.length + S.tracks.length, 'аудиозапись', 'аудиозаписи', 'аудиозаписей')}</span></span><span class="btn">Открыть</span></a><h2 style="margin:34px 0 14px">План по дням</h2><div class="days">${DAYS.map((d, i) => `<section class="card day" id="d${i + 1}"><span class="n">${i + 1}</span><div>${PACK && PACK.words.some(w => w.m === i + 1) ? `<a href="#/pack/${i + 1}">Слова учебника, часть ${i + 1}<small>${PACK.words.filter(w => w.m === i + 1).length} слов: ${[...new Set(PACK.words.filter(w => w.m === i + 1).map(w => w.cat))].join(', ').toLowerCase()}</small></a>` : ''}${d.map(x => typeof x === 'number' ? `<a href="#/m/${x}">${M.get(x).title}<small>${M.get(x).topics}</small></a>` : `<a href="${stepHref(x)}">${stepName(x)}<small>${x === 'mid' ? 'модули 1–6' : x === 'final' ? 'модули 1–12' : 'вспомни все слова в истории'}</small></a>`).join('')}<div style="margin-top:10px">${bar(pct(dayIds(d)))}</div></div></section>`).join('')}</div>`;
 };
 view.day = n => { const d = DAYS[n - 1]; if (!d) return view.home(); if (d.length === 1 && !PACK) { location.replace('#/m/' + d[0]); return; } view.home(); $('#d' + n).scrollIntoView({ block: 'center' }); };
 
@@ -338,7 +342,7 @@ view.rules = id => {
 const F = { src: 'main', m: 'all', cat: '', st: 'all', q: '', hide: false };
 view.words = sub => {
   if (sub === 'my') return myWords();
-  main.innerHTML = `<div class="stack"><div class="row between"><h1>Слова</h1><div class="row"><a class="btn" href="#/words/my">Добавить слова</a><a class="btn" href="#/pack">Мой набор</a></div></div>${PACK ? `<div class="chips">${[['main', `Главные, ${PACK.words.length}`], ['extra', `Дополнительные, ${extraWords().length}`]].map(([k, t]) => `<button class="chip" data-src="${k}" aria-pressed="${F.src === k}">${t}</button>`).join('')}</div>` : ''}
+  main.innerHTML = `<div class="stack"><div class="row between"><h1>Слова</h1><div class="row"><a class="btn" href="#/words/my">Добавить слова</a><a class="btn" href="#/pack">Аудио учебника</a></div></div>${PACK ? `<div class="chips">${[['main', `Главные, ${PACK.words.length}`], ['extra', `Дополнительные, ${extraWords().length}`]].map(([k, t]) => `<button class="chip" data-src="${k}" aria-pressed="${F.src === k}">${t}</button>`).join('')}</div>` : ''}
     <div class="row"><select id="fm" style="width:auto;flex:1 1 220px" aria-label="Модуль"><option value="all">${PACK && F.src === 'main' ? 'Все части' : 'Все модули'}</option>${PACK && F.src === 'main' ? Array.from({ length: Math.max(...PACK.words.map(w => w.m)) }, (_, i) => `<option value="${i + 1}">Часть ${i + 1}</option>`).join('') : D.modules.map(m => `<option value="${m.id}">${m.id}. ${m.title}</option>`).join('')}${S.my.length && F.src === 'main' ? '<option value="0">Мои слова</option>' : ''}</select>
     <select id="fs" style="width:auto;flex:1 1 180px" aria-label="Статус"><option value="all">Любой статус</option><option value="new">Ещё не начаты</option><option value="learn">Учу</option><option value="done">Выучены</option></select><input class="inp" id="q" type="search" style="flex:2 1 220px;width:auto" placeholder="Найти слово или перевод" aria-label="Поиск"></div>
     <div id="cats" class="chips"></div><div class="row" id="acts"><button class="btn main" data-tr="cards">Карточки</button><button class="btn" data-tr="choice">Выбор</button><button class="btn" data-tr="type">Ввод</button><button class="btn quiet" id="hd"></button><span class="muted small" id="n"></span></div><div id="list"></div></div>`;
@@ -455,7 +459,7 @@ function exam(id) {
       }); R += r; by.push([p.title, r, p.items.length]);
     });
     const P = Math.round(R / flat.length * 100); (S.exams[id] ||= []).push({ d: today(), p: P }); if (id !== 'random') S.done[id] = today(); save();
-    const link = k => RULES.has(k) ? `<a href="#/rules/${k}">${esc(RULES.get(k).title)}</a>` : /^v\d+$/.test(k) ? `<a href="#/m/${k.slice(1)}/words">Слова: ${esc(M.get(+k.slice(1)).title)}</a>` : /^pd\d+$/.test(k) ? `<a href="#/pack/${k.slice(2)}">Мои слова, часть ${k.slice(2)}</a>` : k === 'reading' ? 'Чтение' : 'Аудирование';
+    const link = k => RULES.has(k) ? `<a href="#/rules/${k}">${esc(RULES.get(k).title)}</a>` : /^v\d+$/.test(k) ? `<a href="#/m/${k.slice(1)}/words">Слова: ${esc(M.get(+k.slice(1)).title)}</a>` : /^pd\d+$/.test(k) ? `<a href="#/pack/${k.slice(2)}">Слова учебника, часть ${k.slice(2)}</a>` : k === 'reading' ? 'Чтение' : 'Аудирование';
     const ws = Object.entries(weak).sort((a, b) => b[1] - a[1]).slice(0, 8);
     $('#res').innerHTML = `<div class="card stack"><p class="score">${P}%</p><p>${R} из ${flat.length}. ${P >= 85 ? 'Отличный уровень для этого экзамена.' : P >= 60 ? 'Проходной уровень. Закрой слабые темы, и будет выше.' : 'Пока рано. Начни со слабых тем ниже и попробуй ещё раз.'}</p><div class="scroll"><table><tbody>${by.map(b => `<tr><td>${b[0]}</td><td>${b[1]} / ${b[2]}</td></tr>`).join('')}</tbody></table></div>${ws.length ? `<div><h3 style="margin-bottom:8px">Повтори в первую очередь</h3><ul>${ws.map(([k, c]) => `<li>${link(k)} <span class="muted small">${c} ${plural(c, 'ошибка', 'ошибки', 'ошибок')}</span></li>`).join('')}</ul></div>` : ''}<div class="row"><a class="btn main" href="#/">К плану</a><button class="btn" id="re">Пройти ещё раз</button></div></div>`;
     $('#re').onclick = render; $('.timer').hidden = $('#sub2').hidden = true; $$('.exam .tr').forEach(b => b.hidden = false); $$('.tx,.wr details').forEach(x => x.hidden = false); scrollTo(0, 0);
@@ -464,22 +468,24 @@ function exam(id) {
   $('#sub').onclick = $('#sub2').onclick = submit;
 }
 
-/* мой набор: слова и аудио из файлов ученика */
+/* слова и аудио из учебника, рядом свои файлы ученика */
 const idb = (mode, f) => new Promise((ok, no) => {
   const r = indexedDB.open('decada', 1); r.onupgradeneeded = () => r.result.createObjectStore('audio'); r.onerror = () => no(r.error);
   r.onsuccess = () => { const db = r.result, t = db.transaction('audio', mode), q = f(t.objectStore('audio')); t.oncomplete = () => { db.close(); ok(q?.result); }; t.onerror = () => { db.close(); no(t.error); }; };
 });
-const trackInfo = name => { const m = name.match(/(?:^|_)M(\d{1,2})(?:_|\D)/i), n = m ? +m[1] : 0; return { n: name, m: M.has(n) ? n : 0, t: M.has(n) ? `Модуль ${n}: ${M.get(n).title.toLowerCase()}` : name.replace(/\.\w+$/, '').replace(/^\d+_/, '').replace(/_/g, ' ').toLowerCase() }; };
+const trackInfo = name => { const m = name.match(/(?:^|_)M(\d{1,2})(?:_|\D)/i), n = m ? +m[1] : 0; return { n: name, m: TOPIC.get(n) || 0, t: TOPIC.has(n) ? `Модуль ${n} учебника, своя запись` : name.replace(/\.\w+$/, '').replace(/^\d+_/, '').replace(/_/g, ' ').toLowerCase() }; };
+S.tracks.forEach(t => Object.assign(t, trackInfo(t.n)));
 view.pack = n => {
   if (n) return packDay(+n);
-  main.innerHTML = `<div class="narrow stack">${head('План', '#/', 'Мой набор', 'Файлы остаются в этом браузере и никуда не отправляются.')}
-    <div class="card stack"><h2>Слова</h2>${PACK ? `<p>${PACK.words.length} слов, ${new Set(PACK.words.map(w => w.cat)).size} категорий. Они стоят в плане первыми, а слова тренажёра, которых нет в наборе, лежат в дополнительных.</p>` : '<p>Загрузи файл набора, и его слова станут главными: разделятся на девять дней, попадут в карточки, повторение и случайный экзамен.</p>'}
-      <div class="row"><label class="btn main">${PACK ? 'Заменить файл слов' : 'Загрузить файл слов'}<input type="file" id="pw" accept=".json,application/json" class="fi"></label>${PACK ? '<a class="btn" href="#/words">Все слова</a><button class="btn quiet" id="pd">Убрать набор</button>' : ''}</div><p id="m1" aria-live="polite"></p></div>
-    <div class="card stack"><h2>Аудио</h2><p>Выбери записи из своего учебника, можно все сразу. Модуль определится по имени файла.</p>
-      <div class="row"><label class="btn main">Добавить аудио<input type="file" id="pa" accept="audio/*" multiple class="fi"></label></div><p id="m2" aria-live="polite"></p>
+  main.innerHTML = `<div class="narrow stack">${head('План', '#/', 'Слова и аудио из учебника')}
+    <div class="card stack"><h2>Слова</h2><p>${PACK.words.length} ${plural(PACK.words.length, 'слово', 'слова', 'слов')} по категориям, разделены на ${Math.max(...PACK.words.map(w => w.m))} частей. Остальные слова курса лежат в дополнительных.</p>
+      <div class="row"><a class="btn main" href="#/words">Все слова</a><label class="btn quiet">Загрузить другой список<input type="file" id="pw" accept=".json,application/json" class="fi"></label>${PACK !== BASE ? '<button class="btn quiet" id="pd">Вернуть исходный список</button>' : ''}</div><p id="m1" aria-live="polite"></p></div>
+    <div class="card stack"><h2>Аудио</h2><p>Записи играют с сайта издательства, нужен интернет.</p>
+      <div>${LIVE.map(t => `<div class="word"><div><a href="#/audio/b${t.b}"><b>${t.t}</b></a><span class="muted small">модуль ${t.b} учебника · ${Math.floor(t.d / 60)}:${String(Math.round(t.d % 60)).padStart(2, '0')}</span></div></div>`).join('')}</div>
+      <p class="muted small">Можно добавить свои записи. Они останутся только в этом браузере.</p><div class="row"><label class="btn quiet">Добавить аудио<input type="file" id="pa" accept="audio/*" multiple class="fi"></label></div><p id="m2" aria-live="polite"></p>
       ${S.tracks.length ? `<div>${S.tracks.map((t, i) => `<div class="word"><div><a href="#/audio/${i}"><b>${esc(t.t)}</b></a><span class="muted small">${esc(t.n)}</span></div><button class="ic" data-rm="${i}" aria-label="Удалить запись ${esc(t.t)}">${I.del}</button></div>`).join('')}</div>` : ''}</div></div>`;
-  $('#pw').onchange = async e => { try { const p = JSON.parse(await e.target.files[0].text()); if (!packOk(p)) throw 0; localStorage.setItem(PKEY, JSON.stringify(p)); usePack(p); S.prog = {}; F.src = 'main'; F.m = 'all'; F.cat = ''; for (let i = 1; i <= PDAYS; i++) delete S.done['p' + i]; save(); render(); $('#m1').textContent = 'Набор загружен.'; } catch { $('#m1').textContent = 'Это не файл набора. Выбери decada-nabor.json.'; } };
-  const pd = $('#pd'); let sure = false; if (pd) pd.onclick = () => { if (!sure) { sure = true; pd.textContent = 'Точно убрать?'; return; } localStorage.removeItem(PKEY); usePack(null); F.src = 'main'; F.m = 'all'; F.cat = ''; render(); };
+  $('#pw').onchange = async e => { try { const p = JSON.parse(await e.target.files[0].text()); if (!packOk(p)) throw 0; localStorage.setItem(PKEY, JSON.stringify(p)); usePack(p); S.prog = {}; F.src = 'main'; F.m = 'all'; F.cat = ''; for (let i = 1; i <= PDAYS; i++) delete S.done['p' + i]; save(); render(); $('#m1').textContent = 'Список загружен.'; } catch { $('#m1').textContent = 'Это не файл набора. Нужен файл .json со словами.'; } };
+  const pd = $('#pd'); let sure = false; if (pd) pd.onclick = () => { if (!sure) { sure = true; pd.textContent = 'Точно вернуть?'; return; } localStorage.removeItem(PKEY); usePack(BASE); F.src = 'main'; F.m = 'all'; F.cat = ''; render(); };
   $('#pa').onchange = async e => {
     const fs = [...e.target.files]; $('#m2').textContent = 'Сохраняю…';
     try { for (const f of fs) { const b = await f.arrayBuffer(); await idb('readwrite', s => s.put({ b, type: f.type || 'audio/mpeg' }, f.name)); if (!S.tracks.some(t => t.n === f.name)) S.tracks.push(trackInfo(f.name)); } S.tracks.sort((a, b) => (a.m || 99) - (b.m || 99) || a.n.localeCompare(b.n)); save(); render(); $('#m2').textContent = `Добавлено: ${fs.length}.`; }
@@ -490,7 +496,7 @@ view.pack = n => {
 function packDay(n) {
   const ws = PACK ? PACK.words.filter(w => w.m === n) : []; if (!ws.length) return view.pack();
   const id = 'p' + n, size = 10, rounds = Math.ceil(ws.length / size); let c = isDone(id) ? 0 : Math.min(S.prog[id] || 0, rounds - 1), R = 0, T = 0;
-  main.innerHTML = `<div class="narrow stack">${head('План', '#/', `Мои слова, часть ${n}`)}<p class="muted small" id="rn"></p><div id="run"></div></div>`; const el = $('#run');
+  main.innerHTML = `<div class="narrow stack">${head('План', '#/', `Слова учебника, часть ${n}`)}<p class="muted small" id="rn"></p><div id="run"></div></div>`; const el = $('#run');
   const round = () => {
     if (c >= rounds) { delete S.prog[id]; finishStep(id, R, T); const x = nextStep(); $('#rn').textContent = ''; el.innerHTML = result(R, T, x ? stepHref(x) : '#/', x ? `Дальше: ${stepName(x)}` : 'К плану'); $('[data-act=again]', el).onclick = () => packDay(n); return; }
     S.prog[id] = c; save(); $('#rn').textContent = `Подход ${c + 1} из ${rounds}. Можно остановиться, место запомнится.`;
@@ -512,29 +518,29 @@ async function phrases(buf) {
   const seg = []; out.forEach(([x, y]) => { const p = seg.at(-1); if (p && (p[1] - p[0] < 60 || (y - x < 30 && x - p[1] < 50))) p[1] = y; else seg.push([x, y]); });
   return seg.map(([x, y]) => [Math.max(0, x * 0.02 - 0.12), Math.min(a.duration, y * 0.02 + 0.15)]);
 }
-view.audio = i => { const t = S.tracks[+i]; if (!t) return view.pack(); main.innerHTML = `<div class="narrow stack">${head('Мой набор', '#/pack', esc(t.t))}<div id="run"></div></div>`; audioLesson($('#run'), t, t.m ? () => { finishStep(sid(t.m, 'audio')); location.hash = '#/pack'; } : null, t.m); };
+view.audio = i => { const t = i?.[0] === 'b' ? LIVE.find(x => x.b === +i.slice(1)) : S.tracks[+i]; if (!t) return view.pack(); main.innerHTML = `<div class="narrow stack">${head('Слова и аудио из учебника', '#/pack', esc(t.t))}<div id="run"></div></div>`; audioLesson($('#run'), t, t.m ? () => { finishStep(sid(t.m, 'audio')); location.hash = '#/pack'; } : null, t.m); };
 async function audioLesson(el, t, fin, m) {
-  const rec = t && await idb('readonly', s => s.get(t.n)).catch(() => null); if (!el.isConnected) return;
-  if (!rec) { el.innerHTML = '<div class="card stack"><p>Записи нет в этом браузере. Добавь файл ещё раз.</p><a class="btn main" href="#/pack">Мой набор</a></div>'; return; }
+  const rec = t?.url ? t : t && await idb('readonly', s => s.get(t.n)).catch(() => null); if (!el.isConnected) return;
+  if (!rec) { el.innerHTML = '<div class="card stack"><p>Записи нет в этом браузере. Добавь файл ещё раз.</p><a class="btn main" href="#/pack">К аудио</a></div>'; return; }
   const key = 'a:' + t.n, d = S.draft[key] && typeof S.draft[key] === 'object' ? S.draft[key] : (S.draft[key] = { n: ['', '', ''], w: [], p: {}, s: [] }), QS = ['Кто говорит или пишет и кому?', 'О чём текст? Одно предложение.', 'Какие две-три детали ты запомнил?'];
-  stopAudio(); audioUrl = URL.createObjectURL(new Blob([rec.b], { type: rec.type })); audio = new Audio(audioUrl); audio.preload = 'auto'; const A = audio; A.playbackRate = S.rate; let stopAt = null, seg = [], cur = 0;
+  stopAudio(); if (!t.url) audioUrl = URL.createObjectURL(new Blob([rec.b], { type: rec.type })); audio = new Audio(t.url || audioUrl); audio.preload = 'auto'; const A = audio; A.playbackRate = S.rate; let stopAt = null, seg = [], cur = 0;
   el.innerHTML = `<div class="stack"><div class="card coal stack player"><div class="row between"><button class="btn light" id="ap">Слушать</button><div class="row"><button class="btn sm" id="ab">−5 с</button><button class="btn sm" id="af">+5 с</button><button class="btn sm" id="ar">${S.rate}×</button></div></div><input type="range" id="as" min="0" max="1000" value="0" aria-label="Позиция записи"><p class="small muted" id="at">0:00</p></div>
     <section class="card stack"><h2>1. Пойми главное</h2><p class="muted">Послушай целиком, не останавливая. Потом ответь на английском, коротко.</p>${QS.map((q, i) => `<label class="stack"><span>${q}</span><input class="inp" data-n="${i}" lang="en" value="${esc(d.n[i] || '')}"></label>`).join('')}</section>
-    <section class="card stack"><h2>2. Поймай слова</h2><p class="muted">Послушай ещё раз и впиши слова, которые услышал. Покажу перевод и отмечу слова из набора.</p><form class="row" id="wf"><input class="inp" id="wi" style="flex:1;width:auto" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Услышанное слово" placeholder="Слово на английском"><button class="btn main">Добавить</button></form><div id="wl"></div></section>
-    <section class="card stack"><h2>3. Диктант по фразам</h2><p class="muted">Запись разрезана по паузам. Слушай фразу сколько нужно, пиши, а потом сверь с текстом в учебнике.</p><div id="dc"><p class="muted">Делю запись на фразы…</p></div></section>
+    <section class="card stack"><h2>2. Поймай слова</h2><p class="muted">Послушай ещё раз и впиши слова, которые услышал. Покажу перевод и отмечу слова из учебника.</p><form class="row" id="wf"><input class="inp" id="wi" style="flex:1;width:auto" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Услышанное слово" placeholder="Слово на английском"><button class="btn main">Добавить</button></form><div id="wl"></div></section>
+    <section class="card stack"><h2>3. Диктант по фразам</h2><p class="muted">Запись разрезана по паузам. Слушай фразу сколько нужно, пиши, а потом сверь с текстом в учебнике.${t.url ? ` Он есть и на <a href="${AUDIO}MainMenu.html" target="_blank" rel="noopener">сайте издательства</a>: Student’s Book, Module ${t.b}, ${t.b}b, Writing.` : ''}</p><div id="dc"><p class="muted">Делю запись на фразы…</p></div></section>
     <section class="card stack"><h2>4. Повтори вслух</h2><p class="muted">Послушай фразу и сразу повтори за диктором с той же скоростью и интонацией.</p><div id="sh"></div></section>
-    ${m ? `<section class="card stack"><h2>5. Напиши своё</h2><p class="muted">Запись относится к письму этого модуля. Возьми из неё две-три фразы и используй в своём тексте.</p><a class="btn" href="#/m/${m}/writing">Открыть письмо</a></section>` : ''}${fin ? '<div class="row"><button class="btn main" id="fin">Занятие закончено</button></div>' : ''}</div>`;
+    ${m ? `<section class="card stack"><h2>5. Напиши своё</h2><p class="muted">Возьми из записи две-три фразы и используй их в письме этого модуля.</p><a class="btn" href="#/m/${m}/writing">Открыть письмо</a></section>` : ''}${fin ? '<div class="row"><button class="btn main" id="fin">Занятие закончено</button></div>' : ''}</div>`;
   const f = x => `${x / 60 | 0}:${String(Math.floor(x % 60)).padStart(2, '0')}`, ui = () => { const D2 = A.duration || 0; $('#as').value = D2 ? A.currentTime / D2 * 1000 : 0; $('#at').textContent = `${f(A.currentTime)} из ${f(D2)}`; $('#ap').textContent = A.paused ? 'Слушать' : 'Пауза'; };
   A.ontimeupdate = () => { if (stopAt != null && A.currentTime >= stopAt) { A.pause(); stopAt = null; } if (el.isConnected) ui(); }; A.onplay = A.onpause = A.onloadedmetadata = () => el.isConnected && ui();
-  A.onerror = () => { if (el.isConnected && audio === A) $('#at').textContent = 'Браузер не смог открыть этот файл. Нужен MP3 или M4A.'; };
+  A.onerror = () => { if (el.isConnected && audio === A) $('#at').textContent = t.url ? 'Запись не загрузилась. Проверь интернет и открой занятие ещё раз.' : 'Браузер не смог открыть этот файл. Нужен MP3 или M4A.'; };
   const playSeg = n => { hush(); A.currentTime = seg[n][0]; stopAt = seg[n][1]; A.play().catch(() => {}); };
   $('#ap').onclick = () => { stopAt = null; A.paused ? A.play().catch(() => {}) : A.pause(); }; $('#ab').onclick = () => { A.currentTime = Math.max(0, A.currentTime - 5); }; $('#af').onclick = () => { A.currentTime = Math.min(A.duration || 0, A.currentTime + 5); };
   $('#ar').onclick = () => { const r = [0.7, 0.8, 0.9, 1]; S.rate = r[(r.indexOf(S.rate) + 1) % r.length]; A.playbackRate = S.rate; $('#ar').textContent = S.rate + '×'; save(); }; $('#as').oninput = e => { stopAt = null; A.currentTime = e.target.value / 1000 * (A.duration || 0); };
   $$('[data-n]', el).forEach(i => i.oninput = () => { d.n[+i.dataset.n] = i.value; save(); });
-  const wl = () => { $('#wl').innerHTML = d.w.map((w, i) => { const g = look(w), p = PV.get(w) || (g && PV.get(g.head)); return `<div class="word"><div><b>${esc(w)}</b><span class="muted">${g ? esc(g.ru) : 'нет в словаре, проверь написание'}${p ? ' · есть в наборе' : ''}</span></div>${p || (g && BY.has(g.head)) ? `<button class="ic ${S.srs['w:' + (p ? p.en : g.head)] ? 'on' : ''}" data-add="${esc(p ? p.en : g.head)}" aria-label="Добавить в повторение">${S.srs['w:' + (p ? p.en : g.head)] ? I.ok : I.add}</button>` : ''}<button class="ic" data-dw="${i}" aria-label="Убрать ${esc(w)}">${I.del}</button></div>`; }).join(''); $$('[data-dw]', el).forEach(b => b.onclick = () => { d.w.splice(+b.dataset.dw, 1); save(); wl(); }); }; wl();
+  const wl = () => { $('#wl').innerHTML = d.w.map((w, i) => { const g = look(w), p = PV.get(w) || (g && PV.get(g.head)); return `<div class="word"><div><b>${esc(w)}</b><span class="muted">${g ? esc(g.ru) : 'нет в словаре, проверь написание'}${p ? ' · есть в списке учебника' : ''}</span></div>${p || (g && BY.has(g.head)) ? `<button class="ic ${S.srs['w:' + (p ? p.en : g.head)] ? 'on' : ''}" data-add="${esc(p ? p.en : g.head)}" aria-label="Добавить в повторение">${S.srs['w:' + (p ? p.en : g.head)] ? I.ok : I.add}</button>` : ''}<button class="ic" data-dw="${i}" aria-label="Убрать ${esc(w)}">${I.del}</button></div>`; }).join(''); $$('[data-dw]', el).forEach(b => b.onclick = () => { d.w.splice(+b.dataset.dw, 1); save(); wl(); }); }; wl();
   $('#wf').onsubmit = e => { e.preventDefault(); const w = $('#wi').value.trim().toLowerCase(); if (w && !d.w.includes(w)) { d.w.push(w); save(); wl(); } $('#wi').value = ''; $('#wi').focus(); };
   const fb = $('#fin'); if (fb) fb.onclick = fin;
-  try { seg = await phrases(rec.b); } catch { seg = []; } if (!el.isConnected) return;
+  if (t.seg) seg = t.seg; else try { seg = await phrases(rec.b); } catch { seg = []; } if (!el.isConnected) return;
   if (!seg.length) { $('#dc').innerHTML = $('#sh').innerHTML = '<p>Не получилось разделить запись. Используй кнопки «−5 с» и «+5 с» вверху.</p>'; return; }
   const dc = () => { $('#dc').innerHTML = `<div class="stack"><div class="row between small muted"><span>Фраза ${cur + 1} из ${seg.length}</span><span>${(seg[cur][1] - seg[cur][0]).toFixed(1)} с</span></div>${bar(Object.values(d.p).filter(Boolean).length / seg.length * 100)}<button class="btn main" id="dp">Слушать фразу</button><input class="inp" id="di" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Диктант, фраза ${cur + 1}" placeholder="Что ты услышал?" value="${esc(d.p[cur] || '')}"><div class="row between"><button class="btn" id="dl" ${cur ? '' : 'disabled'}>Назад</button><button class="btn" id="dn" ${cur < seg.length - 1 ? '' : 'disabled'}>Следующая фраза</button></div>${Object.values(d.p).some(Boolean) ? `<details class="card"><summary>Весь мой диктант</summary><div><p>${seg.map((_, i) => esc(d.p[i] || '…')).join(' ')}</p></div></details>` : ''}</div>`;
     $('#dp').onclick = () => playSeg(cur); $('#di').oninput = e => { d.p[cur] = e.target.value; save(); }; const go = n => { cur = n; dc(); playSeg(cur); $('#di').focus({ preventScroll: true }); }; $('#dl').onclick = () => go(cur - 1); $('#dn').onclick = () => go(cur + 1); $('#di').onkeydown = e => { if (e.key === 'Enter') cur < seg.length - 1 ? go(cur + 1) : dc(); }; };
@@ -546,7 +552,7 @@ async function audioLesson(el, t, fin, m) {
 view.settings = () => {
   main.innerHTML = `<div class="narrow stack"><h1>Настройки</h1><div class="card stack"><h2>Тема</h2><div class="chips">${[['', 'Как в системе'], ['light', 'Светлая'], ['dark', 'Тёмная']].map(([k, t]) => `<button class="chip" data-th="${k}" aria-pressed="${(S.theme || '') === k}">${t}</button>`).join('')}</div></div>
     <div class="card stack"><h2>Прогресс</h2><p class="muted">Прогресс хранится только в этом браузере. Чтобы перенести его на другое устройство, сохрани файл и загрузи его там.</p><div class="row"><button class="btn" id="ex">Сохранить файл</button><label class="btn">Загрузить файл<input type="file" id="im" accept="application/json" style="position:absolute;opacity:0;width:1px;height:1px"></label><button class="btn quiet" id="rs">Сбросить прогресс</button></div><p id="msg" aria-live="polite"></p></div>
-    <div class="card stack"><h2>О тренажёре</h2><p>Порядок тем совпадает с открытой программой курса Key Links B1 издательства MM Publications. Все тексты, задания, эссе и экзамены написаны специально для Decada: страниц, упражнений и тестов учебника здесь нет. Список слов подобран по темам модулей, поэтому слова и аудио из своего учебника загрузи в раздел «Мой набор»: они останутся в твоём браузере. С издательством проект не связан.</p></div></div>`;
+    <div class="card stack"><h2>О тренажёре</h2><p>Порядок тем совпадает с открытой программой курса Key Links B1 издательства MM Publications. Тексты, задания, эссе и экзамены написаны специально для Decada: страниц, упражнений и тестов учебника здесь нет. Главный список слов составлен по словарю учебника, переводы, примеры и категории к нему свои. Аудиозаписи играют с сайта издательства, копий у Decada нет. С издательством проект не связан.</p></div></div>`;
   $$('[data-th]').forEach(b => b.onclick = () => { S.theme = b.dataset.th; S.theme ? document.documentElement.dataset.theme = S.theme : delete document.documentElement.dataset.theme; save(); render(); });
   $('#ex').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: 'application/json' })); a.download = 'decada-progress.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
   $('#im').onchange = async e => { try { const d = JSON.parse(await e.target.files[0].text()); if (!d || typeof d.done !== 'object' || typeof d.srs !== 'object' || !Array.isArray(d.my)) throw 0; S = { ...blank(), ...d }; save(); $('#msg').textContent = 'Прогресс загружен.'; } catch { $('#msg').textContent = 'Это не файл прогресса Decada. Выбери decada-progress.json.'; } };

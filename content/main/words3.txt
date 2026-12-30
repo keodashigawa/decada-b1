@@ -1,0 +1,328 @@
+@Путешествия и транспорт
+a must | то, что обязательно нужно увидеть или сделать | The old castle is *a must*.
+abroad | за границей | She studies *abroad*.
+accommodation | жильё | We need cheap *accommodation*.
+approach | приближаться | The train is *approaching* the station.
+arrangement | договорённость, подготовка | We made *arrangements* for the trip.
+arrival | прибытие | Our *arrival* was delayed.
+audio guide | аудиогид | The *audio guide* is free.
+B&B (bed and breakfast) | мини-гостиница с завтраком | We stayed in a small *B&B*.
+baggage | багаж | Where is the *baggage* area?
+boarding pass | посадочный талон | Show your *boarding pass*, please.
+booking | бронирование | I'd like to change my *booking*.
+booking reference | номер брони | What is your *booking reference*?
+break down | сломаться | Our car *broke down* on the way.
+campsite | место для палаток | The *campsite* is near the lake.
+cancel | отменять | They *cancelled* our flight.
+captain | капитан | The *captain* welcomed the passengers.
+delay | задержка; задерживать | There is a *delay* of two hours.
+departures board | табло вылетов и отправлений | Look at the *departures board*.
+destination | место назначения | What is your *destination*?
+direction | направление | We went in the wrong *direction*.
+driving licence | водительские права | You need a *driving licence*.
+driving simulator | симулятор вождения | He practised on a *driving simulator*.
+drop off | высадить, подвезти | Mum *dropped* me *off* at school.
+economy class | экономкласс | We always fly *economy class*.
+exit | выходить | *Exit* through the side door.
+express | скорый (о транспорте) | Take the *express* train.
+facility | удобство, объект | The hotel has great *facilities*.
+fare | стоимость проезда | The bus *fare* is two euros.
+fuel | топливо | We stopped for *fuel*.
+gate | выход на посадку; ворота | Our *gate* is number nine.
+get about | передвигаться | It's easy to *get about* by tram.
+get away | уехать отдохнуть; сбежать | Let's *get away* for the weekend.
+get back | вернуться | When did you *get back*?
+guide | вести, сопровождать | She *guided* us through the caves.
+guidebook | путеводитель | I bought a *guidebook* to Spain.
+guided tour | экскурсия с гидом | We took a *guided tour*.
+hand luggage | ручная кладь | I only have *hand luggage*.
+hop (on) | запрыгнуть | *Hop on* the next bus!
+journey | поездка | The *journey* takes three hours.
+land | приземляться; земля, суша | The plane *landed* safely.
+long-distance | дальний, междугородний | It's a *long-distance* bus.
+luxury | роскошь | We stayed in a *luxury* hotel.
+mile | миля | The beach is a *mile* away.
+miss a flight | опоздать на самолёт | We nearly *missed our flight*.
+motorway | автомагистраль | There's an accident on the *motorway*.
+on board | на борту | There are fifty people *on board*.
+passenger | пассажир | The *passengers* waited for hours.
+queue | очередь | There was a long *queue*.
+railway station | железнодорожный вокзал | Meet me at the *railway station*.
+reception | стойка регистрации | Leave the key at *reception*.
+resort | курорт | It's a popular ski *resort*.
+return date | дата возвращения | What is your *return date*?
+return flight | обратный рейс | Our *return flight* is on Sunday.
+return ticket | билет туда и обратно | A *return ticket*, please.
+single ticket | билет в одну сторону | I bought a *single ticket*.
+souvenir shop | сувенирный магазин | The *souvenir shop* is closed.
+stay | пребывание | Enjoy your *stay*!
+stop | остановка | Get off at the next *stop*.
+take off | взлетать; снимать одежду | The plane *took off* at noon.
+terminal | терминал | Our flight leaves from *Terminal* 2.
+ticket office | билетная касса | The *ticket office* opens at eight.
+tour guide | экскурсовод | Our *tour guide* was funny.
+tourism | туризм | *Tourism* brings money to the island.
+tourist office | туристическое бюро | Ask at the *tourist office*.
+traffic | дорожное движение | The *traffic* is terrible today.
+traffic jam | пробка | We sat in a *traffic jam* for an hour.
+transport | транспорт | Public *transport* is cheap here.
+travel agency | турагентство | She works for a *travel agency*.
+travel agent | турагент | The *travel agent* found us a hotel.
+traveller | путешественник | He is an experienced *traveller*.
+valid | действительный | Your ticket is not *valid*.
+vehicle | транспортное средство | No *vehicles* in the park.
+visit | визит, посещение | It was my first *visit* to Oslo.
+visitor | посетитель | The museum has many *visitors*.
+zebra crossing | пешеходный переход | Cross at the *zebra crossing*.
+take a/the lift | поехать на лифте | Let's *take the lift*.
+@Город и дом
+archaeological site | место археологических раскопок | We visited an *archaeological site*.
+be located | находиться | The hotel *is located* by the sea.
+canal | канал | We walked along the *canal*.
+city council | городской совет | The *city council* built a new park.
+location | местоположение | The *location* is perfect.
+lock | запирать | *Lock* the door when you leave.
+mountain peak | горная вершина | We could see the *mountain peak*.
+move | двигаться; переезжать | We *moved* to a new city.
+move in | въехать в жильё | They *moved in* last week.
+move out | съехать | He *moved out* in May.
+move on | идти дальше, перейти к следующему | Let's *move on* to the next question.
+noise pollution | шумовое загрязнение | *Noise pollution* is a problem near airports.
+noticeboard | доска объявлений | Look at the *noticeboard*.
+owner | владелец | The *owner* lives upstairs.
+palace | дворец | The king lived in this *palace*.
+resident | житель | *Residents* can park here.
+the suburbs | пригород | They live in *the suburbs*.
+tower | башня | You can climb the *tower*.
+village | деревня | It's a quiet *village*.
+venue | место проведения | The *venue* holds nine hundred people.
+dishwasher | посудомоечная машина | Put the plates in the *dishwasher*.
+toilet | туалет | Where is the *toilet*?
+towel | полотенце | Bring a *towel* to the beach.
+handle | ручка; справляться | The *handle* of the door is broken.
+know one's way around | хорошо ориентироваться | She *knows her way around* the city.
+lose one's way | заблудиться | We *lost our way* in the fog.
+@Природа и планета
+Asia | Азия | China is in *Asia*.
+Asian | азиатский | I love *Asian* food.
+cave | пещера | It was dark in the *cave*.
+chilly | прохладный | It's a *chilly* evening.
+creature | существо | It's a strange sea *creature*.
+crocodile | крокодил | A *crocodile* was sleeping by the river.
+crop | урожай, культура | Rain is good for the *crops*.
+drop | ронять; падать; капля | Don't *drop* the glass!
+earth | земля | The *earth* was dry.
+east | восток | The sun rises in the *east*.
+electricity | электричество | We use too much *electricity*.
+feed | кормить | Don't *feed* the birds.
+feature | особенность, черта | The lake is the main *feature* of the park.
+geographical feature | географический объект | A valley is a *geographical feature*.
+grass | трава | Keep off the *grass*.
+grassland | степь, луг | Zebras live on *grassland*.
+ground | земля, почва | The *ground* was wet.
+grow | расти; выращивать | We *grow* tomatoes.
+icy | ледяной, скользкий | The road is *icy*.
+jungle | джунгли | They got lost in the *jungle*.
+landfill | свалка | Most of this goes to *landfill*.
+landscape | пейзаж, ландшафт | The *landscape* is beautiful.
+mountainous | гористый | It's a *mountainous* country.
+mud | грязь | My boots are covered in *mud*.
+north | север | They live in the *north*.
+south | юг | We drove *south*.
+prevent (from) | предотвращать | Trees *prevent* floods.
+protect (from) | защищать | We must *protect* animals.
+pump | насос | The village has a water *pump*.
+rainforest | тропический лес | Many birds live in the *rainforest*.
+reusable | многоразовый | Take a *reusable* bag.
+sanctuary | заповедник, приют | It's a *sanctuary* for elephants.
+sand | песок | The *sand* was hot.
+single-use plastic | одноразовый пластик | Stop buying *single-use plastic*.
+stone | камень | The bridge is made of *stone*.
+stray | бездомный (о животном) | She feeds *stray* cats.
+sunshine | солнечный свет | Enjoy the *sunshine*!
+surface | поверхность | The *surface* of the lake was calm.
+throw sth away | выбрасывать | Don't *throw* it *away*!
+throw | бросать | *Throw* me the ball.
+thunder | гром | I heard *thunder*.
+tiger | тигр | The *tiger* was asleep.
+valley | долина | The river runs through the *valley*.
+volcano | вулкан | The *volcano* is still active.
+water | поливать | Please *water* the plants.
+waterfall/falls | водопад | We swam near the *waterfall*.
+weather conditions | погодные условия | The *weather conditions* are dangerous.
+awareness | осведомлённость | We want to raise *awareness*.
+affect | влиять | The weather *affects* my mood.
+@Технологии
+click | щёлкать мышью | *Click* on the link.
+delete | удалять | I *deleted* the message.
+develop | развивать, разрабатывать | They *developed* a new app.
+development | развитие | It's an important *development*.
+device | устройство | Turn off your *device*.
+electronic | электронный | I read *electronic* books.
+keyboard | клавиатура | My *keyboard* is broken.
+link | ссылка, связь | I'll send you a *link*.
+mouse | мышь | The *mouse* isn't working.
+newsfeed | лента новостей | I saw it in my *newsfeed*.
+password | пароль | Change your *password*.
+press | нажимать | *Press* the green button.
+restart | перезапускать | *Restart* your computer.
+speaker | колонка; выступающий | The *speaker* is too loud.
+type | печатать; тип | He *types* very fast.
+up-to-date | современный, обновлённый | The website is *up-to-date*.
+upload | загружать в сеть | I *uploaded* the video.
+user | пользователь | The app has a million *users*.
+username | имя пользователя | Choose a *username*.
+virtual | виртуальный | We took a *virtual* tour.
+virtual reality (VR) | виртуальная реальность | I tried a *virtual reality* game.
+out of order | не работает, сломан | The lift is *out of order*.
+in use | используется | The room is *in use*.
+out of use | не используется | The old bridge is *out of use*.
+@Искусство, кино и история
+act | играть роль; действовать; поступок | She *acted* in two films.
+action lover | любитель боевиков | It's perfect for *action lovers*.
+action-packed | полный действия | It's an *action-packed* film.
+architecture | архитектура | I love modern *architecture*.
+artist | художник | The *artist* lived in this house.
+artwork | произведение искусства | The *artwork* was sold.
+audience | публика | The *audience* laughed.
+award | награда | He won an *award* for his book.
+award-winning | отмеченный наградами | She is an *award-winning* writer.
+be on the edge of your seat | быть в напряжении | I *was on the edge of my seat*.
+be set (in) | происходить (о действии фильма) | The film *is set in* Paris.
+box-office hit | кассовый хит | The film was a *box-office hit*.
+carnival | карнавал | The *carnival* is in February.
+cast | актёрский состав | The *cast* was excellent.
+celebrate | праздновать | How do you *celebrate* New Year?
+civilisation | цивилизация | It was an ancient *civilisation*.
+cover | обложка | I like the *cover* of the book.
+craft fair | ярмарка ремёсел | She sells jewellery at a *craft fair*.
+create | создавать | He *created* a new character.
+creator | создатель | The *creator* of the show is Danish.
+decorate | украшать | We *decorated* the room.
+director | режиссёр, директор | The *director* made five films.
+discover | обнаружить | They *discovered* an old city.
+Middle Ages | Средние века | The castle was built in the *Middle Ages*.
+myth | миф | It's a Greek *myth*.
+on display | выставленный | The painting is *on display*.
+parade | парад | We watched the *parade*.
+pyramid | пирамида | The *pyramid* is very old.
+sitcom | ситком | It's my favourite *sitcom*.
+superhero film | фильм о супергероях | I love *superhero films*.
+tradition | традиция | It's a family *tradition*.
+work of art | произведение искусства | This cake is a *work of art*.
+trick | трюк, хитрость | He showed us a card *trick*.
+attract | привлекать | The city *attracts* tourists.
+attract sb's attention | привлечь чьё-то внимание | He waved to *attract my attention*.
+attraction | достопримечательность | It's a tourist *attraction*.
+occasion | случай, событие | It was a special *occasion*.
+@Привычки и увлечения
+be fond of | любить, увлекаться | I *am fond of* old films.
+be interested in | интересоваться | He *is interested in* history.
+be into | увлекаться | She *is into* photography.
+be keen on | увлекаться | I *am keen on* sailing.
+can't stand | терпеть не мочь | I *can't stand* loud music.
+break a habit | избавиться от привычки | It's hard to *break a habit*.
+habit | привычка | Reading is a good *habit*.
+interest | интерес; интересовать | Music is my main *interest*.
+lose interest (in) | потерять интерес | I *lost interest in* the game.
+outdoor | на открытом воздухе | I like *outdoor* sports.
+participate | участвовать | Everyone can *participate*.
+pass the time | коротать время | We played cards to *pass the time*.
+quit | бросить, прекратить | He *quit* smoking.
+stay-at-home | домоседский, сидящий дома | He is a *stay-at-home* dad.
+take (sth) up | начать заниматься | I want to *take up* yoga.
+take part | принимать участие | Ten schools *took part*.
+way of life | образ жизни | Fishing is their *way of life*.
+@Устойчивые выражения с глаголами
+be away | быть в отъезде | We'll *be away* next week.
+be in one's way | мешать пройти | Your bag *is in my way*.
+break the rules | нарушать правила | Don't *break the rules*.
+fail to do sth | не суметь что-то сделать | He *failed to* answer.
+keep in mind | иметь в виду | *Keep in mind* that it's Sunday.
+make a decision | принять решение | It's time to *make a decision*.
+make noise | шуметь | Don't *make noise*, she's asleep.
+make plans | строить планы | We're *making plans* for summer.
+miss a meeting/appointment | пропустить встречу | I *missed an appointment*.
+miss a/the chance | упустить шанс | Don't *miss the chance*!
+miss one's turn | пропустить свою очередь | You *missed your turn*.
+on one's way | в пути | I'm *on my way*.
+out of one's mind | не в своём уме | Are you *out of your mind*?
+in sight | в поле зрения | There was no hotel *in sight*.
+out of sight | вне поля зрения | The boat was soon *out of sight*.
+take a break | сделать перерыв | Let's *take a break*.
+take action | принимать меры | We must *take action* now.
+take advantage of | воспользоваться | *Take advantage of* the good weather.
+take ages | занимать целую вечность | It *took ages* to get here.
+take it easy | не напрягаться | *Take it easy* today.
+take one's time | не торопиться | *Take your time*, we're not late.
+take place | проходить, состояться | The concert *takes place* in June.
+tell the time | определять время по часам | She can *tell the time*.
+@Фразовые глаголы
+carry on | продолжать | *Carry on* reading.
+clean up | убрать, навести порядок | We *cleaned up* after the party.
+depend on | зависеть от | It *depends on* the weather.
+keep off | не подходить, не наступать | *Keep off* the ice.
+keep on | продолжать | He *kept on* talking.
+keep out (of) | не входить | *Keep out of* my room!
+keep up | не отставать; продолжать | *Keep up* the good work!
+pass by | проходить мимо | I *pass by* the shop every day.
+put out | потушить | They *put out* the fire.
+put up | повесить; поставить | We *put up* the tent.
+sit back | расслабиться, откинуться | *Sit back* and enjoy the film.
+step back | отступить назад | *Step back* from the door.
+step on sth | наступить на | He *stepped on* my foot.
+take down | снять, убрать; записать | *Take down* that poster.
+turn down | убавить; отказаться | *Turn down* the music, please.
+turn sth into | превратить в | They *turned* the house *into* a museum.
+turn up | появиться; прибавить | He *turned up* an hour late.
+wrap up | завернуть; закончить; тепло одеться | Let's *wrap up* the presents.
+@Действия и предметы
+accept | принимать | She *accepted* the job.
+advantage | преимущество | One *advantage* is the price.
+advise | советовать | I *advise* you to wait.
+allow | разрешать | Dogs are not *allowed* here.
+appear | появляться | A man *appeared* at the window.
+attack | нападать | The dog *attacked* a cat.
+bar | плитка, брусок; столбик; бар | I ate a *bar* of chocolate.
+bottom | дно, низ | Look at the *bottom* of the page.
+case | случай; чехол | In that *case*, let's go.
+cause | причина; вызывать | What was the *cause* of the fire?
+complain | жаловаться | He *complained* about the food.
+decrease | уменьшаться | The number of birds is *decreasing*.
+destroy | разрушать | The fire *destroyed* the house.
+disadvantage | недостаток | The main *disadvantage* is the noise.
+disappear | исчезать | My keys have *disappeared*.
+duration | продолжительность | The *duration* of the film is two hours.
+expect | ожидать | I didn't *expect* to win.
+face | лицо | Wash your *face*.
+gap | промежуток, пробел | Mind the *gap*.
+include | включать | The price *includes* breakfast.
+increase | увеличиваться | Prices have *increased*.
+issue | проблема, вопрос | It's a serious *issue*.
+judge | судить | Don't *judge* people by their clothes.
+lack (of) | нехватка | There is a *lack of* water.
+last | длиться | The film *lasts* two hours.
+lead | вести | This path *leads* to the sea.
+line | линия, строка | Draw a *line*.
+notice | замечать; объявление | Did you *notice* her new bag?
+object | предмет | What is that strange *object*?
+part | часть | This is the best *part*.
+provide (with) | обеспечивать | They *provided* us *with* food.
+pull | тянуть | *Pull* the door.
+purpose | цель | What is the *purpose* of your visit?
+push | толкать | Don't *push* me!
+reach | достигать, дотянуться | We *reached* the top.
+realise | осознавать | I *realised* I was wrong.
+rebuild | восстанавливать | They *rebuilt* the school.
+receive | получать | I *received* your letter.
+result | результат | The *results* are on the website.
+sound | звук | What's that *sound*?
+space | место; космос | There's no *space* in the car.
+start | начало | It was a good *start*.
+state | состояние; штат | The house is in a bad *state*.
+surprise | удивлять | The news *surprised* me.
+the dark | темнота | He is afraid of *the dark*.
+tip | совет; чаевые | We left a *tip* for the waiter.
+top | верх, вершина | Write your name at the *top*.
+variety | разнообразие | There's a *variety* of shops.
+vision | зрение; видение | She has perfect *vision*.
