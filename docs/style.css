@@ -72,6 +72,11 @@ a.fact:hover{outline:1px solid var(--ink2)}
 .day a small{display:block;font-weight:400;color:var(--ink2)}
 .day>div{flex:1;min-width:0}
 
+.pk{margin-top:18px;text-decoration:none;flex-wrap:nowrap}a.pk:hover{outline:1px solid var(--ink2)}
+label.stack{display:block}label.stack>*+*{margin-top:8px}
+.fi{position:absolute;opacity:0;width:1px;height:1px}label.btn:focus-within{outline:3px solid var(--ok);outline-offset:2px}label.btn{position:relative;cursor:pointer}
+.player input[type=range]{width:100%;accent-color:#a7d3b7}.player .btn.sm{background:none;color:var(--on-coal);border-color:var(--coal-line)}
+
 /* шаги модуля */
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .steps a{display:flex;align-items:center;gap:16px;text-decoration:none;padding:15px 18px;background:var(--card);border-radius:14px;box-shadow:var(--shadow)}
